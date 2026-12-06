@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { useCallback } from "react";
 import { motion } from "framer-motion";
 import { Link, useSearchParams } from "react-router-dom";
@@ -64,12 +64,21 @@ const Blog = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  // Whenever the search term or category filter changes, jump back to page 1
+  // Whenever the search term or category filter actually CHANGES, jump back
+  // to page 1. A ref guards the effect so a direct load of /blog?page=N does
+  // not reset to page 1 on mount (the effect also runs on mount, and the
+  // previous version deleted the ?page= param unconditionally, which broke
+  // deep-linked / shared pagination URLs while click navigation still worked).
+  const prevFilterRef = useRef({ searchTerm, selectedCategory });
   useEffect(() => {
-    if (currentPage !== 1) {
-      const params = new URLSearchParams(searchParams);
-      params.delete("page");
-      setSearchParams(params, { replace: true });
+    const prev = prevFilterRef.current;
+    if (prev.searchTerm !== searchTerm || prev.selectedCategory !== selectedCategory) {
+      prevFilterRef.current = { searchTerm, selectedCategory };
+      if (currentPage !== 1) {
+        const params = new URLSearchParams(searchParams);
+        params.delete("page");
+        setSearchParams(params, { replace: true });
+      }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchTerm, selectedCategory]);
