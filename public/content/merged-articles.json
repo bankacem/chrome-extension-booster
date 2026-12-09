@@ -93,7 +93,7 @@
   },
   "unlocking-ad-free-browsing-the-best-adblock-for-chrome-on-android": {
     "redirect_to": "/blog/adblock-chrome-android-complete-guide-2026",
-    "reason": "Consolidated in SEO cannibalization cleanup (Sprint A/B/C + Wave 2)"
+    "reason": "Consolidated in duplicate-merge Dec 2026 (consolidate-duplicates-dec09)"
   },
   "unlocking-the-power-of-ad-blocking-adblock-in-chrome-mobile": {
     "redirect_to": "/blog/adblock-chrome-android-complete-guide-2026",
@@ -262,5 +262,25 @@
   "youtube-tools-guide": {
     "redirect_to": "/blog/best-youtube-downloader-chrome-extension-2026",
     "reason": "Legacy merge finalized: canonical-only -> 301 + index removal"
+  },
+  "how-to-fix-chrome-high-memory-usage-2026-complete-guide": {
+    "redirect_to": "/blog/how-to-fix-chrome-high-memory-usage-the-ultimate-2026-speed-up-guide",
+    "reason": "Consolidated in duplicate-merge Dec 2026 (consolidate-duplicates-dec09)"
+  },
+  "how-to-fix-chrome-high-memory-usage-2026": {
+    "redirect_to": "/blog/how-to-fix-chrome-high-memory-usage-the-ultimate-2026-speed-up-guide",
+    "reason": "Consolidated in duplicate-merge Dec 2026 (consolidate-duplicates-dec09)"
+  },
+  "ultimate-chrome-ram-memory-management-guide": {
+    "redirect_to": "/blog/how-to-fix-chrome-high-memory-usage-the-ultimate-2026-speed-up-guide",
+    "reason": "Consolidated in duplicate-merge Dec 2026 (consolidate-duplicates-dec09)"
+  },
+  "pop-up-blocker-for-chrome-partial": {
+    "redirect_to": "/blog/best-free-popup-blocker-for-chrome-2026",
+    "reason": "Consolidated in duplicate-merge Dec 2026 (consolidate-duplicates-dec09)"
+  },
+  "chrome-popup-blocker-master-guide": {
+    "redirect_to": "/blog/best-free-popup-blocker-for-chrome-2026",
+    "reason": "Consolidated in duplicate-merge Dec 2026 (consolidate-duplicates-dec09)"
   }
 }
