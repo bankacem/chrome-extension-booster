@@ -282,5 +282,229 @@
   "chrome-popup-blocker-master-guide": {
     "redirect_to": "/blog/best-free-popup-blocker-for-chrome-2026",
     "reason": "Consolidated in duplicate-merge Dec 2026 (consolidate-duplicates-dec09)"
+  },
+  "unlocking-the-power-of-inspect-element-chrome-extension-tools-a-comprehensive-guide": {
+    "redirect_to": "/blog/unlocking-the-power-of-inspect-element-chrome-extension-tools",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "adblock-for-android-chrome-partial": {
+    "redirect_to": "/blog/adblock-chrome-android-complete-guide-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "chrome-screenshot-addon-review": {
+    "redirect_to": "/blog/screenshot-tools-chrome-comparison",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlocking-the-power-of-web-development-the-best-chrome-extension-to-view-source-code": {
+    "redirect_to": "/blog/the-best-chrome-extension-to-view-source-code",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "discover-the-best-chrome-extensions-marketplace-alternatives-for-a-seamless-browsing-experience": {
+    "redirect_to": "/blog",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "chrome-web-store-extensions-3": {
+    "redirect_to": "/blog/chrome-web-store-pc-guide",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "best-free-pop-up-blocker-extension-for-android-2026-enhance-your-mobile-browsing-experience": {
+    "redirect_to": "/blog/discover-the-best-popup-blocker-for-android",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-your-full-potential-the-best-youtube-productivity-extensions-for-a-more-efficient-you": {
+    "redirect_to": "/blog/best-youtube-enhancer-extensions-chrome-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-the-full-potential-of-kiwi-browser-discover-the-best-extensions-for-enhanced-browsing": {
+    "redirect_to": "/blog/unlocking-the-full-potential-of-kiwi-browser",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "boosting-browser-security-the-best-chrome-security-extensions-for-a-safer-online-experience": {
+    "redirect_to": "/blog/10-best-chrome-security-extensions-2026-protect-your-browser-today",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-the-full-potential-of-youtube-the-best-youtube-extensions-chrome-has-to-offer": {
+    "redirect_to": "/blog/best-youtube-enhancer-extensions-chrome-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "fix-chrome-freezing-with-many-tabs-a-comprehensive-guide-to-optimizing-your-browser-performance": {
+    "redirect_to": "/blog/fix-chrome-freezing-with-many-tabs-optimizing-your-browser-performance",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "lemur-browser-vs-kiwi-browser-a-comprehensive-comparison-for-enhanced-browsing-experience": {
+    "redirect_to": "/blog/kiwi-browser-review-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "enhance-your-online-experience-top-chrome-extensions-to-improve-browsing-experience": {
+    "redirect_to": "/blog",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-the-power-of-website-analysis-with-the-best-chrome-extension-for-website-analysis": {
+    "redirect_to": "/blog",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "capture-screen-chrome-review-5": {
+    "redirect_to": "/blog/screenshot-tools-chrome-comparison",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlocking-the-full-potential-of-youtube-a-comprehensive-guide-to-youtube-extensions": {
+    "redirect_to": "/blog/best-youtube-enhancer-extensions-chrome-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "how-to-stop-annoying-ads-on-chrome-mobile-a-comprehensive-guide-mmtld1ibls8": {
+    "redirect_to": "/blog/adblock-chrome-android-complete-guide-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-the-power-of-tiktok-video-downloading-a-comprehensive-guide-to-tiktok-video-downloader-no-wat-mmtvrcknw9y": {
+    "redirect_to": "/blog/tiktok-video-downloader-chrome-no-watermark",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "boost-your-browsing-experience-with-the-best-chrome-extension-for-faster-downloads": {
+    "redirect_to": "/blog/discover-the-best-file-downloader-extension-chrome",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-the-best-free-adblocker-for-youtube-chrome-boost-your-productivity-and-enjoy-ad-free-videos-mmtld10lmb0": {
+    "redirect_to": "/blog/youtube-adblock-chrome-guide",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlocking-productivity-the-best-chrome-extension-for-web-developers-to-boost-efficiency": {
+    "redirect_to": "/blog/a-chrome-extension-built-for-web-developers",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "how-to-disable-chrome-extensions-a-step-by-step-guide-to-simplifying-your-browser": {
+    "redirect_to": "/blog/how-to-manage-chrome-extensions-organize-disable-clean-up",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "ghostery-vs-stands-adblocker-the-ultimate-comparison-for-a-seamless-browsing-experience": {
+    "redirect_to": "/blog/ghostery-vs-stands-adblocker",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlocking-the-full-potential-of-kiwi-browser-a-comprehensive-guide-to-kiwi-browser-settings-for-exte": {
+    "redirect_to": "/blog/unlocking-the-full-potential-of-kiwi-browser",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "discover-the-best-popup-blocker-chrome-extension-for-a-seamless-browsing-experience": {
+    "redirect_to": "/blog/best-free-popup-blocker-for-chrome-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "chrome-screenshot-addon-guide-9": {
+    "redirect_to": "/blog/screenshot-tools-chrome-comparison",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "chrometana-to-enhanced-browsing-cross-platform-sync-benefits": {
+    "redirect_to": "/blog/chrometana-extension-review",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlocking-efficient-browsing-extensions-boosting-productivity-and-streamlining-your-online-experienc": {
+    "redirect_to": "/blog/supercharge-your-workflow-the-ultimate-productivity-chrome-extensions-guide",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "boost-your-streaming-experience-the-ultimate-guide-to-popup-blocker-for-streaming-sites-mmtld16syll": {
+    "redirect_to": "/blog/best-free-popup-blocker-for-chrome-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "auto-tab-discarder-vs-the-great-suspender-2026-review-a-comprehensive-comparison-of-tab-management-e": {
+    "redirect_to": "/blog/autotab-discard-vs-onetab",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "chrome-screenshot-addon-comparison-7": {
+    "redirect_to": "/blog/screenshot-tools-chrome-comparison",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "effective-solutions-finding-the-best-chrome-extension-to-stop-popups-for-a-seamless-browsing-experie": {
+    "redirect_to": "/blog/best-free-popup-blocker-for-chrome-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "block-popups-on-chrome-mobile-guide-mastering-a-distraction-free-browsing-experience": {
+    "redirect_to": "/blog/discover-the-best-popup-blocker-for-android",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "ghostery-vs-ublock-origin-2026-a-comprehensive-comparison-for-enhanced-productivity": {
+    "redirect_to": "/blog/ghostery-vs-ublock-origin-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "chrome-extensions-android-partial": {
+    "redirect_to": "/blog/install-chrome-web-store-extensions-android",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "chrome-screenshot-addon-tutorial-8": {
+    "redirect_to": "/blog/screenshot-tools-chrome-comparison",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-the-power-of-video-downloading-the-best-chrome-extension-for-youtube-downloader": {
+    "redirect_to": "/blog/best-youtube-downloader-chrome-extension-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlocking-the-power-of-keyword-research-the-best-chrome-extension-for-keyword-research": {
+    "redirect_to": "/blog/the-best-chrome-extension-for-keyword-research",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "maximizing-laptop-battery-life-the-ultimate-guide-to-chrome-battery-saver-extension": {
+    "redirect_to": "/blog/maximizing-laptop-battery-life-chrome-battery-saver-extension",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "internet-download-manager-chrome-extension": {
+    "redirect_to": "/blog/discover-the-best-file-downloader-extension-chrome",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "strategy-ram-cluster": {
+    "redirect_to": "/blog/how-to-fix-chrome-high-memory-usage-the-ultimate-2026-speed-up-guide",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-the-full-potential-of-your-mobile-device-discover-the-best-mobile-browser-with-chrome-store-s": {
+    "redirect_to": "/blog/install-chrome-web-store-extensions-android",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlocking-the-power-of-ad-blockers-boosting-your-browsing-experience-with-light-popup-blocker": {
+    "redirect_to": "/blog/manifest-v3-adblock-chrome-guide",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "discover-the-best-no-ads-chrome-extension-2026-for-a-seamless-browsing-experience": {
+    "redirect_to": "/blog/manifest-v3-adblock-chrome-guide",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "ant-video-downloader-chrome-mkzmh8qqtei": {
+    "redirect_to": "/blog/ant-video-downloader-chrome",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-a-faster-and-more-secure-browsing-experience-the-best-free-adblocker-for-chrome-android": {
+    "redirect_to": "/blog/adblock-chrome-android-complete-guide-2026",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "top-5-privacy-and-security-extensions-for-chrome-mobile-protect-your-online-identity": {
+    "redirect_to": "/blog/5-privacy-extensions-for-chrome-mobile",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "capture-screen-chrome-comparison-2": {
+    "redirect_to": "/blog/screenshot-tools-chrome-comparison",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "autotab-discard-vs-onetab-which-chrome-extension-reigns-supreme-in-tab-management": {
+    "redirect_to": "/blog/autotab-discard-vs-onetab",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "unlock-the-power-of-visual-content-chrome-screenshot-addons": {
+    "redirect_to": "/blog/screenshot-tools-chrome-comparison",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "1xbet-chrome-extension-mkzmctgyegt": {
+    "redirect_to": "/blog",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "mastering-tab-management-mastering-tab-management-the-best-chrome-extensions-to-organize-tabs-for-enhanced-productivity-mmdrqpzd2wa": {
+    "redirect_to": "/blog/best-tab-manager-for-heavy-chrome-users",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "supercharge-your-downloads-supercharge-your-downloads-the-best-chrome-extension-for-downloading-files-faster-mmdupgtaf5i": {
+    "redirect_to": "/blog/discover-the-best-file-downloader-extension-chrome",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "optimize-your-browser-optimize-your-browser-the-best-ways-to-reduce-ram-usage-with-chrome-extensions-mmtizxw3nao": {
+    "redirect_to": "/blog/how-to-fix-chrome-high-memory-usage-the-ultimate-2026-speed-up-guide",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
+  },
+  "stop-trackers-chrome-stop-trackers-chrome-protect-your-online-privacy-with-effective-solutions-mm3scn1bz3l": {
+    "redirect_to": "/blog/best-chrome-privacy-extensions-2026-complete-guide",
+    "reason": "Round 2 consolidation Dec 2026: Search Console URL returning 404 / redirect cleanup, redirected to closest live guide"
   }
 }

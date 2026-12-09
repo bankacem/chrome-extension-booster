@@ -1,5 +1,5 @@
 ---
-seo_title: "Website Blocker Chrome Extensions: Build Your Own Distraction Firewall"
+seo_title: "Website Blocker Extensions: Build Your Distraction Firewall"
 title: "Website Blocker Chrome Extensions: Build Your Own Distraction Firewall"
 slug: website-blocker-focus-chrome
 excerpt: 'Guidance for website blocker chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

@@ -1,5 +1,5 @@
 ---
-seo_title: "Best Chrome Extensions for Downloading Media: Safe, Useful Picks"
+seo_title: "Best Chrome Extensions for Downloading Media: Safe Picks"
 id: 5bac4a01-ecdb-45d1-b678-00f9ae83366f
 title: "Best Chrome Extensions for Downloading Media: Safe, Useful Picks"
 slug: "the-best-chrome-plugins-for-downloading-media"

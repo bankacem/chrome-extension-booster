@@ -1,5 +1,5 @@
 ---
-seo_title: "Ghostery Alternative for Chrome: How to Compare Privacy Features"
+seo_title: "Ghostery Alternative for Chrome: Compare Privacy Features"
 id: "f94027f2-2c18-4856-93e8-8c738a2813fe"
 title: "Ghostery Alternative for Chrome: How to Compare Privacy Features"
 slug: "a-ghostery-alternative-worth-considering"

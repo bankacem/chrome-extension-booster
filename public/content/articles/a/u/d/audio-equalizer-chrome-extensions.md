@@ -1,5 +1,5 @@
 ---
-seo_title: "Audio Equalizer Chrome Extensions: Per-Tab Volume and Sound Boost"
+seo_title: "Audio Equalizer Chrome Extensions: Per-Tab Volume Boost"
 title: "Audio Equalizer Chrome Extensions: Per-Tab Volume and Sound Boost"
 slug: audio-equalizer-chrome-extensions
 excerpt: 'Guidance for audio equalizer chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

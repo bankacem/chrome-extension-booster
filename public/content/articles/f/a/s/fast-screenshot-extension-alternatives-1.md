@@ -1,5 +1,5 @@
 ---
-seo_title: "Fast Screenshot Extension Alternatives: 4 Chrome Tools Compared"
+seo_title: "Fast Screenshot Alternatives: 4 Chrome Tools Compared"
 id: dd67cdea-2224-4525-97ea-7f688b371290
 title: "Fast Screenshot Extension Alternatives: 4 Chrome Tools Compared"
 slug: fast-screenshot-extension-alternatives-1

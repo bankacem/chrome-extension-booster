@@ -1,5 +1,5 @@
 ---
-seo_title: "Cookie Consent Blockers for Chrome: Stop Banner Pop-Ups for Good"
+seo_title: "Cookie Consent Blockers for Chrome: Stop Banner Pop-Ups"
 title: "Cookie Consent Blockers for Chrome: Stop Banner Pop-Ups for Good (2026)"
 slug: cookie-consent-blocker-chrome
 excerpt: 'Guidance for cookie consent blocker chrome: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

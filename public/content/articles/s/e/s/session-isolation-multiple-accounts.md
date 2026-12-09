@@ -1,5 +1,5 @@
 ---
-seo_title: "One Browser, Many Identities: Session-Isolation Extensions for Multiple Accounts"
+seo_title: "One Browser, Many Identities: Session-Isolation Extensions"
 title: "One Browser, Many Identities: Session-Isolation Extensions for Multiple Accounts"
 slug: session-isolation-multiple-accounts
 excerpt: 'Guidance for use multiple accounts same website chrome: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

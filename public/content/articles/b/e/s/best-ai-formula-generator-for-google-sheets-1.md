@@ -1,5 +1,5 @@
 ---
-seo_title: "Best AI Formula Generator for Google Sheets (2026): Native Options and Add-Ons"
+seo_title: "Best AI Formula Generator for Google Sheets (2026)"
 id: 8f092d18-e38b-4098-9488-96a02f6f3627
 title: "Best AI Formula Generator for Google Sheets (2026): Native Options and Add-Ons"
 slug: best-ai-formula-generator-for-google-sheets-1

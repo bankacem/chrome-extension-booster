@@ -1,5 +1,5 @@
 ---
-seo_title: "Command Palette Chrome Extensions: Run Browser Actions Like Raycast"
+seo_title: "Command Palette Chrome Extensions: Run Actions Like Raycast"
 title: "Command Palette Chrome Extensions: Run Browser Actions Like Raycast (2026)"
 slug: chrome-command-palette-extensions
 excerpt: 'Command palette chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.'

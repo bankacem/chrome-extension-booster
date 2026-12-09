@@ -1,5 +1,5 @@
 ---
-seo_title: "Windscribe Chrome Extension Review: Free Plan, Features, and Limits (2026)"
+seo_title: "Windscribe Chrome Extension Review: Free Plan and Limits"
 id: vpn-article10-windscribe-review
 title: "Windscribe Chrome Extension Review: Free Plan, Features, and Limits (2026)"
 slug: vpn-article10-windscribe-review

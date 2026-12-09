@@ -46,7 +46,7 @@ schema:
       text: >-
         Right-click headers to add more metrics like GPU Memory, CPU, and
         Network.
-canonicalPath: /blog/how-to-fix-chrome-high-memory-usage-2026-complete-guide
+canonicalPath: "/blog/how-to-fix-chrome-high-memory-usage-the-ultimate-2026-speed-up-guide"
 updated_at: "2026-09-17T13:06:01.000+00:00"
 keywords: [monitor chrome ram usage, chrome task manager ram 2026, find memory hogging tabs
     chrome, check chrome memory usage, chrome ram monitor extension]

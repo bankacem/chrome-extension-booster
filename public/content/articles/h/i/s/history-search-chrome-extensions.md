@@ -1,5 +1,5 @@
 ---
-seo_title: "History Search Chrome Extensions: Find Any Page You Visited in Seconds"
+seo_title: "History Search Chrome Extensions: Find Any Page Visited"
 title: "History Search Chrome Extensions: Find Any Page You Visited in Seconds"
 slug: history-search-chrome-extensions
 excerpt: 'Guidance for history search chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

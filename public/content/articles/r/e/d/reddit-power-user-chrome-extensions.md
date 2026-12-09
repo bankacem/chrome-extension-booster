@@ -1,5 +1,5 @@
 ---
-seo_title: "Reddit Power-User Chrome Extensions: Filter, Search and Tame the Feed"
+seo_title: "Reddit Power-User Extensions: Filter, Search, Tame the Feed"
 title: "Reddit Power-User Chrome Extensions: Filter, Search and Tame the Feed (2026)"
 slug: reddit-power-user-chrome-extensions
 excerpt: 'Guidance for reddit enhancement suite guide: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

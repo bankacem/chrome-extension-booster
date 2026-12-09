@@ -1,5 +1,5 @@
 ---
-seo_title: "Chrome Web Store Apps vs Extensions: Apps, Themes, and PWAs Explained"
+seo_title: "Chrome Web Store Apps vs Extensions: Themes and PWAs"
 id: e86d5c9f-b207-4468-bdac-550f3b3f5732
 title: "Chrome Web Store Apps vs Extensions: Apps, Themes, and PWAs Explained"
 slug: chrome-web-store-apps-vs-extensions

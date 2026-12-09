@@ -1,5 +1,5 @@
 ---
-seo_title: "Screenshot-to-Text OCR Extensions: Copy Any Text From Any Image"
+seo_title: "Screenshot-to-Text OCR Extensions: Copy Text From Any Image"
 title: "Screenshot-to-Text OCR Extensions: Copy Any Text From Any Image"
 slug: screenshot-ocr-text-extractor-extensions
 excerpt: 'Guidance for ocr chrome extension screenshot: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'
