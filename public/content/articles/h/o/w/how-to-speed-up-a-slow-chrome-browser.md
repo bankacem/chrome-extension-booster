@@ -13,7 +13,7 @@ keywords:
   - make google chrome faster
   - chrome lagging on windows
   - chrome browser optimization tips
-meta_description: "Slow Chrome? Seven fixes to try in minutes — startup cleanup, memory settings, and extension triage to help restore browsing speed (2026)."
+meta_description: "Slow Chrome? Seven fixes to try in minutes — startup cleanup, memory settings, and extension triage to help restore browsing speed in 2026, ordered by impact."
 status: published
 published_at: "2026-08-30T11:00:00Z"
 scheduled_at: "2026-08-30T11:00:00Z"
@@ -22,7 +22,7 @@ author_image: /content/images/authors/james-mitchell.png
 read_time: 10
 created_at: "2026-08-25T12:00:00+01:00"
 updated_at: '2026-09-23T14:07:53.000+00:00'
-description: "Chrome slows down over time due to accumulated cache data, bloated extensions, hardware acceleration conflicts, and memory-heavy tabs. This guide covers eight measurable fixes that restore Chrome's speed, from quick cache clears to advanced flag tweaks and extension audits."
+description: "Chrome slows down over time due to accumulated cache data, bloated extensions, hardware acceleration conflicts, and memory-heavy tabs. This guide covers seven measurable fixes that restore Chrome's speed, from quick cache clears to advanced flag tweaks and extension audits."
 ---
 > 📌 **Article Type:** Troubleshooting Guide | **Updated:** 2026
 

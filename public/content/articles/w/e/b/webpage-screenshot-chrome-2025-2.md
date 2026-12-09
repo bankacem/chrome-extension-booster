@@ -1,5 +1,5 @@
 ---
-seo_title: "Mastering Webpage Screenshot Chrome 2025"
+seo_title: "Webpage Screenshot Chrome: Full-Page Capture Guide 2026"
 id: a2b1f871-e5e4-4ba2-83e0-c5c2995cf9f3
 title: >-
   Mastering Webpage Screenshot Chrome 2025: A Comprehensive Guide to Capturing
@@ -14,7 +14,7 @@ keywords:
   - full page screenshot chrome
   - chrome screenshot extension
   - capture webpage chrome
-meta_description: "Master Webpage Screenshot Chrome 2025 workflows: built-in capture tools, full-page extensions, annotation tips, and how to pick the right option."
+meta_description: "Capture any webpage in Chrome in 2026: built-in tools, full-page extensions, and annotation — how to pick the right method and get clean captures every time."
 status: published
 published_at: '2026-02-22T15:28:27.363+00:00'
 scheduled_at: null
