@@ -1,5 +1,5 @@
 ---
-seo_title: "Mouse Gesture Extensions for Chrome: Navigate Without the Keyboard"
+seo_title: "Mouse Gesture Extensions: Navigate Without the Keyboard"
 title: "Mouse Gesture Extensions for Chrome: Navigate Without the Keyboard"
 slug: mouse-gestures-chrome-extensions
 excerpt: 'Guidance for mouse gestures chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

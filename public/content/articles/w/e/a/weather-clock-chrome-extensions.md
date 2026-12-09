@@ -1,5 +1,5 @@
 ---
-seo_title: "Weather & Clock Chrome Extensions: Glanceable Info in Your Toolbar"
+seo_title: "Weather & Clock Chrome Extensions: Info in Your Toolbar"
 title: "Weather & Clock Chrome Extensions: Glanceable Info in Your Toolbar"
 slug: weather-clock-chrome-extensions
 excerpt: 'Guidance for weather forecast chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

@@ -1,5 +1,5 @@
 ---
-seo_title: "Mute Noisy Tabs in Chrome: Silence Sites That Auto-Play Sound"
+seo_title: "Mute Noisy Tabs in Chrome: Silence Auto-Play Sites"
 title: "Mute Noisy Tabs in Chrome: Silence Sites That Auto-Play Sound"
 slug: mute-noisy-tabs-chrome
 excerpt: 'Guidance for mute tab chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

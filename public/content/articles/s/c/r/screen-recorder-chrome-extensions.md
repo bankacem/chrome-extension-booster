@@ -1,5 +1,5 @@
 ---
-seo_title: "Chrome Screen Recorder Extensions: Record Your Screen in One Click"
+seo_title: "Chrome Screen Recorder Extensions: Record in One Click"
 title: "Chrome Screen Recorder Extensions: Record Your Screen in One Click (2026)"
 slug: screen-recorder-chrome-extensions
 excerpt: 'Guidance for screen recorder chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

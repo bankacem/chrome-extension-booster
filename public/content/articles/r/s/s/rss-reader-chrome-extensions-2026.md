@@ -1,5 +1,5 @@
 ---
-seo_title: "RSS Reader Chrome Extensions in 2026: Follow Feeds Without Leaving Your Browser"
+seo_title: "RSS Reader Chrome Extensions 2026: Follow Feeds in Browser"
 title: "RSS Reader Chrome Extensions in 2026: Follow Feeds Without Leaving Your Browser"
 slug: rss-reader-chrome-extensions-2026
 excerpt: 'Guidance for rss reader chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

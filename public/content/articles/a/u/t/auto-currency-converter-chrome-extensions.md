@@ -1,5 +1,5 @@
 ---
-seo_title: "Auto Currency Converter Chrome Extensions: See Prices in Your Currency"
+seo_title: "Auto Currency Converter: See Prices in Your Currency"
 title: "Auto Currency Converter Chrome Extensions: See Prices in Your Currency (2026)"
 slug: auto-currency-converter-chrome-extensions
 excerpt: 'Guidance for currency converter chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

@@ -1,5 +1,5 @@
 ---
-seo_title: "Can You Use an Ad Blocker with Chrome on Android? What Works in 2026"
+seo_title: "Ad Blocker with Chrome on Android: What Works in 2026"
 id: 2365598a-182a-4854-ad83-97b7b39ac4be
 title: "Can You Use an Ad Blocker with Chrome on Android? What Works in 2026"
 slug: extension-google-chrome-adblock-android-5

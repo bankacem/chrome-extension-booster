@@ -1,5 +1,5 @@
 ---
-seo_title: "Open Multiple URLs at Once: Batch Tab Opening & Scheduled Tab Sessions"
+seo_title: "Open Multiple URLs at Once: Batch Tab Opening"
 title: "Open Multiple URLs at Once: Batch Tab Opening & Scheduled Tab Sessions"
 slug: batch-open-tabs-scheduled-chrome
 excerpt: 'Guidance for open multiple urls at once chrome: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

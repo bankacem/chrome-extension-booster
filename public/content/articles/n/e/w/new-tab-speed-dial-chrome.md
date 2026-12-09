@@ -1,5 +1,5 @@
 ---
-seo_title: "New Tab & Speed Dial Extensions: Build the Perfect Start Page"
+seo_title: "New Tab & Speed Dial Extensions: The Perfect Start Page"
 title: "New Tab & Speed Dial Extensions: Build the Perfect Start Page (2026)"
 slug: new-tab-speed-dial-chrome
 excerpt: 'Guidance for speed dial chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

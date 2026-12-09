@@ -1,5 +1,5 @@
 ---
-seo_title: "QR Code Chrome Extensions: Generate and Scan Any Page Instantly"
+seo_title: "QR Code Chrome Extensions: Generate and Scan Any Page"
 title: "QR Code Chrome Extensions: Generate and Scan Any Page Instantly (2026)"
 slug: qr-code-generator-scanner-chrome-extensions
 excerpt: 'Guidance for qr code generator chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

@@ -1,5 +1,5 @@
 ---
-seo_title: "Chrome Passkeys: The Complete Passwordless Sign-In Guide for 2026"
+seo_title: "Chrome Passkeys: Complete Passwordless Sign-In Guide 2026"
 title: "Chrome Passkeys: The Complete Passwordless Sign-In Guide for 2026"
 slug: chrome-passkeys-passwordless-guide-2026
 excerpt: 'Guidance for chrome passkeys: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

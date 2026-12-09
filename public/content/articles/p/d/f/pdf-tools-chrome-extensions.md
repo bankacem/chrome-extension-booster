@@ -1,5 +1,5 @@
 ---
-seo_title: "PDF Chrome Extensions: Edit, Merge, Sign and Annotate in the Browser"
+seo_title: "PDF Chrome Extensions: Edit, Merge, Sign and Annotate"
 title: "PDF Chrome Extensions: Edit, Merge, Sign and Annotate in the Browser"
 slug: pdf-tools-chrome-extensions
 excerpt: 'Guidance for pdf editor chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

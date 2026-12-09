@@ -1,5 +1,5 @@
 ---
-seo_title: "AI Research Assistant Chrome Extensions: Deep Research Without Leaving the Tab"
+seo_title: "AI Research Assistant Chrome Extensions: Deep Research"
 title: "AI Research Assistant Chrome Extensions: Deep Research Without Leaving the Tab"
 slug: ai-research-assistant-chrome-extensions
 excerpt: 'Guidance for ai research assistant chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

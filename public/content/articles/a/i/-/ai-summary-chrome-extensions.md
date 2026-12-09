@@ -1,5 +1,5 @@
 ---
-seo_title: "AI Page-Summary Chrome Extensions: Get the Gist of Any Article in Seconds"
+seo_title: "AI Page-Summary Chrome Extensions: Get the Gist Fast"
 title: "AI Page-Summary Chrome Extensions: Get the Gist of Any Article in Seconds"
 slug: ai-summary-chrome-extensions
 excerpt: 'Guidance for ai summary chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

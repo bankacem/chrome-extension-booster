@@ -1,5 +1,5 @@
 ---
-seo_title: "Web Highlighter Extensions: Annotate Any Web Page for Research"
+seo_title: "Web Highlighter Extensions: Annotate Any Web Page"
 title: "Web Highlighter Extensions: Annotate Any Web Page for Research (2026)"
 slug: web-highlighter-annotation-extensions-research
 excerpt: 'Guidance for web highlighter chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'

@@ -1,5 +1,5 @@
 ---
-seo_title: "Safe YouTube Downloader Extension: What to Check Before Installing"
+seo_title: "Safe YouTube Downloader: What to Check Before Installing"
 id: 03bd5c87-c237-473d-9554-5760276858bd
 title: "Safe YouTube Downloader Extension, No Ads: What to Check Before Installing"
 slug: "finding-a-safe-youtube-downloader-extension-no-ads"

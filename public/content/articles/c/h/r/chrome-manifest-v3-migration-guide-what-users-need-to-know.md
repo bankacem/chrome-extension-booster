@@ -1,5 +1,5 @@
 ---
-seo_title: "Chrome Manifest V3 Migration Guide 2026: What Users Should Check"
+seo_title: "Chrome Manifest V3 Migration Guide 2026: What to Check"
 id: "a1b2c3d4-mv3-0004"
 title: "Chrome Manifest V3 Migration Guide: What Users Need to Know in 2026"
 slug: "chrome-manifest-v3-migration-guide-what-users-need-to-know"

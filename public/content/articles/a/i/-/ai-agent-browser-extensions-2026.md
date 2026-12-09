@@ -1,5 +1,5 @@
 ---
-seo_title: "AI Agent Browser Extensions: Let Chrome Do the Busywork for You"
+seo_title: "AI Agent Browser Extensions: Let Chrome Do the Busywork"
 title: "AI Agent Browser Extensions: Let Chrome Do the Busywork for You (2026)"
 slug: ai-agent-browser-extensions-2026
 excerpt: 'Guidance for ai agent mode chrome: what works in 2026, which tools are worth installing, and how to set everything up in minutes.'
