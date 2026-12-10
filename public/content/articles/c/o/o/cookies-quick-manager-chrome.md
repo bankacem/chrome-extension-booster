@@ -239,3 +239,10 @@ Do not buy **I Don't Care About Cookies** expecting cookie management. It hides 
 Install [Light Popup Blocker](https://chromewebstore.google.com/detail/light-popup-blocker/oimngcokgckajdlphggpjpbeljoakpii) alongside your cookie manager to block the consent banner overlays that your cookie manager does not touch.
 
 Related reading: [Chrome Session Managers Tested: SessionBox vs OneTab vs Tab Manager Plus (2026)](/blog/session-manager-chrome) · [Crystal Extension for Chrome Review: 4 Tab Managers](/blog/crystal-extension-chrome)
+
+### Related Guides on ExtensionTo
+
+- [Best Crypto Wallet Extensions for Chrome in 2026: MetaMask vs Phantom vs Rabby vs Coinbase Wallet](/blog/best-crypto-wallet-extensions-chrome-2026)
+- [Best History Manager Extensions for Chrome in 2026: Better History vs History Trends Unlimited vs TraceMind vs Recent History](/blog/best-history-manager-extensions-chrome-2026)
+- [Best Proxy Extensions for Chrome in 2026: FoxyProxy vs ZeroOmega vs ProxyEmpire vs Proxy Switcher and Manager](/blog/best-proxy-extensions-chrome-2026)
+- [Why a Chrome Extension Update Is Delayed: Idle State, Policies, and Checks](/blog/chrome-extension-update-delayed-guide)

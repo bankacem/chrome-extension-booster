@@ -396,3 +396,7 @@ Note: names appear exactly as written in this article. One linked Chrome Web Sto
 **Skip Yandex Browser.** The privacy risk is not worth the marginal convenience of built-in ad blocking. Kiwi does the same thing without routing your data through Russian servers.
 
 If you only install one companion extension on your Android browser, make it [Light Popup Blocker](https://chromewebstore.google.com/detail/light-popup-blocker/oimngcokgckajdlphggpjpbeljoakpii). Mobile sites are the worst offenders for overlay-style pop-ups, and it catches exactly what uBlock Origin leaves behind.
+
+### Related Guides on ExtensionTo
+
+- [LeechBlock NG vs StayFocusd vs BlockSite: Which Distraction Blocker Actually Works](/blog/leechblock-vs-stayfocusd-vs-blocksite-2026)

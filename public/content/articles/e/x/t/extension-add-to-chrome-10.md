@@ -193,3 +193,10 @@ Explore practical extensions, then review each permission before installing.
 [Read More Guides](/blog)
 
 Related reading: [ExtensionHub: A Directory for Chrome Add-ons](/blog/unlocking-the-power-of-extensionhub-enhancing-your-browser-experience) · [LinkedIn Tools Worth Adding to Chrome](/blog/unlock-the-power-of-linkedin-with-the-best-extension-linkedin-chrome-tools)
+
+### Related Guides on ExtensionTo
+
+- [Chrome Logger Guide: Server-Side Debugging, Setup, and Security Limits](/blog/chrome-logger-debugging-guide)
+- [A Look at the Chrome WAPI Extension](/blog/extension-chrome-wapi-17)
+- [Hidden Chrome Extensions You Should Try](/blog/hidden-chrome-extensions-you-should-try)
+- [Understanding the Extension Notion](/blog/understanding-the-extension-notion)

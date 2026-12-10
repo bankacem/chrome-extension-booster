@@ -282,3 +282,7 @@ You shouldn't. Two or more blockers frequently conflict, break page layouts, and
 ### Will security extensions slow Chrome down?
 
 A single well-built extension is barely noticeable. The slowdown comes from stacking a dozen tools that each inspect every request. Keep your active list small, disable anything you haven't used in 30 days, and you'll keep both protection and speed.
+
+### Related Guides on ExtensionTo
+
+- [The Best Security Chrome Extensions Free to Install](/blog/the-best-security-chrome-extensions-free-to-install-in-2025)

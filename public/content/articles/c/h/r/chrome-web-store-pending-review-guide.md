@@ -113,3 +113,10 @@ Yes. All extensions submitted to the Chrome Web Store, regardless of visibility 
 ### What is the single most impactful thing I can do to speed up my review?
 
 Ensure that your manifest requests the minimum permissions necessary and that every permission is clearly connected to a documented feature. Extensions with minimal, well-justified permissions consistently receive faster reviews than those with broad or questionable permission requests. Run the self-audit checklist in this guide before every submission, and respond immediately to any information requests from the review team.
+
+### Related Guides on ExtensionTo
+
+- [Chrome Extension Background Errors: How to Inspect the Right Console](/blog/chrome-extension-background-error-console-guide)
+- [Why a Chrome Extension Update Is Delayed: Idle State, Policies, and Checks](/blog/chrome-extension-update-delayed-guide)
+- [Chrome Web Store Extension Rejected: How to Read the Reason and Respond](/blog/chrome-web-store-extension-rejected-guide)
+- [Everliker for Chrome: What It Automates](/blog/everliker-chrome-extension)

@@ -598,6 +598,7 @@ Yes, be mindful of copyright and privacy laws when sharing screenshots. Avoid re
 ### Related Guides on ExtensionTo
 
 - [Quick Screenshot Chrome Overview: A Comprehensive Guide to Capturing Web Pages](/blog/quick-screenshot-chrome-overview-4)
+- [Screen Recorders for Developers: Capture Demos and Bug Reports That Ship](/blog/discover-the-best-screen-recorder-for-developers)
 
 ## Final Verdict {#final-verdict}
 

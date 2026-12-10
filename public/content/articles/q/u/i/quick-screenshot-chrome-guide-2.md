@@ -102,6 +102,10 @@ Here are some frequently asked questions about taking quick screenshots in Chrom
 
 By following this quick screenshot Chrome guide, you'll be well on your way to becoming a screenshot master. Remember to check out our other resources, such as [Full Page Screenshot Chrome Guide](/blog/full-page-screenshot-chrome-guide-9 "Full Page Screenshot Chrome Guide: Capture Web Pages Like a Pro") and [How to Create Complex Excel Formulas Easily](/blog/how-to-create-complex-excel-formulas-easily "How to Create Complex Excel Formulas Easily: A Professional Guide"), for more tips and tricks on using Chrome extensions for productivity.
 
+### Related Guides on ExtensionTo
+
+- [Quick Screenshot Chrome Alternative](/blog/quick-screenshot-chrome-alternative-4)
+
 ### Get Quick Screenshot Lite Now
 
 Capture full page or visible area screenshots instantly.

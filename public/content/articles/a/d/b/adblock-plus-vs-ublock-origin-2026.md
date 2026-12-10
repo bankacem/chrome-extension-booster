@@ -200,3 +200,8 @@ You can, but you should not. Both intercept the same network requests, so they d
 ### What about Android — can Chrome even run these?
 
 Chrome on Android does not support any extensions, including both blockers covered here. Our [adblock on Android guide](/blog/adblock-chrome-android-complete-guide-2026) explains the browser workarounds, and Firefox Android runs the full uBlock Origin natively.
+
+### Related Guides on ExtensionTo
+
+- [Best Ad Block Chrome Extension: A Safer Selection Guide](/blog/best-ad-block-chrome-extension)
+- [Best Calendar Extensions for Chrome in 2026: Checker Plus vs Button vs Calendly vs Reclaim](/blog/best-calendar-extensions-chrome-2026)

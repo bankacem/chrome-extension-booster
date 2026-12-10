@@ -152,3 +152,7 @@ A: Yes. The Chrome extension is a companion to the Antidote desktop application.
 A: Significantly. Antidote catches French grammar errors Grammarly misses.
 
 Related reading: [YouTube to MP4 Converter Chrome Extensions](/blog/youtube-to-mp4-converter-chrome-extensions) · [A Chrome Extension for Google Chat Notifications](/blog/unlocking-the-power-of-google-chat-extension)
+
+### Related Guides on ExtensionTo
+
+- [Best Grammar Checker Extensions for Chrome in 2026: Grammarly vs LanguageTool vs QuillBot vs ProWritingAid](/blog/best-grammar-checker-extensions-chrome-2026)

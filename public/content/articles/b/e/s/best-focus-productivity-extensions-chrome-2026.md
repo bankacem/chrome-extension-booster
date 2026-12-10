@@ -171,3 +171,7 @@ Install **Forest** if you want the most enjoyable Pomodoro timer and you care ab
 Install **BlockSite** if you want mobile sync and the most polished commercial blocker, and you are willing to pay. Skip the free tier — three sites is a demo, not a plan.
 
 If I had to keep only one, I would keep LeechBlock NG — the tool with no subscription, no trackers and no catch, and the one whose block I could not talk my way out of.
+
+### Related Guides on ExtensionTo
+
+- [LeechBlock NG vs StayFocusd vs BlockSite: Which Distraction Blocker Actually Works](/blog/leechblock-vs-stayfocusd-vs-blocksite-2026)

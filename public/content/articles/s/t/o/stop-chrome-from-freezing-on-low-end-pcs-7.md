@@ -204,3 +204,7 @@ It can contribute to instability, especially when you also see unwanted pop-ups,
 3. [Google Chrome Help: Update Google Chrome](https://support.google.com/chrome/answer/95414?hl=en)
 4. [Google Chrome Help: Fix videos and games that won’t play](https://support.google.com/chrome/answer/6138475?hl=en&co=GENIE.Platform%3DDesktop)
 5. [Google Chrome Help: Remove unwanted ads, pop-ups and malware](https://support.google.com/chrome/answer/2765944?hl=en&co=GENIE.Platform%3DDesktop)
+
+### Related Guides on ExtensionTo
+
+- [Analyze Any Website from Chrome: The Extensions Marketers and Devs Use](/blog/analyze-any-website-right-from-chrome)

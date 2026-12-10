@@ -231,6 +231,10 @@ The most reliable free starting point is Chrome's own pop-up and redirect contro
 
 Related reading: [A Popup Blocker Worth Using on Android](/blog/discover-the-best-popup-blocker-for-android) · [How to Disable Adblocker Detection Scripts: A Comprehensive Guide to Enhanced Br](/blog/how-to-disable-adblocker-detection-scripts)
 
+### Related Guides on ExtensionTo
+
+- [A Free Popup Blocker for Chrome: Does It Actually Work?](/blog/boosting-your-browsing-experience)
+
 ### References
 
 [1]: https://support.google.com/chrome/answer/95472?hl=en&co=GENIE.Platform%3DDesktop "Block or allow pop-ups in Chrome — Computer"

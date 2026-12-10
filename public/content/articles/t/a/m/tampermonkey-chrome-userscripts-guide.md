@@ -170,6 +170,10 @@ Open the Tampermonkey popup or dashboard, locate the script, and switch it off. 
 
 Before you leave Tampermonkey running, confirm four things: the extension came from the official store; userscript execution is authorized intentionally; every script has a narrow, understandable scope; and you know how to disable, inspect, update, or remove it. That workflow gives you the flexibility of userscripts without treating executable code as harmless page decoration.
 
+### Related Guides on ExtensionTo
+
+- [How to Choose, Install, and Manage Chrome Extensions Safely](/blog/extension-get-chrome-3)
+
 ### Sources
 
 - [Tampermonkey official home and feature overview](https://www.tampermonkey.net/)

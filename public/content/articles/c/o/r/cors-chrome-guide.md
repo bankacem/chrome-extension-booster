@@ -270,3 +270,7 @@ My personal setup: CORS extension toggled on during active development, a self-h
 Install [Quick Screenshot Lite](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee) to capture CORS errors and share them with your team instantly.
 
 Related reading: [YouTube to MP4 Converter Chrome Extensions](/blog/youtube-to-mp4-converter-chrome-extensions) · [A Chrome Extension for Google Chat Notifications](/blog/unlocking-the-power-of-google-chat-extension)
+
+### Related Guides on ExtensionTo
+
+- [Chrome Extension Web Accessible Resources: Scope, Risks, and Testing](/blog/chrome-extension-web-accessible-resources-guide)

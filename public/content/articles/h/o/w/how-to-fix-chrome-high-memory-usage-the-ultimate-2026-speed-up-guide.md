@@ -234,6 +234,13 @@ Measure in Chrome Task Manager, apply Memory Saver to inactive tabs, audit exten
 
 Chrome's memory usage has no single perfect solution, but by understanding its architecture and applying the strategies in this guide, I significantly reduced its RAM consumption on my own machine — starting with Memory Saver, an extension audit, and a tab suspender, and adjusting hardware acceleration and monitoring my GPU process for persistent issues, especially on Windows 11.
 
+### Related Guides on ExtensionTo
+
+- [Analyze Any Website from Chrome: The Extensions Marketers and Devs Use](/blog/analyze-any-website-right-from-chrome)
+- [Best Chrome Extensions for Old PCs with 4GB RAM: Boosting Performance and Productivity](/blog/best-chrome-extensions-for-pcs-with-4gb-ram)
+- [ChatGPT Extension for Chrome: Full Guide](/blog/extension-chrome-chatgpt)
+- [How to Fix 'Out of Memory' Errors in Google Chrome (2026 Guide)](/blog/fix-chrome-out-of-memory-errors)
+
 ### References
 
 1. [Google Chrome Help — Personalize Chrome performance](https://support.google.com/chrome/answer/12929150?hl=en)

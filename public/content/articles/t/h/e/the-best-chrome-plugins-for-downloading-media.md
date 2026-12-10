@@ -156,6 +156,9 @@ Readers who used this guide also found these walkthroughs useful:
 - [Best Social Media Extensions for Chrome](/blog/best-social-media-extensions-for-chrome)
 - [Downloading Images in Bulk with Chrome](/blog/downloading-images-in-bulk-with-chrome)
 - [Best Media Downloader for Android Chrome](/blog/best-media-downloader-android-chrome)
+- [The Best File Downloader Extension for Chrome](/blog/discover-the-best-file-downloader-extension-chrome)
+- [How to Download Chrome Extension Opera: A Step-by-Step Guide](/blog/download-chrome-extension-opera-10)
+- [EagleGet Extension for Chrome: Full Guide](/blog/eagleget-extension-chrome-8)
 ## FAQ
 
 ### What are the best Chrome extensions for downloading media?

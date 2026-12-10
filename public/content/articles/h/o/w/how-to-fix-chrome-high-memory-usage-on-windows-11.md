@@ -181,3 +181,7 @@ Temporary files, cookies, and cached data can accumulate over time, causing Chro
 Regularly clearing cached data not only reduces memory usage but can also fix issues with corrupted files hampering Chrome’s performance. Remember, clearing cookies may log you out of websites, so only do this if necessary for performance improvement.
 
 For official guidance, review <a href="https://developer.chrome.com/docs/devtools/memory-problems" target="_blank" rel="noopener noreferrer">Chrome DevTools' official documentation on diagnosing memory problems</a> before changing browser settings.
+
+### Related Guides on ExtensionTo
+
+- [Chrome Memory Usage: 7 Quick Checks Before Installing an Extension](/blog/how-to-fix-chrome-memory-2026)

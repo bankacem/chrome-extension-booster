@@ -121,3 +121,9 @@ Generally, no. Extension data and settings live per device and per browser, so e
 ### Which mobile browser supports the most extensions?
 
 Firefox for Android, by a wide margin, because it supports the full WebExtensions API and the entire AMO catalog. Edge Canary and Yandex offer smaller curated sets, and Samsung Internet supports a short list of add-ons focused on content blocking.
+
+### Related Guides on ExtensionTo
+
+- [How to Install an Extension to Chrome Android: A Step-by-Step Guide](/blog/extension-to-chrome-android-9)
+- [Unlocking the Full Potential of Your Android Tablet: The Best Chrome Extension for Android Tablet](/blog/the-best-chrome-extension-for-android-tablet)
+- [A Responsive Design Tester Extension for Chrome](/blog/unlock-the-power-of-responsive-design)

@@ -156,3 +156,8 @@ The Chrome Web Store is the best place to find Chrome extensions due to its mass
 My recommendation: download extensions from the Chrome Web Store, but apply the 5-point safety checklist before installing. Stick to extensions with clear privacy policies, reasonable permissions, and frequent updates.
 
 [Install Quick Screenshot Lite from the Chrome Web Store](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee) — 2 permissions, 35MB RAM, 0.4s capture, 4.9 stars.
+
+### Related Guides on ExtensionTo
+
+- [How to Check a Chrome Extension Version and Update Status](/blog/chrome-extension-version-check-guide)
+- [Chrome Web Store Extension Rejected: How to Read the Reason and Respond](/blog/chrome-web-store-extension-rejected-guide)

@@ -227,3 +227,7 @@ The most productive browser isn't the one with the most extensions — it's the 
 Every extension you add should replace a manual habit, not just add an icon to your toolbar. Audit your current extensions monthly: if you haven't used one in 30 days, remove it. A lean, intentional extension stack will always outperform a bloated collection — and in 2025, with Manifest V3 enforcing stricter permissions, that discipline matters more than ever.
 
 For official guidance, review <a href="https://support.google.com/chrome_webstore/answer/2664769?hl=en" target="_blank" rel="noopener noreferrer">Google Web Store Help: install and manage extensions</a> before changing browser settings.
+
+### Related Guides on ExtensionTo
+
+- [Command Palette Chrome Extensions: Run Browser Actions Like Raycast (2026)](/blog/chrome-command-palette-extensions)

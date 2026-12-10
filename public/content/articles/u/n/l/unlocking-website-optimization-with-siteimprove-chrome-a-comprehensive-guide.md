@@ -110,6 +110,10 @@ Siteimprove Chrome can be used in conjunction with other Chrome extensions to en
 
 By following this guide and using Siteimprove Chrome in conjunction with other Chrome extensions, you can unlock the full potential of your website and improve your online presence. Remember to also check out our other articles, such as [The Ultimate Chrome Extension Reviews Guide](/blog/the-ultimate-chrome-extension-reviews-guide-how-to-find-the-best-browser-tools) and [How to Install Chrome Extensions: A Complete Step-by-Step Tutorial](/blog/how-to-install-chrome-extensions-a-complete-step-by-step-tutorial), to learn more about how to optimize your website and improve your online presence.
 
+### Related Guides on ExtensionTo
+
+- [Boost Your Online Presence with the Best Chrome Extension for Website Speed Test](/blog/test-your-website-speed-directly-in-chrome)
+
 ### Get Quick Screenshot Lite Now
 
 Capture full page or visible area screenshots instantly.

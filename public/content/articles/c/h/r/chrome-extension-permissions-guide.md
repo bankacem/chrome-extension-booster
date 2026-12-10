@@ -153,3 +153,7 @@ Look for those terms in the listing or help pages, or notice if the extension as
 - [Declare permissions (Chrome Developers)](https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions)
 - [Permission warnings (Chrome Developers)](https://developer.chrome.com/docs/extensions/develop/concepts/permission-warnings)
 - [Choose site access for extensions (Chrome Web Store Help)](https://support.google.com/chrome_webstore/answer/2664769?hl=en)
+
+### Related Guides on ExtensionTo
+
+- [Handling CORS in Chrome: What This Extension Does](/blog/extension-chrome-cors)

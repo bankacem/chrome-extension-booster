@@ -50,6 +50,7 @@ If this raised follow-up questions, these related guides go deeper on the neighb
 - [How to Disable Chrome Notifications: A Complete Guide](/blog/how-to-disable-chrome-notifications)
 - [>-](/blog/how-to-disable-chrome-extensions-simplifying-your-browser)
 - [How to Disable Chrome Extensions on Specific Sites](/blog/how-to-disable-chrome-extensions-on-specific-sites)
+- [A JSON Formatter Extension for Chrome](/blog/unlock-the-power-of-json-json-formatter-chrome-extension)
 ## Key Takeaways
 
 ![Padlock and laptop representing private browsing with an extension chrome incognito decision](https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=1200&q=80)

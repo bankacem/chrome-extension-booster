@@ -265,3 +265,7 @@ The established tools in this guide are widely used and update regularly. Instal
 ![Final verdict — the best Chrome screenshot extension setup on a clean desk setup](https://images.unsplash.com/photo-1516116216624-53e697fedbea?auto=format&fit=crop&w=1200&q=80)
 
 For most people the decision is simple: install **Quick Screenshot Lite** for everyday one-click captures, and add **GoFullPage** if long pages and PDF export are part of your routine. Teams that live in bug reports and design feedback should shortlist **Nimbus Screenshot** instead. Start with the built-in DevTools method to understand what "full page" really means, then let the extension of your choice automate it — that combination covers every capture scenario Chrome users face in 2026.
+
+### Related Guides on ExtensionTo
+
+- [Screenshot-to-Text OCR Extensions: Copy Any Text From Any Image](/blog/screenshot-ocr-text-extractor-extensions)

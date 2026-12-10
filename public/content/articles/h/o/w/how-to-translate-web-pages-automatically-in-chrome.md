@@ -131,3 +131,7 @@ Click the translate icon in the address bar and select "Show original." This ins
 **Q: Does automatic translation work on Chrome for Android or iOS?**
 
 Chrome for Android supports automatic translation with the same language settings syncing from your desktop browser. Chrome for iOS also supports translation, though the interface and available settings differ slightly. In both cases, the translation settings you configure on one device sync to your other devices through your Google account.
+
+### Related Guides on ExtensionTo
+
+- [Best Chrome Extensions for Language Translation in 2026](/blog/best-chrome-extensions-for-language-translation)

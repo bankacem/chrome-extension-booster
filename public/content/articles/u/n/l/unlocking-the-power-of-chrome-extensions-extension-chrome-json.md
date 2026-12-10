@@ -576,3 +576,7 @@ To handle version compatibility, you can use the `minimum_chrome_version` field 
 Mastering the extension chrome json file is essential for anyone serious about Chrome extension development or power user customization. This comprehensive guide has covered everything from basic manifest structure to advanced features and troubleshooting, based on real-world experience and testing. By following the principles outlined here—particularly the emphasis on security, user privacy, and least privilege—you can create extensions that are not only functional but also trustworthy and reliable.
 
 For those looking to explore more Chrome extensions and their capabilities, I recommend visiting our curated library of tested Chrome extensions and guides at https://extensionto.com. Our team regularly reviews and tests extensions to help you find the most reliable and effective tools for enhancing your browsing experience.
+
+### Related Guides on ExtensionTo
+
+- [A JSON Formatter Extension for Chrome](/blog/unlock-the-power-of-json-json-formatter-chrome-extension)

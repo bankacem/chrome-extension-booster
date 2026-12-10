@@ -248,3 +248,8 @@ My personal setup: Contentsquare on my main store, Clarity on the blog. Best of 
 Install [Quick Screenshot Lite](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee) alongside your UX tool to capture and share findings instantly.
 
 Related reading: [YouTube to MP4 Converter Chrome Extensions](/blog/youtube-to-mp4-converter-chrome-extensions) · [A Chrome Extension for Google Chat Notifications](/blog/unlocking-the-power-of-google-chat-extension)
+
+### Related Guides on ExtensionTo
+
+- [Best Crypto Wallet Extensions for Chrome in 2026: MetaMask vs Phantom vs Rabby vs Coinbase Wallet](/blog/best-crypto-wallet-extensions-chrome-2026)
+- [Everliker for Chrome: What It Automates](/blog/everliker-chrome-extension)

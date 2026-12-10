@@ -90,6 +90,10 @@ Here are some frequently asked questions about using Meta Pixel Helper for conve
 
 In conclusion, using Meta Pixel Helper for conversion tracking is a straightforward process that offers a range of benefits, including accurate data, easy issue identification, and improved marketing performance. By following the steps outlined in this guide and using Meta Pixel Helper in conjunction with other Chrome extensions, you can get the most out of your marketing efforts and drive real results for your business.
 
+### Related Guides on ExtensionTo
+
+- [Meta Pixel Extensions Built for Shopify Stores](/blog/meta-pixel-extensions-built-for-shopify-stores)
+
 ### Get Quick Screenshot Lite Now
 
 Capture full page or visible area screenshots instantly.

@@ -82,6 +82,8 @@ Keep going with these hand-picked guides from the same series of topics:
 - [>-](/blog/save-youtube-audio-chrome-extension)
 - [A Chrome Extension for Reading and Editing Code](/blog/extension-chrome-code-1)
 - [>-](/blog/how-to-save-instagram-photos-and-videos)
+- [The 6 Best Text-to-Speech Chrome Extensions in 2026](/blog/best-text-to-speech-chrome-extensions-2026)
+- [Raindrop.io vs Notion Web Clipper vs Obsidian Web Clipper: The Save-For-Later Showdown](/blog/raindrop-vs-notion-vs-obsidian-web-clipper-2026)
 ## Key Takeaways
 
 - **Chrome's Reading List is not an offline reader.** It saves the link and syncs it across signed-in devices, but in airplane mode on my laptop it failed to render nine out of ten saved pages unless the tab had been left open and cached.

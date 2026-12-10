@@ -138,3 +138,9 @@ For pure viewing, no — the built-in viewer is fine. Extensions earn their plac
 ### Will these extensions slow Chrome down with large PDF files?
 
 The extensions only activate when you open a PDF, so everyday browsing is unaffected. For very large documents, PDF4WEB's viewer is specifically built to stay responsive where the default viewer can lag, making it the safest pick for 100+ page files.
+
+### Related Guides on ExtensionTo
+
+- [Best Read-It-Later Extensions for Chrome in 2026: Pocket vs Instapaper vs Matter vs Raindrop.io](/blog/best-read-it-later-extensions-chrome-2026)
+- [Chrome Extension Offscreen Documents: When MV3 Needs a Hidden DOM Page](/blog/chrome-extension-offscreen-documents-guide)
+- [PDF Chrome Extensions: Edit, Merge, Sign and Annotate in the Browser](/blog/pdf-tools-chrome-extensions)

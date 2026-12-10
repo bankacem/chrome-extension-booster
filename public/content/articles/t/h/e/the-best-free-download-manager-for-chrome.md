@@ -275,6 +275,10 @@ Download managers can be particularly valuable with metered connections as they 
 
 Privacy concerns primarily relate to what data the extension collects and how it's handled. Reputable download managers typically operate locally without sending sensitive download information to external servers, but it's important to review privacy policies. Avoid extensions that request unnecessary permissions or have vague data handling practices. Open-source download managers generally offer better transparency regarding their code and data practices.
 
+### Related Guides on ExtensionTo
+
+- [Tag Assistant Legacy vs Companion: The 2026 Migration Guide](/blog/tag-assistant-legacy-vs-companion-2026)
+
 ### Sources
 
 - [Chrome Extension Documentation](https://developer.chrome.com/docs/extensions/)

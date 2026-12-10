@@ -209,6 +209,7 @@ The extension operates entirely within your browser and doesn't transmit your br
 ### Related Guides on ExtensionTo
 
 - [Unlock Endless Browsing with Autopager Chrome: A Game-Changer for Productivity](/blog/a-game-changer-for-productivity)
+- [Unlocking Efficient Automation: The Power of Cypress Extension Chrome](/blog/cypress-extension-chrome-1)
 
 ### Sources
 

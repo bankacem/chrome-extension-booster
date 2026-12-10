@@ -119,3 +119,8 @@ A: Not for routine use between devices signed into the same account — sync han
 Most bookmark-sync confusion comes down to one of three things: sync not being enabled on every device individually, a work/personal profile split you didn't account for, or assuming a conflict-merge that Chrome doesn't actually do. Work through the verification steps above before assuming something's broken — in most cases, the bookmarks are exactly where sync settings say they should be, just not where you expected to look.
 
 Related reading: [How to Sync Chrome Extensions Across Devices (2026): Chrome Sync, Profiles, and ](/blog/sync-chrome-extensions-across-devices-guide) · [How to Manage Chrome Bookmarks Efficiently: A Complete System](/blog/how-to-manage-chrome-bookmarks-efficiently)
+
+### Related Guides on ExtensionTo
+
+- [Chrome Extension Storage Limits: Local, Sync, and Session Data Explained](/blog/chrome-extension-storage-limits-guide)
+- [Chrome Extensions Not Syncing: Causes, Checks, and Safe Recovery](/blog/chrome-extension-sync-not-working-guide)

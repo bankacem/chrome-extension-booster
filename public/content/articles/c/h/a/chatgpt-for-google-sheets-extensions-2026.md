@@ -258,3 +258,7 @@ Only TabTabTab does this natively in 2026 — give it a URL and it extracts titl
 ### Why did my AI formula stop filling down the column?
 
 The three usual causes: you hit a monthly row limit (Numerous's free tier is 50 rows), the API quota ran out (GPT for Sheets), or the source cell format changed. Check the extension's sidebar for quota messages before re-dragging the formula.
+
+### Related Guides on ExtensionTo
+
+- [Gemini vs ChatGPT vs Claude in Chrome: The Agentic AI Browser Battle (Nov 2026)](/blog/gemini-vs-chatgpt-vs-claude-chrome-ai-assistants-2026)

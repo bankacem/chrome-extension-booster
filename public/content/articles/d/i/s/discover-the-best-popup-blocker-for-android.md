@@ -125,6 +125,10 @@ Q: Can I use a popup blocker to block other types of ads?
 
 A: Yes, many popup blockers can also block other types of ads, including video ads, banner ads, and more. Be sure to review the features and capabilities of the popup blocker before making a decision.
 
+### Related Guides on ExtensionTo
+
+- [Chrome Extension Popup Not Opening: A Practical Diagnostic Guide](/blog/chrome-extension-popup-not-opening-guide)
+
 ### Get Redirect Shield Now
 
 Stop automatic redirects and protect from malicious chains.

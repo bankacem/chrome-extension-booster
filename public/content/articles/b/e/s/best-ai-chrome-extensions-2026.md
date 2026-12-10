@@ -198,3 +198,7 @@ Every extension we publish is reviewed by our editorial team — no sponsored ra
 - [AI Summary Extensions](/blog/ai-summary-chrome-extensions) — Summarize any webpage in one click.
 - [Chrome Passkeys Guide](/blog/chrome-passkeys-passwordless-guide-2026) — Passwordless sign-in explained for 2026.
 - [Cookie Banner Blocker](/extension/cookie-banner-blocker) — Kill consent pop-ups permanently — free.
+
+### Related Guides on ExtensionTo
+
+- [Gemini vs ChatGPT vs Claude in Chrome: The Agentic AI Browser Battle (Nov 2026)](/blog/gemini-vs-chatgpt-vs-claude-chrome-ai-assistants-2026)

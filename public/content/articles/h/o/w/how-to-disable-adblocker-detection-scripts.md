@@ -99,6 +99,10 @@ Chrome extensions can be an effective way to disable adblocker detection scripts
 
 By following the methods outlined in this article, you can **disable adblocker detection scripts** and enjoy a more seamless and secure browsing experience. Remember to always use a combination of methods, including robust adblockers and Chrome extensions, to ensure maximum effectiveness. Happy browsing!
 
+### Related Guides on ExtensionTo
+
+- [Chrome User Scripts API: Capabilities, Permissions, and Safe Use](/blog/chrome-extension-user-scripts-api-guide)
+
 ### Get Redirect Shield Now
 
 Stop automatic redirects and protect from malicious chains.

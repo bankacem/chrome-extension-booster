@@ -83,6 +83,7 @@ If this raised follow-up questions, these related guides go deeper on the neighb
 - [>-](/blog/article-3-ai-code-explanation)
 - [Chrome Extensions That Slow Down Your Browser in 2026: Real Performance Tests](/blog/chrome-extensions-that-slow-down-your-browser-real-tests)
 - [>-](/blog/ai-translator-chrome-extension-free)
+- [AI Research Assistant Chrome Extensions: Deep Research Without Leaving the Tab](/blog/ai-research-assistant-chrome-extensions)
 ## Key Takeaways
 
 - **The install is fast, but the default site access is broad.** I set it to "On click" at chrome://extensions immediately, which took about thirty seconds and meant the extension only reads a page when I ask it to.

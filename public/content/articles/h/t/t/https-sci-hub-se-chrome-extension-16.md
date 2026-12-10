@@ -117,6 +117,10 @@ A: Yes, the extension uses HTTPS encryption to safeguard your data and prevent u
 | Quick Screenshot Lite | Capture full page or visible area screenshots | Easy to use, fast, and efficient |
 | Auto Dark Mode Switcher | [Automatically](/blog/how-to-hibernate-inactive-tabs-automatically-6 "How to Hibernate Inactive Tabs Automatically: The Ultimate Guide to a Faster Browser") switch between dark and light modes | Reduced eye strain, improved readability |
 
+### Related Guides on ExtensionTo
+
+- [MES Extensions for Chrome: What They Do](/blog/mes-extensions-chrome-5)
+
 ### Get Quick Screenshot Lite Now
 
 Capture full page or visible area screenshots instantly.
