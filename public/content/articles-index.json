@@ -1,65 +1,5 @@
 [
   {
-    "id": "cc9d6e77-496a-4771-9dbd-8443e7902ea0",
-    "title": "Best History Manager Extensions for Chrome in 2026: Better History vs History Trends Unlimited vs TraceMind vs Recent History",
-    "slug": "best-history-manager-extensions-chrome-2026",
-    "description": "Best history manager extensions for Chrome in 2026: Better History vs History Trends Unlimited vs TraceMind vs Recent History compared on search, retention, export and privacy, after two weeks of real testing.",
-    "meta_description": "I tested Better History, History Trends Unlimited, TraceMind and Recent History for two weeks. Here is which history manager is worth installing, why Chrome forgets everything after 90 days, and which famous name now shows ads.",
-    "excerpt": "Chrome deletes your history after 90 days, its search only matches titles, and the roundups at the top of Google are written by the vendors they rank first. I spent two weeks testing the four history managers that are actually alive to find out which one keeps your history forever, which one finds a page by a sentence you remember, and which famous name now shows you ads.",
-    "published_at": "2026-11-28T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-history-manager-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-history-manager-extensions-chrome-2026/featured.webp",
-    "reading_time": 12,
-    "read_time": 12,
-    "views": 0,
-    "tags": [
-      "History manager",
-      "Chrome extensions",
-      "Privacy"
-    ],
-    "keywords": [
-      "best history manager extensions chrome 2026",
-      "better history vs history trends unlimited",
-      "tracemind semantic history search",
-      "chrome history 90 days limit",
-      "recent history extension ads"
-    ],
-    "canonicalPath": "/blog/best-history-manager-extensions-chrome-2026",
-    "updated_at": "2026-11-28T22:00:00.000+00:00"
-  },
-  {
-    "id": "3a7f2c91-4b8d-4e6a-9f1c-8d2e5a6b7c90",
-    "title": "Best Bookmark Manager Extensions for Chrome in 2026: Raindrop.io vs Toby vs Bookmark Sidebar vs Diigo",
-    "slug": "best-bookmark-manager-extensions-chrome-2026",
-    "description": "Best bookmark manager extensions for Chrome in 2026: Raindrop.io vs Toby vs Bookmark Sidebar vs Diigo compared on features, sync, search, pricing and maintenance, after two weeks of real testing.",
-    "meta_description": "I tested Raindrop.io, Toby, Bookmark Sidebar and Diigo for two weeks. Here is which bookmark manager is worth installing, why Pocket is gone for good, and which famous name has not been updated since 2016.",
-    "excerpt": "Pocket is dead, Papaly has not been updated since 2016, and every top roundup on Google ranks its own product first. I spent two weeks testing the four bookmark managers that are actually alive to find out which one can hold a thousand links, which one only holds sixty, and which one is quietly dying.",
-    "published_at": "2026-11-28T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-bookmark-manager-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-bookmark-manager-extensions-chrome-2026/featured.webp",
-    "reading_time": 12,
-    "read_time": 12,
-    "views": 0,
-    "tags": [
-      "Bookmark manager",
-      "Chrome extensions",
-      "Productivity"
-    ],
-    "keywords": [
-      "best bookmark manager extensions chrome 2026",
-      "raindrop.io vs toby",
-      "pocket alternative chrome 2026",
-      "bookmark sidebar vs diigo",
-      "papaly abandoned"
-    ],
-    "canonicalPath": "/blog/best-bookmark-manager-extensions-chrome-2026",
-    "updated_at": "2026-11-28T22:00:00.000+00:00"
-  },
-  {
     "id": "7377a208-d8d5-4855-ad98-44a959fb303c",
     "title": "Best Proxy Extensions for Chrome in 2026: FoxyProxy vs ZeroOmega vs ProxyEmpire vs Proxy Switcher and Manager",
     "slug": "best-proxy-extensions-chrome-2026",
@@ -87,6 +27,36 @@
       "socks5 proxy chrome login"
     ],
     "canonicalPath": "/blog/best-proxy-extensions-chrome-2026",
+    "updated_at": "2026-11-28T22:00:00.000+00:00"
+  },
+  {
+    "id": "cc9d6e77-496a-4771-9dbd-8443e7902ea0",
+    "title": "Best History Manager Extensions for Chrome in 2026: Better History vs History Trends Unlimited vs TraceMind vs Recent History",
+    "slug": "best-history-manager-extensions-chrome-2026",
+    "description": "Best history manager extensions for Chrome in 2026: Better History vs History Trends Unlimited vs TraceMind vs Recent History compared on search, retention, export and privacy, after two weeks of real testing.",
+    "meta_description": "I tested Better History, History Trends Unlimited, TraceMind and Recent History for two weeks. Here is which history manager is worth installing, why Chrome forgets everything after 90 days, and which famous name now shows ads.",
+    "excerpt": "Chrome deletes your history after 90 days, its search only matches titles, and the roundups at the top of Google are written by the vendors they rank first. I spent two weeks testing the four history managers that are actually alive to find out which one keeps your history forever, which one finds a page by a sentence you remember, and which famous name now shows you ads.",
+    "published_at": "2026-11-28T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-history-manager-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-history-manager-extensions-chrome-2026/featured.webp",
+    "reading_time": 12,
+    "read_time": 12,
+    "views": 0,
+    "tags": [
+      "History manager",
+      "Chrome extensions",
+      "Privacy"
+    ],
+    "keywords": [
+      "best history manager extensions chrome 2026",
+      "better history vs history trends unlimited",
+      "tracemind semantic history search",
+      "chrome history 90 days limit",
+      "recent history extension ads"
+    ],
+    "canonicalPath": "/blog/best-history-manager-extensions-chrome-2026",
     "updated_at": "2026-11-28T22:00:00.000+00:00"
   },
   {
@@ -120,6 +90,36 @@
     "updated_at": "2026-11-28T22:00:00.000+00:00"
   },
   {
+    "id": "3a7f2c91-4b8d-4e6a-9f1c-8d2e5a6b7c90",
+    "title": "Best Bookmark Manager Extensions for Chrome in 2026: Raindrop.io vs Toby vs Bookmark Sidebar vs Diigo",
+    "slug": "best-bookmark-manager-extensions-chrome-2026",
+    "description": "Best bookmark manager extensions for Chrome in 2026: Raindrop.io vs Toby vs Bookmark Sidebar vs Diigo compared on features, sync, search, pricing and maintenance, after two weeks of real testing.",
+    "meta_description": "I tested Raindrop.io, Toby, Bookmark Sidebar and Diigo for two weeks. Here is which bookmark manager is worth installing, why Pocket is gone for good, and which famous name has not been updated since 2016.",
+    "excerpt": "Pocket is dead, Papaly has not been updated since 2016, and every top roundup on Google ranks its own product first. I spent two weeks testing the four bookmark managers that are actually alive to find out which one can hold a thousand links, which one only holds sixty, and which one is quietly dying.",
+    "published_at": "2026-11-28T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-bookmark-manager-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-bookmark-manager-extensions-chrome-2026/featured.webp",
+    "reading_time": 12,
+    "read_time": 12,
+    "views": 0,
+    "tags": [
+      "Bookmark manager",
+      "Chrome extensions",
+      "Productivity"
+    ],
+    "keywords": [
+      "best bookmark manager extensions chrome 2026",
+      "raindrop.io vs toby",
+      "pocket alternative chrome 2026",
+      "bookmark sidebar vs diigo",
+      "papaly abandoned"
+    ],
+    "canonicalPath": "/blog/best-bookmark-manager-extensions-chrome-2026",
+    "updated_at": "2026-11-28T22:00:00.000+00:00"
+  },
+  {
     "id": "f68101e8-9756-4ce0-819d-4ba8290cf547",
     "title": "Best Cookie Manager Extensions for Chrome in 2026: Cookie-Editor vs Hotcleaner vs Global Cookie Manager vs Cookie Manager",
     "slug": "best-cookie-manager-extensions-chrome-2026",
@@ -148,6 +148,35 @@
     ],
     "canonicalPath": "/blog/best-cookie-manager-extensions-chrome-2026",
     "updated_at": "2026-11-24T22:00:00.000+00:00"
+  },
+  {
+    "id": "8730a22f-696b-47c4-9ace-78ebb39ff313",
+    "title": "Best Crypto Wallet Extensions for Chrome in 2026: MetaMask vs Phantom vs Rabby vs Coinbase Wallet",
+    "slug": "best-crypto-wallet-extensions-chrome-2026",
+    "description": "Best crypto wallet extensions for Chrome in 2026: MetaMask vs Phantom vs Rabby vs Coinbase Wallet compared on features, store ratings, swap fees, audits and security, after two weeks of real testing.",
+    "meta_description": "I tested MetaMask, Phantom, Rabby and Coinbase Wallet for two weeks. Here is which crypto wallet extension is worth installing, which one charges the most to swap, and which one to avoid in 2026.",
+    "excerpt": "I tested four crypto wallet extensions with real transactions to find out which one keeps your funds safe, which one charges the most to swap, and which one has a 4.5-star rating the others can only dream of.",
+    "published_at": "2026-11-16T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-crypto-wallet-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-crypto-wallet-extensions-chrome-2026/featured.webp",
+    "reading_time": 19,
+    "read_time": 19,
+    "views": 0,
+    "tags": [
+      "Crypto wallets",
+      "Chrome extensions",
+      "Web3"
+    ],
+    "keywords": [
+      "best crypto wallet extensions chrome 2026",
+      "metamask vs phantom vs rabby",
+      "coinbase wallet chrome extension review",
+      "safest crypto wallet extension 2026"
+    ],
+    "canonicalPath": "/blog/best-crypto-wallet-extensions-chrome-2026",
+    "updated_at": "2026-11-16T22:00:00.000+00:00"
   },
   {
     "id": "c3662709-a120-4e2a-b145-4c3f8d01420c",
@@ -208,35 +237,6 @@
     "updated_at": "2026-11-16T22:00:00.000+00:00"
   },
   {
-    "id": "cd464cf3-ddb4-49f4-a4e6-dc75a5e77671",
-    "title": "Best Time Tracker Extensions for Chrome in 2026: Toggl Track vs Clockify vs RescueTime vs Harvest",
-    "slug": "best-time-tracker-extensions-chrome-2026",
-    "description": "Best time tracker extensions for Chrome in 2026: Toggl Track vs Clockify vs RescueTime vs Harvest compared on features, store ratings, pricing and privacy, after two weeks of real testing.",
-    "meta_description": "I tested Toggl Track, Clockify, RescueTime and Harvest for two weeks. Here is which time tracker is worth installing, which free plan quietly shrank in 2026, and which one was removed from the Chrome Web Store.",
-    "excerpt": "I ran four time tracker extensions through two weeks of real work to find out which one actually records your hours, which one is free in any meaningful sense, and which one disappeared from the Chrome Web Store entirely.",
-    "published_at": "2026-11-16T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-time-tracker-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-time-tracker-extensions-chrome-2026/featured.webp",
-    "reading_time": 22,
-    "read_time": 22,
-    "views": 0,
-    "tags": [
-      "Time tracking",
-      "Chrome extensions",
-      "Productivity"
-    ],
-    "keywords": [
-      "best time tracker extensions chrome 2026",
-      "toggl track vs clockify chrome",
-      "rescuetime chrome extension 2026",
-      "harvest time tracker chrome extension"
-    ],
-    "canonicalPath": "/blog/best-time-tracker-extensions-chrome-2026",
-    "updated_at": "2026-11-16T22:00:00.000+00:00"
-  },
-  {
     "id": "45981db6-ad17-4e8f-b2bd-70eac4f1486c",
     "title": "Best Authenticator Extensions for Chrome in 2026: Authenticator vs 2FA Authenticator vs 2FAS vs TOTP Authenticator",
     "slug": "best-authenticator-extensions-chrome-2026",
@@ -267,32 +267,32 @@
     "updated_at": "2026-11-16T22:00:00.000+00:00"
   },
   {
-    "id": "8730a22f-696b-47c4-9ace-78ebb39ff313",
-    "title": "Best Crypto Wallet Extensions for Chrome in 2026: MetaMask vs Phantom vs Rabby vs Coinbase Wallet",
-    "slug": "best-crypto-wallet-extensions-chrome-2026",
-    "description": "Best crypto wallet extensions for Chrome in 2026: MetaMask vs Phantom vs Rabby vs Coinbase Wallet compared on features, store ratings, swap fees, audits and security, after two weeks of real testing.",
-    "meta_description": "I tested MetaMask, Phantom, Rabby and Coinbase Wallet for two weeks. Here is which crypto wallet extension is worth installing, which one charges the most to swap, and which one to avoid in 2026.",
-    "excerpt": "I tested four crypto wallet extensions with real transactions to find out which one keeps your funds safe, which one charges the most to swap, and which one has a 4.5-star rating the others can only dream of.",
+    "id": "cd464cf3-ddb4-49f4-a4e6-dc75a5e77671",
+    "title": "Best Time Tracker Extensions for Chrome in 2026: Toggl Track vs Clockify vs RescueTime vs Harvest",
+    "slug": "best-time-tracker-extensions-chrome-2026",
+    "description": "Best time tracker extensions for Chrome in 2026: Toggl Track vs Clockify vs RescueTime vs Harvest compared on features, store ratings, pricing and privacy, after two weeks of real testing.",
+    "meta_description": "I tested Toggl Track, Clockify, RescueTime and Harvest for two weeks. Here is which time tracker is worth installing, which free plan quietly shrank in 2026, and which one was removed from the Chrome Web Store.",
+    "excerpt": "I ran four time tracker extensions through two weeks of real work to find out which one actually records your hours, which one is free in any meaningful sense, and which one disappeared from the Chrome Web Store entirely.",
     "published_at": "2026-11-16T22:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/best-crypto-wallet-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-crypto-wallet-extensions-chrome-2026/featured.webp",
-    "reading_time": 19,
-    "read_time": 19,
+    "image_url": "/content/images/best-time-tracker-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-time-tracker-extensions-chrome-2026/featured.webp",
+    "reading_time": 22,
+    "read_time": 22,
     "views": 0,
     "tags": [
-      "Crypto wallets",
+      "Time tracking",
       "Chrome extensions",
-      "Web3"
+      "Productivity"
     ],
     "keywords": [
-      "best crypto wallet extensions chrome 2026",
-      "metamask vs phantom vs rabby",
-      "coinbase wallet chrome extension review",
-      "safest crypto wallet extension 2026"
+      "best time tracker extensions chrome 2026",
+      "toggl track vs clockify chrome",
+      "rescuetime chrome extension 2026",
+      "harvest time tracker chrome extension"
     ],
-    "canonicalPath": "/blog/best-crypto-wallet-extensions-chrome-2026",
+    "canonicalPath": "/blog/best-time-tracker-extensions-chrome-2026",
     "updated_at": "2026-11-16T22:00:00.000+00:00"
   },
   {
@@ -322,6 +322,35 @@
       "chrome to do list extension"
     ],
     "canonicalPath": "/blog/best-todo-task-manager-extensions-chrome-2026",
+    "updated_at": "2026-11-13T22:00:00.000+00:00"
+  },
+  {
+    "id": "5a2e84ff-b2e4-4728-8132-66f4f959d1ef",
+    "title": "Best Translate Extensions for Chrome in 2026: Google Translate vs DeepL vs Mate Translate vs ImTranslator",
+    "slug": "best-translate-extensions-chrome-2026",
+    "description": "Best translate extensions for Chrome in 2026: Google Translate vs DeepL vs Mate Translate vs ImTranslator compared on language coverage, translation quality, free limits, store ratings and full-page translation, after two weeks of real testing.",
+    "meta_description": "I tested Google Translate, DeepL, Mate Translate and ImTranslator for two weeks. Here is which one translates naturally, which one still does full pages, and which one to avoid in 2026.",
+    "excerpt": "I spent two weeks translating real pages, PDFs and subtitles with four Chrome translation extensions to find out which one reads naturally, which one still translates a whole page, and which one has quietly fallen apart.",
+    "published_at": "2026-11-13T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-translate-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-translate-extensions-chrome-2026/featured.webp",
+    "reading_time": 18,
+    "read_time": 18,
+    "views": 0,
+    "tags": [
+      "Translation",
+      "Chrome extensions",
+      "Language tools"
+    ],
+    "keywords": [
+      "best translate extensions chrome 2026",
+      "google translate vs deepl chrome extension",
+      "deepl vs mate translate",
+      "chrome translate extension full page"
+    ],
+    "canonicalPath": "/blog/best-translate-extensions-chrome-2026",
     "updated_at": "2026-11-13T22:00:00.000+00:00"
   },
   {
@@ -412,33 +441,62 @@
     "updated_at": "2026-11-13T22:00:00.000+00:00"
   },
   {
-    "id": "5a2e84ff-b2e4-4728-8132-66f4f959d1ef",
-    "title": "Best Translate Extensions for Chrome in 2026: Google Translate vs DeepL vs Mate Translate vs ImTranslator",
-    "slug": "best-translate-extensions-chrome-2026",
-    "description": "Best translate extensions for Chrome in 2026: Google Translate vs DeepL vs Mate Translate vs ImTranslator compared on language coverage, translation quality, free limits, store ratings and full-page translation, after two weeks of real testing.",
-    "meta_description": "I tested Google Translate, DeepL, Mate Translate and ImTranslator for two weeks. Here is which one translates naturally, which one still does full pages, and which one to avoid in 2026.",
-    "excerpt": "I spent two weeks translating real pages, PDFs and subtitles with four Chrome translation extensions to find out which one reads naturally, which one still translates a whole page, and which one has quietly fallen apart.",
-    "published_at": "2026-11-13T22:00:00.000+00:00",
+    "id": "0b3d6999-4d3a-42ce-8128-c8275351ea78",
+    "title": "Best Grammar Checker Extensions for Chrome in 2026: Grammarly vs LanguageTool vs QuillBot vs ProWritingAid",
+    "slug": "best-grammar-checker-extensions-chrome-2026",
+    "description": "Best grammar checker extensions for Chrome in 2026: Grammarly vs LanguageTool vs QuillBot vs ProWritingAid compared on free limits, pricing, languages, accuracy and privacy, after three weeks of real writing.",
+    "meta_description": "I tested Grammarly, LanguageTool, QuillBot and ProWritingAid for three weeks. Here is which grammar checker is actually free, which one caught the most errors, and which one I kept.",
+    "excerpt": "I ran Grammarly, LanguageTool, QuillBot and ProWritingAid through the same emails, essays and client documents for three weeks to find out which one actually catches your mistakes, which free plan runs out first, and which one quietly went paid-only.",
+    "published_at": "2026-11-12T22:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/best-translate-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-translate-extensions-chrome-2026/featured.webp",
-    "reading_time": 18,
-    "read_time": 18,
+    "image_url": "/content/images/best-grammar-checker-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-grammar-checker-extensions-chrome-2026/featured.webp",
+    "reading_time": 21,
+    "read_time": 21,
     "views": 0,
     "tags": [
-      "Translation",
-      "Chrome extensions",
-      "Language tools"
+      "Grammar checker",
+      "Writing tools",
+      "Chrome extensions"
     ],
     "keywords": [
-      "best translate extensions chrome 2026",
-      "google translate vs deepl chrome extension",
-      "deepl vs mate translate",
-      "chrome translate extension full page"
+      "best grammar checker extensions chrome 2026",
+      "grammarly vs languagetool vs quillbot",
+      "prowritingaid chrome extension",
+      "grammar checker chrome free"
     ],
-    "canonicalPath": "/blog/best-translate-extensions-chrome-2026",
-    "updated_at": "2026-11-13T22:00:00.000+00:00"
+    "canonicalPath": "/blog/best-grammar-checker-extensions-chrome-2026",
+    "updated_at": "2026-11-12T22:00:00.000+00:00"
+  },
+  {
+    "id": "692abc73-66c7-49f6-9354-595f6c159857",
+    "title": "Best Password Manager Extensions for Chrome in 2026: 1Password vs Bitwarden vs Dashlane vs LastPass",
+    "slug": "best-password-manager-extensions-chrome-2026",
+    "description": "Best password manager extensions for Chrome in 2026: 1Password vs Bitwarden vs Dashlane vs LastPass compared on free limits, pricing after the 2026 price rises, store ratings, autofill, passkeys and breach history, after three weeks of real testing.",
+    "meta_description": "I tested 1Password, Bitwarden, Dashlane and LastPass for three weeks. Here is which password manager is actually free, which one raised its price in 2026, and which one I kept.",
+    "excerpt": "I ran four password managers through three weeks of real logins, imports, autofill tests and a phone-and-laptop switch to find out which vault is actually worth paying for, which free plan runs out first, and which one I would still trust with my bank login.",
+    "published_at": "2026-11-12T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-password-manager-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-password-manager-extensions-chrome-2026/featured.webp",
+    "reading_time": 21,
+    "read_time": 21,
+    "views": 0,
+    "tags": [
+      "Password managers",
+      "Chrome extensions",
+      "Online security"
+    ],
+    "keywords": [
+      "best password manager extensions chrome 2026",
+      "1password vs bitwarden vs dashlane",
+      "lastpass vs bitwarden free plan",
+      "chrome password manager extension"
+    ],
+    "canonicalPath": "/blog/best-password-manager-extensions-chrome-2026",
+    "updated_at": "2026-11-12T22:00:00.000+00:00"
   },
   {
     "id": "daf10201-737c-41d8-8501-9f1ae1026816",
@@ -499,64 +557,6 @@
     "updated_at": "2026-11-12T22:00:00.000+00:00"
   },
   {
-    "id": "0b3d6999-4d3a-42ce-8128-c8275351ea78",
-    "title": "Best Grammar Checker Extensions for Chrome in 2026: Grammarly vs LanguageTool vs QuillBot vs ProWritingAid",
-    "slug": "best-grammar-checker-extensions-chrome-2026",
-    "description": "Best grammar checker extensions for Chrome in 2026: Grammarly vs LanguageTool vs QuillBot vs ProWritingAid compared on free limits, pricing, languages, accuracy and privacy, after three weeks of real writing.",
-    "meta_description": "I tested Grammarly, LanguageTool, QuillBot and ProWritingAid for three weeks. Here is which grammar checker is actually free, which one caught the most errors, and which one I kept.",
-    "excerpt": "I ran Grammarly, LanguageTool, QuillBot and ProWritingAid through the same emails, essays and client documents for three weeks to find out which one actually catches your mistakes, which free plan runs out first, and which one quietly went paid-only.",
-    "published_at": "2026-11-12T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-grammar-checker-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-grammar-checker-extensions-chrome-2026/featured.webp",
-    "reading_time": 21,
-    "read_time": 21,
-    "views": 0,
-    "tags": [
-      "Grammar checker",
-      "Writing tools",
-      "Chrome extensions"
-    ],
-    "keywords": [
-      "best grammar checker extensions chrome 2026",
-      "grammarly vs languagetool vs quillbot",
-      "prowritingaid chrome extension",
-      "grammar checker chrome free"
-    ],
-    "canonicalPath": "/blog/best-grammar-checker-extensions-chrome-2026",
-    "updated_at": "2026-11-12T22:00:00.000+00:00"
-  },
-  {
-    "id": "692abc73-66c7-49f6-9354-595f6c159857",
-    "title": "Best Password Manager Extensions for Chrome in 2026: 1Password vs Bitwarden vs Dashlane vs LastPass",
-    "slug": "best-password-manager-extensions-chrome-2026",
-    "description": "Best password manager extensions for Chrome in 2026: 1Password vs Bitwarden vs Dashlane vs LastPass compared on free limits, pricing after the 2026 price rises, store ratings, autofill, passkeys and breach history, after three weeks of real testing.",
-    "meta_description": "I tested 1Password, Bitwarden, Dashlane and LastPass for three weeks. Here is which password manager is actually free, which one raised its price in 2026, and which one I kept.",
-    "excerpt": "I ran four password managers through three weeks of real logins, imports, autofill tests and a phone-and-laptop switch to find out which vault is actually worth paying for, which free plan runs out first, and which one I would still trust with my bank login.",
-    "published_at": "2026-11-12T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-password-manager-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-password-manager-extensions-chrome-2026/featured.webp",
-    "reading_time": 21,
-    "read_time": 21,
-    "views": 0,
-    "tags": [
-      "Password managers",
-      "Chrome extensions",
-      "Online security"
-    ],
-    "keywords": [
-      "best password manager extensions chrome 2026",
-      "1password vs bitwarden vs dashlane",
-      "lastpass vs bitwarden free plan",
-      "chrome password manager extension"
-    ],
-    "canonicalPath": "/blog/best-password-manager-extensions-chrome-2026",
-    "updated_at": "2026-11-12T22:00:00.000+00:00"
-  },
-  {
     "id": "8bc1f7c4-c544-46d2-b858-5cefffe2d03d",
     "title": "Best PDF Editor Extensions for Chrome in 2026: Smallpdf vs Kami vs Lumin PDF vs PDFgear",
     "slug": "best-pdf-editor-extensions-chrome-2026",
@@ -586,32 +586,32 @@
     "updated_at": "2026-11-12T22:00:00.000+00:00"
   },
   {
-    "id": "c6201399-b690-4526-8775-f699281aab3b",
-    "title": "Best AI Summarizer Extensions for Chrome in 2026: Perplexity vs SciSpace vs Glasp",
-    "slug": "best-ai-summarizer-extensions-chrome-2026",
-    "description": "Best AI summarizer extensions for Chrome in 2026: Perplexity vs SciSpace vs Glasp compared on summarization quality, free limits, pricing, and privacy, after three weeks of real reading.",
-    "meta_description": "I tested Perplexity, SciSpace and Glasp for three weeks. Here is which AI summarizer actually saves you time, which one is built for research, and which one I kept.",
-    "excerpt": "I ran three AI summarizers through the same stack of articles, papers and videos for three weeks to find out which one actually saves you time, which one is built for researchers, and which one makes your highlights public by default.",
+    "id": "c511ef24-b487-4770-a97b-38ce6d75267d",
+    "title": "Best New Tab Dashboard Extensions for Chrome in 2026: Momentum vs Bonjourr vs Tabliss",
+    "slug": "best-new-tab-dashboard-extensions-chrome-2026",
+    "description": "Best new tab dashboard extensions for Chrome in 2026: Momentum vs Bonjourr vs Tabliss compared on focus features, free limits, pricing, and privacy, after three weeks of daily use.",
+    "meta_description": "I tested Momentum, Bonjourr and Tabliss for three weeks. Here is which new tab dashboard actually helps you focus, which one is free forever, and which one I kept.",
+    "excerpt": "I ran three new tab dashboards side by side for three weeks to find out which one actually helps you focus, which one is free forever, and which one has not been updated since 2022.",
     "published_at": "2026-11-09T22:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/best-ai-summarizer-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-ai-summarizer-extensions-chrome-2026/featured.webp",
-    "reading_time": 16,
-    "read_time": 16,
+    "image_url": "/content/images/best-new-tab-dashboard-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-new-tab-dashboard-extensions-chrome-2026/featured.webp",
+    "reading_time": 15,
+    "read_time": 15,
     "views": 0,
     "tags": [
-      "AI summarizer",
-      "Reading tools",
+      "New tab dashboard",
+      "Productivity extensions",
       "Chrome extensions"
     ],
     "keywords": [
-      "best ai summarizer extensions chrome 2026",
-      "perplexity vs scispace vs glasp",
-      "summarize youtube videos chrome",
-      "ai summarize articles chrome extension"
+      "best new tab dashboard extensions chrome 2026",
+      "momentum vs bonjourr vs tabliss",
+      "new tab page chrome extension",
+      "minimalist start page chrome"
     ],
-    "canonicalPath": "/blog/best-ai-summarizer-extensions-chrome-2026",
+    "canonicalPath": "/blog/best-new-tab-dashboard-extensions-chrome-2026",
     "updated_at": "2026-11-09T22:00:00.000+00:00"
   },
   {
@@ -644,32 +644,32 @@
     "updated_at": "2026-11-09T22:00:00.000+00:00"
   },
   {
-    "id": "c511ef24-b487-4770-a97b-38ce6d75267d",
-    "title": "Best New Tab Dashboard Extensions for Chrome in 2026: Momentum vs Bonjourr vs Tabliss",
-    "slug": "best-new-tab-dashboard-extensions-chrome-2026",
-    "description": "Best new tab dashboard extensions for Chrome in 2026: Momentum vs Bonjourr vs Tabliss compared on focus features, free limits, pricing, and privacy, after three weeks of daily use.",
-    "meta_description": "I tested Momentum, Bonjourr and Tabliss for three weeks. Here is which new tab dashboard actually helps you focus, which one is free forever, and which one I kept.",
-    "excerpt": "I ran three new tab dashboards side by side for three weeks to find out which one actually helps you focus, which one is free forever, and which one has not been updated since 2022.",
+    "id": "227ec46b-df2f-4789-9c5b-3632006874b6",
+    "title": "Best AI Meeting Notes Extensions for Chrome in 2026: Scribbl vs Tactiq vs Fireflies vs Otter",
+    "slug": "best-ai-meeting-notes-extensions-chrome-2026",
+    "description": "Best AI meeting notes extensions for Chrome in 2026: Scribbl vs Tactiq vs Fireflies vs Otter compared on free limits, bot vs no-bot recording, pricing, languages, and privacy, after three weeks of real meetings.",
+    "meta_description": "I tested Scribbl, Tactiq, Fireflies and Otter for three weeks. Here is which AI meeting note taker is actually free, which one works without a bot, and which one I kept.",
+    "excerpt": "I ran four AI meeting note takers through real calls for three weeks to find out which one writes notes you can actually trust, which one never needs a bot in your meeting, and which free plan runs out first.",
     "published_at": "2026-11-09T22:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/best-new-tab-dashboard-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-new-tab-dashboard-extensions-chrome-2026/featured.webp",
-    "reading_time": 15,
-    "read_time": 15,
+    "image_url": "/content/images/best-ai-meeting-notes-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-ai-meeting-notes-extensions-chrome-2026/featured.webp",
+    "reading_time": 17,
+    "read_time": 17,
     "views": 0,
     "tags": [
-      "New tab dashboard",
-      "Productivity extensions",
+      "AI meeting notes",
+      "Meeting transcription",
       "Chrome extensions"
     ],
     "keywords": [
-      "best new tab dashboard extensions chrome 2026",
-      "momentum vs bonjourr vs tabliss",
-      "new tab page chrome extension",
-      "minimalist start page chrome"
+      "best ai meeting notes extensions chrome 2026",
+      "scribbl vs tactiq vs fireflies",
+      "otter ai chrome extension",
+      "ai note taker google meet"
     ],
-    "canonicalPath": "/blog/best-new-tab-dashboard-extensions-chrome-2026",
+    "canonicalPath": "/blog/best-ai-meeting-notes-extensions-chrome-2026",
     "updated_at": "2026-11-09T22:00:00.000+00:00"
   },
   {
@@ -702,90 +702,61 @@
     "updated_at": "2026-11-09T22:00:00.000+00:00"
   },
   {
-    "id": "227ec46b-df2f-4789-9c5b-3632006874b6",
-    "title": "Best AI Meeting Notes Extensions for Chrome in 2026: Scribbl vs Tactiq vs Fireflies vs Otter",
-    "slug": "best-ai-meeting-notes-extensions-chrome-2026",
-    "description": "Best AI meeting notes extensions for Chrome in 2026: Scribbl vs Tactiq vs Fireflies vs Otter compared on free limits, bot vs no-bot recording, pricing, languages, and privacy, after three weeks of real meetings.",
-    "meta_description": "I tested Scribbl, Tactiq, Fireflies and Otter for three weeks. Here is which AI meeting note taker is actually free, which one works without a bot, and which one I kept.",
-    "excerpt": "I ran four AI meeting note takers through real calls for three weeks to find out which one writes notes you can actually trust, which one never needs a bot in your meeting, and which free plan runs out first.",
+    "id": "c6201399-b690-4526-8775-f699281aab3b",
+    "title": "Best AI Summarizer Extensions for Chrome in 2026: Perplexity vs SciSpace vs Glasp",
+    "slug": "best-ai-summarizer-extensions-chrome-2026",
+    "description": "Best AI summarizer extensions for Chrome in 2026: Perplexity vs SciSpace vs Glasp compared on summarization quality, free limits, pricing, and privacy, after three weeks of real reading.",
+    "meta_description": "I tested Perplexity, SciSpace and Glasp for three weeks. Here is which AI summarizer actually saves you time, which one is built for research, and which one I kept.",
+    "excerpt": "I ran three AI summarizers through the same stack of articles, papers and videos for three weeks to find out which one actually saves you time, which one is built for researchers, and which one makes your highlights public by default.",
     "published_at": "2026-11-09T22:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/best-ai-meeting-notes-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-ai-meeting-notes-extensions-chrome-2026/featured.webp",
-    "reading_time": 17,
-    "read_time": 17,
+    "image_url": "/content/images/best-ai-summarizer-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-ai-summarizer-extensions-chrome-2026/featured.webp",
+    "reading_time": 16,
+    "read_time": 16,
     "views": 0,
     "tags": [
-      "AI meeting notes",
-      "Meeting transcription",
+      "AI summarizer",
+      "Reading tools",
       "Chrome extensions"
     ],
     "keywords": [
-      "best ai meeting notes extensions chrome 2026",
-      "scribbl vs tactiq vs fireflies",
-      "otter ai chrome extension",
-      "ai note taker google meet"
+      "best ai summarizer extensions chrome 2026",
+      "perplexity vs scispace vs glasp",
+      "summarize youtube videos chrome",
+      "ai summarize articles chrome extension"
     ],
-    "canonicalPath": "/blog/best-ai-meeting-notes-extensions-chrome-2026",
+    "canonicalPath": "/blog/best-ai-summarizer-extensions-chrome-2026",
     "updated_at": "2026-11-09T22:00:00.000+00:00"
   },
   {
-    "id": "46f6c0e3-f161-4e0a-ba01-1f54bdaa554c",
-    "title": "Best Clipboard Manager Extensions for Chrome in 2026: Clipboard History Pro vs Clipboard Manager Pro vs Clipboard History Manager vs Copy History +",
-    "slug": "best-clipboard-manager-extensions-chrome-2026",
-    "description": "Best clipboard manager extensions for Chrome in 2026: Clipboard History Pro vs Clipboard Manager Pro vs Clipboard History Manager vs Copy History + compared on history size, search, pricing, and privacy, after two weeks of real use.",
-    "meta_description": "I tested Clipboard History Pro, Clipboard Manager Pro, Clipboard History Manager and Copy History + in Chrome for two weeks. Here is which clipboard manager saves everything, which searches fastest, and which one I kept.",
-    "excerpt": "I ran four clipboard manager extensions side by side in Chrome for two weeks to find out which one actually saves everything you copy, which one searches it fastest, and which one you can trust with your passwords.",
+    "id": "33218a8c-43fc-4b31-b549-ed443d503fb9",
+    "title": "Best Calendar Extensions for Chrome in 2026: Checker Plus vs Button vs Calendly vs Reclaim",
+    "slug": "best-calendar-extensions-chrome-2026",
+    "description": "Best calendar extensions for Chrome in 2026: Checker Plus vs Button for Google Calendar vs Calendly vs Reclaim AI compared on notifications, scheduling, free limits, pricing, and privacy, after three weeks of real use.",
+    "meta_description": "I tested Checker Plus, Button for Google Calendar, Calendly and Reclaim AI for three weeks. Here is which calendar extension stops missed meetings, which is free, and which one I kept.",
+    "excerpt": "I ran four calendar extensions side by side for three weeks to find out which one actually stops you missing meetings, which one just adds a button, and which one is worth paying for.",
     "published_at": "2026-11-07T22:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/best-clipboard-manager-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-clipboard-manager-extensions-chrome-2026/featured.webp",
-    "reading_time": 21,
-    "read_time": 21,
+    "image_url": "/content/images/best-calendar-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-calendar-extensions-chrome-2026/featured.webp",
+    "reading_time": 16,
+    "read_time": 16,
     "views": 0,
     "tags": [
-      "Clipboard manager",
-      "Chrome extensions",
-      "Clipboard History Pro"
+      "Calendar extensions",
+      "Google Calendar",
+      "Scheduling tools"
     ],
     "keywords": [
-      "best clipboard manager extensions chrome 2026",
-      "clipboard history pro vs clipboard manager pro",
-      "chrome clipboard history extension",
-      "copy paste history chrome extension"
+      "best calendar extensions chrome 2026",
+      "checker plus vs calendly",
+      "google calendar chrome extension",
+      "calendar scheduling extension chrome"
     ],
-    "canonicalPath": "/blog/best-clipboard-manager-extensions-chrome-2026",
-    "updated_at": "2026-11-07T22:00:00.000+00:00"
-  },
-  {
-    "id": "cd68a73b-7fe6-4e6d-be77-112da7f31ac6",
-    "title": "Best Session Manager Extensions for Chrome in 2026: Session Buddy vs Tab Session Manager vs Workona vs Toby",
-    "slug": "best-session-manager-extensions-chrome-2026",
-    "description": "Best session manager extensions for Chrome in 2026: Session Buddy vs Tab Session Manager vs Workona vs Toby compared on restore reliability, auto-save, sync, free limits and pricing, after three weeks of real use.",
-    "meta_description": "I tested Session Buddy, Tab Session Manager, Workona and Toby in Chrome for three weeks. Here is which session manager restores your tabs, which syncs, and which one I kept.",
-    "excerpt": "I ran four session managers side by side in Chrome for three weeks — through crashes, project switches and a 60-tab research pile — to find out which one actually brings your tabs back, and which one just promises to.",
-    "published_at": "2026-11-07T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-session-manager-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-session-manager-extensions-chrome-2026/featured.webp",
-    "reading_time": 22,
-    "read_time": 22,
-    "views": 0,
-    "tags": [
-      "Session manager",
-      "Chrome extensions",
-      "Tab management"
-    ],
-    "keywords": [
-      "best session manager extensions chrome 2026",
-      "session buddy vs tab session manager",
-      "workona vs toby chrome",
-      "save restore browser sessions chrome"
-    ],
-    "canonicalPath": "/blog/best-session-manager-extensions-chrome-2026",
+    "canonicalPath": "/blog/best-calendar-extensions-chrome-2026",
     "updated_at": "2026-11-07T22:00:00.000+00:00"
   },
   {
@@ -818,35 +789,6 @@
     "updated_at": "2026-11-07T22:00:00.000+00:00"
   },
   {
-    "id": "33218a8c-43fc-4b31-b549-ed443d503fb9",
-    "title": "Best Calendar Extensions for Chrome in 2026: Checker Plus vs Button vs Calendly vs Reclaim",
-    "slug": "best-calendar-extensions-chrome-2026",
-    "description": "Best calendar extensions for Chrome in 2026: Checker Plus vs Button for Google Calendar vs Calendly vs Reclaim AI compared on notifications, scheduling, free limits, pricing, and privacy, after three weeks of real use.",
-    "meta_description": "I tested Checker Plus, Button for Google Calendar, Calendly and Reclaim AI for three weeks. Here is which calendar extension stops missed meetings, which is free, and which one I kept.",
-    "excerpt": "I ran four calendar extensions side by side for three weeks to find out which one actually stops you missing meetings, which one just adds a button, and which one is worth paying for.",
-    "published_at": "2026-11-07T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-calendar-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-calendar-extensions-chrome-2026/featured.webp",
-    "reading_time": 16,
-    "read_time": 16,
-    "views": 0,
-    "tags": [
-      "Calendar extensions",
-      "Google Calendar",
-      "Scheduling tools"
-    ],
-    "keywords": [
-      "best calendar extensions chrome 2026",
-      "checker plus vs calendly",
-      "google calendar chrome extension",
-      "calendar scheduling extension chrome"
-    ],
-    "canonicalPath": "/blog/best-calendar-extensions-chrome-2026",
-    "updated_at": "2026-11-07T22:00:00.000+00:00"
-  },
-  {
     "id": "1b840f73-ebcb-4d0f-8476-80284961d5f3",
     "title": "Best Music Extensions for Chrome in 2026: Volume Master vs Airs Audio vs Equalizer for Chrome vs Advanced Audio Equalizer",
     "slug": "best-music-extensions-chrome-2026",
@@ -873,6 +815,64 @@
       "best volume booster chrome extension"
     ],
     "canonicalPath": "/blog/best-music-extensions-chrome-2026",
+    "updated_at": "2026-11-07T22:00:00.000+00:00"
+  },
+  {
+    "id": "cd68a73b-7fe6-4e6d-be77-112da7f31ac6",
+    "title": "Best Session Manager Extensions for Chrome in 2026: Session Buddy vs Tab Session Manager vs Workona vs Toby",
+    "slug": "best-session-manager-extensions-chrome-2026",
+    "description": "Best session manager extensions for Chrome in 2026: Session Buddy vs Tab Session Manager vs Workona vs Toby compared on restore reliability, auto-save, sync, free limits and pricing, after three weeks of real use.",
+    "meta_description": "I tested Session Buddy, Tab Session Manager, Workona and Toby in Chrome for three weeks. Here is which session manager restores your tabs, which syncs, and which one I kept.",
+    "excerpt": "I ran four session managers side by side in Chrome for three weeks — through crashes, project switches and a 60-tab research pile — to find out which one actually brings your tabs back, and which one just promises to.",
+    "published_at": "2026-11-07T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-session-manager-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-session-manager-extensions-chrome-2026/featured.webp",
+    "reading_time": 22,
+    "read_time": 22,
+    "views": 0,
+    "tags": [
+      "Session manager",
+      "Chrome extensions",
+      "Tab management"
+    ],
+    "keywords": [
+      "best session manager extensions chrome 2026",
+      "session buddy vs tab session manager",
+      "workona vs toby chrome",
+      "save restore browser sessions chrome"
+    ],
+    "canonicalPath": "/blog/best-session-manager-extensions-chrome-2026",
+    "updated_at": "2026-11-07T22:00:00.000+00:00"
+  },
+  {
+    "id": "46f6c0e3-f161-4e0a-ba01-1f54bdaa554c",
+    "title": "Best Clipboard Manager Extensions for Chrome in 2026: Clipboard History Pro vs Clipboard Manager Pro vs Clipboard History Manager vs Copy History +",
+    "slug": "best-clipboard-manager-extensions-chrome-2026",
+    "description": "Best clipboard manager extensions for Chrome in 2026: Clipboard History Pro vs Clipboard Manager Pro vs Clipboard History Manager vs Copy History + compared on history size, search, pricing, and privacy, after two weeks of real use.",
+    "meta_description": "I tested Clipboard History Pro, Clipboard Manager Pro, Clipboard History Manager and Copy History + in Chrome for two weeks. Here is which clipboard manager saves everything, which searches fastest, and which one I kept.",
+    "excerpt": "I ran four clipboard manager extensions side by side in Chrome for two weeks to find out which one actually saves everything you copy, which one searches it fastest, and which one you can trust with your passwords.",
+    "published_at": "2026-11-07T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-clipboard-manager-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-clipboard-manager-extensions-chrome-2026/featured.webp",
+    "reading_time": 21,
+    "read_time": 21,
+    "views": 0,
+    "tags": [
+      "Clipboard manager",
+      "Chrome extensions",
+      "Clipboard History Pro"
+    ],
+    "keywords": [
+      "best clipboard manager extensions chrome 2026",
+      "clipboard history pro vs clipboard manager pro",
+      "chrome clipboard history extension",
+      "copy paste history chrome extension"
+    ],
+    "canonicalPath": "/blog/best-clipboard-manager-extensions-chrome-2026",
     "updated_at": "2026-11-07T22:00:00.000+00:00"
   },
   {
@@ -934,35 +934,6 @@
     "updated_at": "2026-11-06T22:00:00.000+00:00"
   },
   {
-    "id": "6f2d43b2-0c17-4d45-b9dd-24b9596d4fc9",
-    "title": "Best Coupon and Cashback Extensions for Chrome in 2026: Rakuten vs Honey vs Capital One Shopping vs Piggy",
-    "slug": "best-coupon-cashback-extensions-chrome-2026",
-    "description": "Best coupon and cashback extensions for Chrome in 2026: Rakuten vs Honey vs Capital One Shopping vs Piggy compared on real savings, payout types, store coverage and the Honey lawsuit.",
-    "meta_description": "I tested Rakuten, Honey, Capital One Shopping and Piggy for four weeks. Here is which coupon and cashback extension saves the most, and why Honey is in trouble.",
-    "excerpt": "I ran Rakuten, Honey, Capital One Shopping and Piggy on the same browser for four weeks to find out which one actually puts money back in your pocket — and which one you should uninstall.",
-    "published_at": "2026-11-06T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-coupon-cashback-extensions-chrome-2026/featured.webp",
-    "featured_image": "/content/images/best-coupon-cashback-extensions-chrome-2026/featured.webp",
-    "reading_time": 16,
-    "read_time": 16,
-    "views": 0,
-    "tags": [
-      "Coupon extensions",
-      "Cashback",
-      "Shopping extensions"
-    ],
-    "keywords": [
-      "best coupon extensions chrome 2026",
-      "rakuten vs honey vs capital one shopping",
-      "cashback chrome extension",
-      "honey vs rakuten savings"
-    ],
-    "canonicalPath": "/blog/best-coupon-cashback-extensions-chrome-2026",
-    "updated_at": "2026-11-06T22:00:00.000+00:00"
-  },
-  {
     "id": "fbbae246-1b10-4436-bb94-ea6e3d54881d",
     "title": "Best Price Tracker Extensions for Chrome in 2026: Keepa vs CamelCamelCamel vs PriceHistory vs BuyHatke",
     "slug": "best-price-tracker-extensions-chrome-2026",
@@ -989,6 +960,35 @@
       "price drop alert extension"
     ],
     "canonicalPath": "/blog/best-price-tracker-extensions-chrome-2026",
+    "updated_at": "2026-11-06T22:00:00.000+00:00"
+  },
+  {
+    "id": "6f2d43b2-0c17-4d45-b9dd-24b9596d4fc9",
+    "title": "Best Coupon and Cashback Extensions for Chrome in 2026: Rakuten vs Honey vs Capital One Shopping vs Piggy",
+    "slug": "best-coupon-cashback-extensions-chrome-2026",
+    "description": "Best coupon and cashback extensions for Chrome in 2026: Rakuten vs Honey vs Capital One Shopping vs Piggy compared on real savings, payout types, store coverage and the Honey lawsuit.",
+    "meta_description": "I tested Rakuten, Honey, Capital One Shopping and Piggy for four weeks. Here is which coupon and cashback extension saves the most, and why Honey is in trouble.",
+    "excerpt": "I ran Rakuten, Honey, Capital One Shopping and Piggy on the same browser for four weeks to find out which one actually puts money back in your pocket — and which one you should uninstall.",
+    "published_at": "2026-11-06T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-coupon-cashback-extensions-chrome-2026/featured.webp",
+    "featured_image": "/content/images/best-coupon-cashback-extensions-chrome-2026/featured.webp",
+    "reading_time": 16,
+    "read_time": 16,
+    "views": 0,
+    "tags": [
+      "Coupon extensions",
+      "Cashback",
+      "Shopping extensions"
+    ],
+    "keywords": [
+      "best coupon extensions chrome 2026",
+      "rakuten vs honey vs capital one shopping",
+      "cashback chrome extension",
+      "honey vs rakuten savings"
+    ],
+    "canonicalPath": "/blog/best-coupon-cashback-extensions-chrome-2026",
     "updated_at": "2026-11-06T22:00:00.000+00:00"
   },
   {
@@ -1050,6 +1050,35 @@
     "updated_at": "2026-11-06T22:00:00.000+00:00"
   },
   {
+    "id": "8f6eced2-279b-4078-99e3-e831b85cd177",
+    "title": "Raindrop.io vs Notion Web Clipper vs Obsidian Web Clipper: The Save-For-Later Showdown",
+    "slug": "raindrop-vs-notion-vs-obsidian-web-clipper-2026",
+    "description": "Raindrop.io vs Notion Web Clipper vs Obsidian Web Clipper in 2026: capture quality, search, pricing, and which save-for-later tool still has your links a month later.",
+    "meta_description": "Raindrop.io vs Notion Web Clipper vs Obsidian Web Clipper in 2026: which save-for-later tool keeps your links, which keeps only a title, and which one I kept.",
+    "excerpt": "I saved the same fifty articles, videos and pages three ways — Raindrop.io, Notion Web Clipper and Obsidian Web Clipper — and then tried to find them again a month later. One of them kept everything. One of them kept almost nothing. One of them asked me to build my own filing system first.",
+    "published_at": "2026-11-06T22:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/raindrop-vs-notion-vs-obsidian-web-clipper-2026/featured.webp",
+    "featured_image": "/content/images/raindrop-vs-notion-vs-obsidian-web-clipper-2026/featured.webp",
+    "reading_time": 12,
+    "read_time": 12,
+    "views": 0,
+    "tags": [
+      "web clipper Chrome",
+      "Raindrop.io vs Notion",
+      "Obsidian Web Clipper"
+    ],
+    "keywords": [
+      "raindrop vs notion vs obsidian web clipper",
+      "best web clipper chrome 2026",
+      "save for later chrome extension",
+      "raindrop.io chrome extension"
+    ],
+    "canonicalPath": "/blog/raindrop-vs-notion-vs-obsidian-web-clipper-2026",
+    "updated_at": "2026-11-06T22:00:00.000+00:00"
+  },
+  {
     "id": "72587031-5ea4-489a-b5a5-64ec30b91177",
     "title": "LeechBlock NG vs StayFocusd vs BlockSite: Which Distraction Blocker Actually Works",
     "slug": "leechblock-vs-stayfocusd-vs-blocksite-2026",
@@ -1108,35 +1137,6 @@
     "updated_at": "2026-11-06T22:00:00.000+00:00"
   },
   {
-    "id": "8f6eced2-279b-4078-99e3-e831b85cd177",
-    "title": "Raindrop.io vs Notion Web Clipper vs Obsidian Web Clipper: The Save-For-Later Showdown",
-    "slug": "raindrop-vs-notion-vs-obsidian-web-clipper-2026",
-    "description": "Raindrop.io vs Notion Web Clipper vs Obsidian Web Clipper in 2026: capture quality, search, pricing, and which save-for-later tool still has your links a month later.",
-    "meta_description": "Raindrop.io vs Notion Web Clipper vs Obsidian Web Clipper in 2026: which save-for-later tool keeps your links, which keeps only a title, and which one I kept.",
-    "excerpt": "I saved the same fifty articles, videos and pages three ways — Raindrop.io, Notion Web Clipper and Obsidian Web Clipper — and then tried to find them again a month later. One of them kept everything. One of them kept almost nothing. One of them asked me to build my own filing system first.",
-    "published_at": "2026-11-06T22:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/raindrop-vs-notion-vs-obsidian-web-clipper-2026/featured.webp",
-    "featured_image": "/content/images/raindrop-vs-notion-vs-obsidian-web-clipper-2026/featured.webp",
-    "reading_time": 12,
-    "read_time": 12,
-    "views": 0,
-    "tags": [
-      "web clipper Chrome",
-      "Raindrop.io vs Notion",
-      "Obsidian Web Clipper"
-    ],
-    "keywords": [
-      "raindrop vs notion vs obsidian web clipper",
-      "best web clipper chrome 2026",
-      "save for later chrome extension",
-      "raindrop.io chrome extension"
-    ],
-    "canonicalPath": "/blog/raindrop-vs-notion-vs-obsidian-web-clipper-2026",
-    "updated_at": "2026-11-06T22:00:00.000+00:00"
-  },
-  {
     "id": "ae63140e-bcdd-4895-b85d-e8bed045d57e",
     "title": "5 Underrated Chrome Extensions Worth Installing in November 2026",
     "slug": "underrated-chrome-extensions-2026",
@@ -1164,36 +1164,6 @@
     ],
     "canonicalPath": "/blog/underrated-chrome-extensions-2026",
     "updated_at": "2026-11-06T22:00:00.000+00:00"
-  },
-  {
-    "id": "045dba85-fda4-4529-af0b-a776680da3fb",
-    "title": "Sider vs Monica vs Merlin in 2026: Which AI Sidebar Deserves a Place in Your Browser?",
-    "slug": "sider-vs-monica-vs-merlin-best-ai-sidebar-chrome-2026",
-    "description": "An honest comparison of the three leading AI sidebar extensions for Chrome in 2026: Sider, Monica, and Merlin. Features, pricing, model access, and which one fits your workflow.",
-    "meta_description": "Sider vs Monica vs Merlin compared honestly: multi-model access, pricing, free tiers, and which AI sidebar fits writers, researchers, and casual users.",
-    "excerpt": "Three AI sidebars dominate Chrome in 2026 — Sider, Monica, and Merlin. They look similar, but they're built for different people. Here's how they actually differ.",
-    "published_at": "2026-10-16T22:00:00.000+00:00",
-    "category": "AI Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/sider-vs-monica-vs-merlin-best-ai-sidebar-chrome-2026/featured.webp",
-    "featured_image": "/content/images/sider-vs-monica-vs-merlin-best-ai-sidebar-chrome-2026/featured.webp",
-    "reading_time": 10,
-    "read_time": 10,
-    "views": 0,
-    "tags": [
-      "Sider AI",
-      "Monica AI",
-      "Merlin AI",
-      "AI sidebar"
-    ],
-    "keywords": [
-      "sider vs monica vs merlin",
-      "best ai sidebar chrome 2026",
-      "ai browser assistant comparison",
-      "sider ai vs monica"
-    ],
-    "canonicalPath": "/blog/sider-vs-monica-vs-merlin-best-ai-sidebar-chrome-2026",
-    "updated_at": "2026-10-16T22:00:00.000+00:00"
   },
   {
     "id": "689fdeea-4435-4368-8c12-e5e595763afb",
@@ -1254,35 +1224,34 @@
     "updated_at": "2026-10-16T22:00:00.000+00:00"
   },
   {
-    "id": "auto-currency-converter-chrome-extensions",
-    "title": "Auto Currency Converter Chrome Extensions: See Prices in Your Currency (2026)",
-    "slug": "auto-currency-converter-chrome-extensions",
-    "description": "Currency converter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Currency converter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for currency converter chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-29T00:00:00.000Z",
-    "category": "Shopping & Deals",
+    "id": "045dba85-fda4-4529-af0b-a776680da3fb",
+    "title": "Sider vs Monica vs Merlin in 2026: Which AI Sidebar Deserves a Place in Your Browser?",
+    "slug": "sider-vs-monica-vs-merlin-best-ai-sidebar-chrome-2026",
+    "description": "An honest comparison of the three leading AI sidebar extensions for Chrome in 2026: Sider, Monica, and Merlin. Features, pricing, model access, and which one fits your workflow.",
+    "meta_description": "Sider vs Monica vs Merlin compared honestly: multi-model access, pricing, free tiers, and which AI sidebar fits writers, researchers, and casual users.",
+    "excerpt": "Three AI sidebars dominate Chrome in 2026 — Sider, Monica, and Merlin. They look similar, but they're built for different people. Here's how they actually differ.",
+    "published_at": "2026-10-16T22:00:00.000+00:00",
+    "category": "AI Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/auto-currency-converter-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/auto-currency-converter-chrome-extensions/featured.webp",
-    "reading_time": "19",
-    "read_time": "19",
+    "image_url": "/content/images/sider-vs-monica-vs-merlin-best-ai-sidebar-chrome-2026/featured.webp",
+    "featured_image": "/content/images/sider-vs-monica-vs-merlin-best-ai-sidebar-chrome-2026/featured.webp",
+    "reading_time": 10,
+    "read_time": 10,
     "views": 0,
     "tags": [
-      "Currency Converter Chrome Extension",
-      "Auto Convert Prices Chrome",
-      "Exchange Rate Extension Chrome",
-      "Price Converter While Shopping Chrome"
+      "Sider AI",
+      "Monica AI",
+      "Merlin AI",
+      "AI sidebar"
     ],
     "keywords": [
-      "currency converter chrome extension",
-      "auto convert prices chrome",
-      "exchange rate extension chrome",
-      "price converter while shopping chrome",
-      "multi currency browser tool"
+      "sider vs monica vs merlin",
+      "best ai sidebar chrome 2026",
+      "ai browser assistant comparison",
+      "sider ai vs monica"
     ],
-    "canonicalPath": "/blog/auto-currency-converter-chrome-extensions",
-    "updated_at": "2026-09-29T12:26:37.000Z"
+    "canonicalPath": "/blog/sider-vs-monica-vs-merlin-best-ai-sidebar-chrome-2026",
+    "updated_at": "2026-10-16T22:00:00.000+00:00"
   },
   {
     "id": "chrome-command-palette-extensions",
@@ -1313,6 +1282,37 @@
       "keyboard command launcher chrome"
     ],
     "canonicalPath": "/blog/chrome-command-palette-extensions",
+    "updated_at": "2026-09-29T12:26:37.000Z"
+  },
+  {
+    "id": "auto-currency-converter-chrome-extensions",
+    "title": "Auto Currency Converter Chrome Extensions: See Prices in Your Currency (2026)",
+    "slug": "auto-currency-converter-chrome-extensions",
+    "description": "Currency converter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Currency converter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for currency converter chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-29T00:00:00.000Z",
+    "category": "Shopping & Deals",
+    "author": "James Mitchell",
+    "image_url": "/content/images/auto-currency-converter-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/auto-currency-converter-chrome-extensions/featured.webp",
+    "reading_time": "19",
+    "read_time": "19",
+    "views": 0,
+    "tags": [
+      "Currency Converter Chrome Extension",
+      "Auto Convert Prices Chrome",
+      "Exchange Rate Extension Chrome",
+      "Price Converter While Shopping Chrome"
+    ],
+    "keywords": [
+      "currency converter chrome extension",
+      "auto convert prices chrome",
+      "exchange rate extension chrome",
+      "price converter while shopping chrome",
+      "multi currency browser tool"
+    ],
+    "canonicalPath": "/blog/auto-currency-converter-chrome-extensions",
     "updated_at": "2026-09-29T12:26:37.000Z"
   },
   {
@@ -1348,34 +1348,34 @@
     "updated_at": "2026-08-25T12:00:00+01:00"
   },
   {
-    "id": "screenshot-ocr-text-extractor-extensions",
-    "title": "Screenshot-to-Text OCR Extensions: Copy Any Text From Any Image",
-    "slug": "screenshot-ocr-text-extractor-extensions",
-    "description": "Ocr chrome extension screenshot — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Ocr chrome extension screenshot — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for ocr chrome extension screenshot: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "id": "chrome-autoscroll-reading-aids",
+    "title": "Autoscroll & Reading Aid Extensions: Hands-Free Long Reads",
+    "slug": "chrome-autoscroll-reading-aids",
+    "description": "Autoscroll chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Autoscroll chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for autoscroll chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
     "published_at": "2026-09-27T00:00:00.000Z",
-    "category": "Browser Tools",
+    "category": "Accessibility",
     "author": "James Mitchell",
-    "image_url": "/content/images/screenshot-ocr-text-extractor-extensions/featured.webp",
-    "featured_image": "/content/images/screenshot-ocr-text-extractor-extensions/featured.webp",
-    "reading_time": "22",
-    "read_time": "22",
+    "image_url": "/content/images/chrome-autoscroll-reading-aids/featured.webp",
+    "featured_image": "/content/images/chrome-autoscroll-reading-aids/featured.webp",
+    "reading_time": "17",
+    "read_time": "17",
     "views": 0,
     "tags": [
-      "Ocr Chrome Extension Screenshot",
-      "Copy Text From Image Chrome",
-      "Text Extractor Extension",
-      "Image To Text Chrome Tool"
+      "Autoscroll Chrome Extension",
+      "Auto Scroll Down Page Chrome",
+      "Hands Free Scrolling Extension",
+      "Teleprompter Scroll Chrome"
     ],
     "keywords": [
-      "ocr chrome extension screenshot",
-      "copy text from image chrome",
-      "text extractor extension",
-      "image to text chrome tool",
-      "ocr screenshot translator"
+      "autoscroll chrome extension",
+      "auto scroll down page chrome",
+      "hands free scrolling extension",
+      "teleprompter scroll chrome",
+      "scroll speed control extension"
     ],
-    "canonicalPath": "/blog/screenshot-ocr-text-extractor-extensions",
+    "canonicalPath": "/blog/chrome-autoscroll-reading-aids",
     "updated_at": "2026-09-27T23:57:56.000Z"
   },
   {
@@ -1472,37 +1472,6 @@
     "updated_at": "2026-09-27T23:57:56.000Z"
   },
   {
-    "id": "whatsapp-web-enhancer-extensions",
-    "title": "WhatsApp Web Enhancer Extensions: Keyboard, Privacy and Bulk Tools",
-    "slug": "whatsapp-web-enhancer-extensions",
-    "description": "Whatsapp web chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Whatsapp web chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for whatsapp web chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-27T00:00:00.000Z",
-    "category": "Social Media",
-    "author": "James Mitchell",
-    "image_url": "/content/images/whatsapp-web-enhancer-extensions/featured.webp",
-    "featured_image": "/content/images/whatsapp-web-enhancer-extensions/featured.webp",
-    "reading_time": "31",
-    "read_time": "31",
-    "views": 0,
-    "tags": [
-      "Whatsapp Web Chrome Extension",
-      "Whatsapp Web Dark Mode Tool",
-      "Whatsapp Keyboard Shortcuts Extension",
-      "Whatsapp Privacy Blur Extension"
-    ],
-    "keywords": [
-      "whatsapp web chrome extension",
-      "whatsapp web dark mode tool",
-      "whatsapp keyboard shortcuts extension",
-      "whatsapp privacy blur extension",
-      "whatsapp web productivity"
-    ],
-    "canonicalPath": "/blog/whatsapp-web-enhancer-extensions",
-    "updated_at": "2026-09-27T23:57:56.000Z"
-  },
-  {
     "id": "pdf-tools-chrome-extensions",
     "title": "PDF Chrome Extensions: Edit, Merge, Sign and Annotate in the Browser",
     "slug": "pdf-tools-chrome-extensions",
@@ -1534,65 +1503,34 @@
     "updated_at": "2026-09-27T23:57:56.000Z"
   },
   {
-    "id": "chrome-autoscroll-reading-aids",
-    "title": "Autoscroll & Reading Aid Extensions: Hands-Free Long Reads",
-    "slug": "chrome-autoscroll-reading-aids",
-    "description": "Autoscroll chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Autoscroll chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for autoscroll chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "id": "mouse-gestures-chrome-extensions",
+    "title": "Mouse Gesture Extensions for Chrome: Navigate Without the Keyboard",
+    "slug": "mouse-gestures-chrome-extensions",
+    "description": "Mouse gestures chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Mouse gestures chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for mouse gestures chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
     "published_at": "2026-09-27T00:00:00.000Z",
-    "category": "Accessibility",
+    "category": "Browser Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/chrome-autoscroll-reading-aids/featured.webp",
-    "featured_image": "/content/images/chrome-autoscroll-reading-aids/featured.webp",
-    "reading_time": "17",
-    "read_time": "17",
+    "image_url": "/content/images/mouse-gestures-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/mouse-gestures-chrome-extensions/featured.webp",
+    "reading_time": "23",
+    "read_time": "23",
     "views": 0,
     "tags": [
-      "Autoscroll Chrome Extension",
-      "Auto Scroll Down Page Chrome",
-      "Hands Free Scrolling Extension",
-      "Teleprompter Scroll Chrome"
+      "Mouse Gestures Chrome Extension",
+      "Crxmouse Chrome Guide",
+      "Swipe Navigation Chrome",
+      "Mouse Shortcut Extension"
     ],
     "keywords": [
-      "autoscroll chrome extension",
-      "auto scroll down page chrome",
-      "hands free scrolling extension",
-      "teleprompter scroll chrome",
-      "scroll speed control extension"
+      "mouse gestures chrome extension",
+      "crxmouse chrome guide",
+      "swipe navigation chrome",
+      "mouse shortcut extension",
+      "gesture control browser"
     ],
-    "canonicalPath": "/blog/chrome-autoscroll-reading-aids",
-    "updated_at": "2026-09-27T23:57:56.000Z"
-  },
-  {
-    "id": "tab-counter-stats-chrome-extensions",
-    "title": "Tab Counter & Browser Stats Extensions: Know Your Tab Habit",
-    "slug": "tab-counter-stats-chrome-extensions",
-    "description": "Tab counter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Tab counter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for tab counter chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-27T00:00:00.000Z",
-    "category": "Productivity",
-    "author": "James Mitchell",
-    "image_url": "/content/images/tab-counter-stats-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/tab-counter-stats-chrome-extensions/featured.webp",
-    "reading_time": "28",
-    "read_time": "28",
-    "views": 0,
-    "tags": [
-      "Tab Counter Chrome Extension",
-      "How Many Tabs Open Statistics",
-      "Tab Usage Tracker Chrome",
-      "Browser Habit Analytics"
-    ],
-    "keywords": [
-      "tab counter chrome extension",
-      "how many tabs open statistics",
-      "tab usage tracker chrome",
-      "browser habit analytics",
-      "tab count badge extension"
-    ],
-    "canonicalPath": "/blog/tab-counter-stats-chrome-extensions",
+    "canonicalPath": "/blog/mouse-gestures-chrome-extensions",
     "updated_at": "2026-09-27T23:57:56.000Z"
   },
   {
@@ -1627,34 +1565,96 @@
     "updated_at": "2026-09-27T23:57:56.000Z"
   },
   {
-    "id": "mouse-gestures-chrome-extensions",
-    "title": "Mouse Gesture Extensions for Chrome: Navigate Without the Keyboard",
-    "slug": "mouse-gestures-chrome-extensions",
-    "description": "Mouse gestures chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Mouse gestures chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for mouse gestures chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "id": "screenshot-ocr-text-extractor-extensions",
+    "title": "Screenshot-to-Text OCR Extensions: Copy Any Text From Any Image",
+    "slug": "screenshot-ocr-text-extractor-extensions",
+    "description": "Ocr chrome extension screenshot — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Ocr chrome extension screenshot — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for ocr chrome extension screenshot: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
     "published_at": "2026-09-27T00:00:00.000Z",
     "category": "Browser Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/mouse-gestures-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/mouse-gestures-chrome-extensions/featured.webp",
-    "reading_time": "23",
-    "read_time": "23",
+    "image_url": "/content/images/screenshot-ocr-text-extractor-extensions/featured.webp",
+    "featured_image": "/content/images/screenshot-ocr-text-extractor-extensions/featured.webp",
+    "reading_time": "22",
+    "read_time": "22",
     "views": 0,
     "tags": [
-      "Mouse Gestures Chrome Extension",
-      "Crxmouse Chrome Guide",
-      "Swipe Navigation Chrome",
-      "Mouse Shortcut Extension"
+      "Ocr Chrome Extension Screenshot",
+      "Copy Text From Image Chrome",
+      "Text Extractor Extension",
+      "Image To Text Chrome Tool"
     ],
     "keywords": [
-      "mouse gestures chrome extension",
-      "crxmouse chrome guide",
-      "swipe navigation chrome",
-      "mouse shortcut extension",
-      "gesture control browser"
+      "ocr chrome extension screenshot",
+      "copy text from image chrome",
+      "text extractor extension",
+      "image to text chrome tool",
+      "ocr screenshot translator"
     ],
-    "canonicalPath": "/blog/mouse-gestures-chrome-extensions",
+    "canonicalPath": "/blog/screenshot-ocr-text-extractor-extensions",
+    "updated_at": "2026-09-27T23:57:56.000Z"
+  },
+  {
+    "id": "tab-counter-stats-chrome-extensions",
+    "title": "Tab Counter & Browser Stats Extensions: Know Your Tab Habit",
+    "slug": "tab-counter-stats-chrome-extensions",
+    "description": "Tab counter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Tab counter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for tab counter chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-27T00:00:00.000Z",
+    "category": "Productivity",
+    "author": "James Mitchell",
+    "image_url": "/content/images/tab-counter-stats-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/tab-counter-stats-chrome-extensions/featured.webp",
+    "reading_time": "28",
+    "read_time": "28",
+    "views": 0,
+    "tags": [
+      "Tab Counter Chrome Extension",
+      "How Many Tabs Open Statistics",
+      "Tab Usage Tracker Chrome",
+      "Browser Habit Analytics"
+    ],
+    "keywords": [
+      "tab counter chrome extension",
+      "how many tabs open statistics",
+      "tab usage tracker chrome",
+      "browser habit analytics",
+      "tab count badge extension"
+    ],
+    "canonicalPath": "/blog/tab-counter-stats-chrome-extensions",
+    "updated_at": "2026-09-27T23:57:56.000Z"
+  },
+  {
+    "id": "whatsapp-web-enhancer-extensions",
+    "title": "WhatsApp Web Enhancer Extensions: Keyboard, Privacy and Bulk Tools",
+    "slug": "whatsapp-web-enhancer-extensions",
+    "description": "Whatsapp web chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Whatsapp web chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for whatsapp web chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-27T00:00:00.000Z",
+    "category": "Social Media",
+    "author": "James Mitchell",
+    "image_url": "/content/images/whatsapp-web-enhancer-extensions/featured.webp",
+    "featured_image": "/content/images/whatsapp-web-enhancer-extensions/featured.webp",
+    "reading_time": "31",
+    "read_time": "31",
+    "views": 0,
+    "tags": [
+      "Whatsapp Web Chrome Extension",
+      "Whatsapp Web Dark Mode Tool",
+      "Whatsapp Keyboard Shortcuts Extension",
+      "Whatsapp Privacy Blur Extension"
+    ],
+    "keywords": [
+      "whatsapp web chrome extension",
+      "whatsapp web dark mode tool",
+      "whatsapp keyboard shortcuts extension",
+      "whatsapp privacy blur extension",
+      "whatsapp web productivity"
+    ],
+    "canonicalPath": "/blog/whatsapp-web-enhancer-extensions",
     "updated_at": "2026-09-27T23:57:56.000Z"
   },
   {
@@ -1884,68 +1884,6 @@
     "updated_at": "2026-08-25T12:00:00+01:00"
   },
   {
-    "id": "website-blocker-focus-chrome",
-    "title": "Website Blocker Chrome Extensions: Build Your Own Distraction Firewall",
-    "slug": "website-blocker-focus-chrome",
-    "description": "Website blocker chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Website blocker chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for website blocker chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-22T00:00:00.000Z",
-    "category": "Productivity",
-    "author": "James Mitchell",
-    "image_url": "/content/images/website-blocker-focus-chrome/featured.webp",
-    "featured_image": "/content/images/website-blocker-focus-chrome/featured.webp",
-    "reading_time": "27",
-    "read_time": "27",
-    "views": 0,
-    "tags": [
-      "Website Blocker Chrome Extension",
-      "Block Distracting Sites Chrome",
-      "Focus Firewall Browser",
-      "Schedule Site Blocking Chrome"
-    ],
-    "keywords": [
-      "website blocker chrome extension",
-      "block distracting sites chrome",
-      "focus firewall browser",
-      "schedule site blocking chrome",
-      "stayfocused alternative"
-    ],
-    "canonicalPath": "/blog/website-blocker-focus-chrome",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
-  },
-  {
-    "id": "emoji-picker-chrome-extensions",
-    "title": "Emoji Picker Chrome Extensions: Express More in Every Message",
-    "slug": "emoji-picker-chrome-extensions",
-    "description": "Emoji picker chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Emoji picker chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for emoji picker chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-22T00:00:00.000Z",
-    "category": "Lifestyle",
-    "author": "James Mitchell",
-    "image_url": "/content/images/emoji-picker-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/emoji-picker-chrome-extensions/featured.webp",
-    "reading_time": "25",
-    "read_time": "25",
-    "views": 0,
-    "tags": [
-      "Emoji Picker Chrome Extension",
-      "Emoji Keyboard Browser",
-      "Insert Emojis Anywhere Chrome",
-      "Emoji Copy Paste Extension"
-    ],
-    "keywords": [
-      "emoji picker chrome extension",
-      "emoji keyboard browser",
-      "insert emojis anywhere chrome",
-      "emoji copy paste extension",
-      "smiley toolbar chrome tool"
-    ],
-    "canonicalPath": "/blog/emoji-picker-chrome-extensions",
-    "updated_at": "2026-09-22T21:52:46.000Z"
-  },
-  {
     "id": "calendar-chrome-extensions",
     "title": "Calendar Chrome Extensions: Your Schedule in the Toolbar",
     "slug": "calendar-chrome-extensions",
@@ -1974,68 +1912,6 @@
       "calendar popup toolbar"
     ],
     "canonicalPath": "/blog/calendar-chrome-extensions",
-    "updated_at": "2026-09-23T08:30:00.000Z"
-  },
-  {
-    "id": "history-search-chrome-extensions",
-    "title": "History Search Chrome Extensions: Find Any Page You Visited in Seconds",
-    "slug": "history-search-chrome-extensions",
-    "description": "History search chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "History search chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for history search chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-22T00:00:00.000Z",
-    "category": "Browser Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/history-search-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/history-search-chrome-extensions/featured.webp",
-    "reading_time": "25",
-    "read_time": "25",
-    "views": 0,
-    "tags": [
-      "History Search Chrome Extension",
-      "Search Browser History Better Chrome",
-      "Find Visited Page Chrome",
-      "History Manager Extension"
-    ],
-    "keywords": [
-      "history search chrome extension",
-      "search browser history better chrome",
-      "find visited page chrome",
-      "history manager extension",
-      "full text browser history"
-    ],
-    "canonicalPath": "/blog/history-search-chrome-extensions",
-    "updated_at": "2026-09-23T08:30:00.000Z"
-  },
-  {
-    "id": "text-expander-chrome-extensions",
-    "title": "Text Expander Chrome Extensions: Type Less, Answer Faster",
-    "slug": "text-expander-chrome-extensions",
-    "description": "Text expander chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Text expander chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for text expander chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-22T00:00:00.000Z",
-    "category": "Productivity",
-    "author": "James Mitchell",
-    "image_url": "/content/images/text-expander-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/text-expander-chrome-extensions/featured.webp",
-    "reading_time": "27",
-    "read_time": "27",
-    "views": 0,
-    "tags": [
-      "Text Expander Chrome Extension",
-      "Quick Text Snippets Browser",
-      "Auto Type Repeated Replies Chrome",
-      "Template Responses Extension"
-    ],
-    "keywords": [
-      "text expander chrome extension",
-      "quick text snippets browser",
-      "auto type repeated replies chrome",
-      "template responses extension",
-      "abbreviation expander chrome"
-    ],
-    "canonicalPath": "/blog/text-expander-chrome-extensions",
     "updated_at": "2026-09-23T08:30:00.000Z"
   },
   {
@@ -2070,6 +1946,130 @@
     "updated_at": "2026-09-23T08:30:00.000Z"
   },
   {
+    "id": "emoji-picker-chrome-extensions",
+    "title": "Emoji Picker Chrome Extensions: Express More in Every Message",
+    "slug": "emoji-picker-chrome-extensions",
+    "description": "Emoji picker chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Emoji picker chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for emoji picker chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-22T00:00:00.000Z",
+    "category": "Lifestyle",
+    "author": "James Mitchell",
+    "image_url": "/content/images/emoji-picker-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/emoji-picker-chrome-extensions/featured.webp",
+    "reading_time": "25",
+    "read_time": "25",
+    "views": 0,
+    "tags": [
+      "Emoji Picker Chrome Extension",
+      "Emoji Keyboard Browser",
+      "Insert Emojis Anywhere Chrome",
+      "Emoji Copy Paste Extension"
+    ],
+    "keywords": [
+      "emoji picker chrome extension",
+      "emoji keyboard browser",
+      "insert emojis anywhere chrome",
+      "emoji copy paste extension",
+      "smiley toolbar chrome tool"
+    ],
+    "canonicalPath": "/blog/emoji-picker-chrome-extensions",
+    "updated_at": "2026-09-22T21:52:46.000Z"
+  },
+  {
+    "id": "text-expander-chrome-extensions",
+    "title": "Text Expander Chrome Extensions: Type Less, Answer Faster",
+    "slug": "text-expander-chrome-extensions",
+    "description": "Text expander chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Text expander chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for text expander chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-22T00:00:00.000Z",
+    "category": "Productivity",
+    "author": "James Mitchell",
+    "image_url": "/content/images/text-expander-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/text-expander-chrome-extensions/featured.webp",
+    "reading_time": "27",
+    "read_time": "27",
+    "views": 0,
+    "tags": [
+      "Text Expander Chrome Extension",
+      "Quick Text Snippets Browser",
+      "Auto Type Repeated Replies Chrome",
+      "Template Responses Extension"
+    ],
+    "keywords": [
+      "text expander chrome extension",
+      "quick text snippets browser",
+      "auto type repeated replies chrome",
+      "template responses extension",
+      "abbreviation expander chrome"
+    ],
+    "canonicalPath": "/blog/text-expander-chrome-extensions",
+    "updated_at": "2026-09-23T08:30:00.000Z"
+  },
+  {
+    "id": "website-blocker-focus-chrome",
+    "title": "Website Blocker Chrome Extensions: Build Your Own Distraction Firewall",
+    "slug": "website-blocker-focus-chrome",
+    "description": "Website blocker chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Website blocker chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for website blocker chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-22T00:00:00.000Z",
+    "category": "Productivity",
+    "author": "James Mitchell",
+    "image_url": "/content/images/website-blocker-focus-chrome/featured.webp",
+    "featured_image": "/content/images/website-blocker-focus-chrome/featured.webp",
+    "reading_time": "27",
+    "read_time": "27",
+    "views": 0,
+    "tags": [
+      "Website Blocker Chrome Extension",
+      "Block Distracting Sites Chrome",
+      "Focus Firewall Browser",
+      "Schedule Site Blocking Chrome"
+    ],
+    "keywords": [
+      "website blocker chrome extension",
+      "block distracting sites chrome",
+      "focus firewall browser",
+      "schedule site blocking chrome",
+      "stayfocused alternative"
+    ],
+    "canonicalPath": "/blog/website-blocker-focus-chrome",
+    "updated_at": "2026-09-23T14:07:53.000+00:00"
+  },
+  {
+    "id": "history-search-chrome-extensions",
+    "title": "History Search Chrome Extensions: Find Any Page You Visited in Seconds",
+    "slug": "history-search-chrome-extensions",
+    "description": "History search chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "History search chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for history search chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-22T00:00:00.000Z",
+    "category": "Browser Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/history-search-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/history-search-chrome-extensions/featured.webp",
+    "reading_time": "25",
+    "read_time": "25",
+    "views": 0,
+    "tags": [
+      "History Search Chrome Extension",
+      "Search Browser History Better Chrome",
+      "Find Visited Page Chrome",
+      "History Manager Extension"
+    ],
+    "keywords": [
+      "history search chrome extension",
+      "search browser history better chrome",
+      "find visited page chrome",
+      "history manager extension",
+      "full text browser history"
+    ],
+    "canonicalPath": "/blog/history-search-chrome-extensions",
+    "updated_at": "2026-09-23T08:30:00.000Z"
+  },
+  {
     "id": "a1b2c3d4-trbl-0007",
     "title": "Chrome Extensions in Guest Mode: What Works and What Does Not",
     "slug": "chrome-extension-guest-mode-guide",
@@ -2101,192 +2101,6 @@
     ],
     "canonicalPath": "/blog/chrome-extension-guest-mode-guide",
     "updated_at": "2026-08-25T12:00:00+01:00"
-  },
-  {
-    "id": "session-isolation-multiple-accounts",
-    "title": "One Browser, Many Identities: Session-Isolation Extensions for Multiple Accounts",
-    "slug": "session-isolation-multiple-accounts",
-    "description": "Use multiple accounts same website chrome — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Use multiple accounts same website chrome — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for use multiple accounts same website chrome: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-21T00:00:00.000Z",
-    "category": "Browser Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/session-isolation-multiple-accounts/featured.webp",
-    "featured_image": "/content/images/session-isolation-multiple-accounts/featured.webp",
-    "reading_time": "29",
-    "read_time": "29",
-    "views": 0,
-    "tags": [
-      "Use Multiple Accounts Same Website Chrome",
-      "Session Isolation Extension Chrome",
-      "Separate Cookie Jars Browser",
-      "Chrome Multi Login Tool"
-    ],
-    "keywords": [
-      "use multiple accounts same website chrome",
-      "session isolation extension chrome",
-      "separate cookie jars browser",
-      "chrome multi login tool",
-      "parallel account sessions chrome"
-    ],
-    "canonicalPath": "/blog/session-isolation-multiple-accounts",
-    "updated_at": "2026-09-21T10:41:45.000Z"
-  },
-  {
-    "id": "screen-recorder-chrome-extensions",
-    "title": "Chrome Screen Recorder Extensions: Record Your Screen in One Click (2026)",
-    "slug": "screen-recorder-chrome-extensions",
-    "description": "Screen recorder chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Screen recorder chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for screen recorder chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-21T00:00:00.000Z",
-    "category": "Browser Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/screen-recorder-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/screen-recorder-chrome-extensions/featured.webp",
-    "reading_time": "25",
-    "read_time": "25",
-    "views": 0,
-    "tags": [
-      "Screen Recorder Chrome Extension",
-      "Record Screen From Browser No Watermark",
-      "Screencast Chrome Tab Recording",
-      "Webcam Overlay Screen Recorder Chrome"
-    ],
-    "keywords": [
-      "screen recorder chrome extension",
-      "record screen from browser no watermark",
-      "screencast chrome tab recording",
-      "webcam overlay screen recorder chrome",
-      "async video message chrome tool"
-    ],
-    "canonicalPath": "/blog/screen-recorder-chrome-extensions",
-    "updated_at": "2026-09-21T10:41:45.000Z"
-  },
-  {
-    "id": "ai-summary-chrome-extensions",
-    "title": "AI Page-Summary Chrome Extensions: Get the Gist of Any Article in Seconds",
-    "slug": "ai-summary-chrome-extensions",
-    "description": "Ai summary chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Ai summary chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for ai summary chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-21T00:00:00.000Z",
-    "category": "AI & Automation",
-    "author": "James Mitchell",
-    "image_url": "/content/images/ai-summary-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/ai-summary-chrome-extensions/featured.webp",
-    "reading_time": "24",
-    "read_time": "24",
-    "views": 0,
-    "tags": [
-      "Ai Summary Chrome Extension",
-      "Summarize Long Articles Browser",
-      "Ai Article Gist Tool Chrome",
-      "Chatgpt Summarizer Extension Page"
-    ],
-    "keywords": [
-      "ai summary chrome extension",
-      "summarize long articles browser",
-      "ai article gist tool chrome",
-      "chatgpt summarizer extension page",
-      "tl;dr summary extension chrome"
-    ],
-    "canonicalPath": "/blog/ai-summary-chrome-extensions",
-    "updated_at": "2026-09-21T10:41:45.000Z"
-  },
-  {
-    "id": "zoom-magnifier-chrome-extensions",
-    "title": "Zoom & Magnifier Chrome Extensions: See Every Pixel Clearly",
-    "slug": "zoom-magnifier-chrome-extensions",
-    "description": "Zoom chrome extension per site — a 2026 guide to the options, step-by-step setup, and the trade-offs to know before installing.",
-    "meta_description": "Zoom chrome extension per site — a 2026 guide to the options, step-by-step setup, and the trade-offs to know before installing.",
-    "excerpt": "A guide to zoom chrome extension per site: the options in 2026, which tools to consider, and how to set everything up in minutes.",
-    "published_at": "2026-09-21T00:00:00.000Z",
-    "category": "Accessibility",
-    "author": "James Mitchell",
-    "image_url": "/content/images/zoom-magnifier-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/zoom-magnifier-chrome-extensions/featured.webp",
-    "reading_time": "18",
-    "read_time": "18",
-    "views": 0,
-    "tags": [
-      "Zoom Chrome Extension Per Site",
-      "Page Magnifier Chrome Extension",
-      "Per Website Zoom Level Control",
-      "Font Size Changer Chrome Accessibility"
-    ],
-    "keywords": [
-      "zoom chrome extension per site",
-      "page magnifier chrome extension",
-      "per website zoom level control",
-      "font size changer chrome accessibility",
-      "screen magnifier browser tool"
-    ],
-    "canonicalPath": "/blog/zoom-magnifier-chrome-extensions",
-    "updated_at": "2026-09-21T10:41:45.000Z"
-  },
-  {
-    "id": "watch-party-chrome-extensions",
-    "title": "Watch Party Chrome Extensions: Stream Together From Anywhere (2026)",
-    "slug": "watch-party-chrome-extensions",
-    "description": "Watch party chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Watch party chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for watch party chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-21T00:00:00.000Z",
-    "category": "Entertainment",
-    "author": "James Mitchell",
-    "image_url": "/content/images/watch-party-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/watch-party-chrome-extensions/featured.webp",
-    "reading_time": "24",
-    "read_time": "24",
-    "views": 0,
-    "tags": [
-      "Watch Party Chrome Extension",
-      "Teleparty Netflix Watch Party",
-      "Watch Streaming Together Online",
-      "Amazon Prime Video Watch Party"
-    ],
-    "keywords": [
-      "watch party chrome extension",
-      "teleparty netflix watch party",
-      "watch streaming together online",
-      "amazon prime video watch party",
-      "sync video playback friends browser"
-    ],
-    "canonicalPath": "/blog/watch-party-chrome-extensions",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
-  },
-  {
-    "id": "weather-clock-chrome-extensions",
-    "title": "Weather & Clock Chrome Extensions: Glanceable Info in Your Toolbar",
-    "slug": "weather-clock-chrome-extensions",
-    "description": "Weather forecast chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Weather forecast chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for weather forecast chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-21T00:00:00.000Z",
-    "category": "Lifestyle",
-    "author": "James Mitchell",
-    "image_url": "/content/images/weather-clock-chrome-extensions/featured.webp",
-    "featured_image": "/content/images/weather-clock-chrome-extensions/featured.webp",
-    "reading_time": "28",
-    "read_time": "28",
-    "views": 0,
-    "tags": [
-      "Weather Forecast Chrome Extension",
-      "World Clock Toolbar Chrome",
-      "Toolbar Weather Widget Browser",
-      "Time Zone Clock Chrome Extension"
-    ],
-    "keywords": [
-      "weather forecast chrome extension",
-      "world clock toolbar chrome",
-      "toolbar weather widget browser",
-      "time zone clock chrome extension",
-      "glanceable dashboard toolbar"
-    ],
-    "canonicalPath": "/blog/weather-clock-chrome-extensions",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
     "id": "batch-open-tabs-scheduled-chrome",
@@ -2382,6 +2196,37 @@
     "updated_at": "2026-09-21T10:41:45.000Z"
   },
   {
+    "id": "ai-summary-chrome-extensions",
+    "title": "AI Page-Summary Chrome Extensions: Get the Gist of Any Article in Seconds",
+    "slug": "ai-summary-chrome-extensions",
+    "description": "Ai summary chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Ai summary chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for ai summary chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-21T00:00:00.000Z",
+    "category": "AI & Automation",
+    "author": "James Mitchell",
+    "image_url": "/content/images/ai-summary-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/ai-summary-chrome-extensions/featured.webp",
+    "reading_time": "24",
+    "read_time": "24",
+    "views": 0,
+    "tags": [
+      "Ai Summary Chrome Extension",
+      "Summarize Long Articles Browser",
+      "Ai Article Gist Tool Chrome",
+      "Chatgpt Summarizer Extension Page"
+    ],
+    "keywords": [
+      "ai summary chrome extension",
+      "summarize long articles browser",
+      "ai article gist tool chrome",
+      "chatgpt summarizer extension page",
+      "tl;dr summary extension chrome"
+    ],
+    "canonicalPath": "/blog/ai-summary-chrome-extensions",
+    "updated_at": "2026-09-21T10:41:45.000Z"
+  },
+  {
     "id": "new-tab-speed-dial-chrome",
     "title": "New Tab & Speed Dial Extensions: Build the Perfect Start Page (2026)",
     "slug": "new-tab-speed-dial-chrome",
@@ -2411,6 +2256,161 @@
     ],
     "canonicalPath": "/blog/new-tab-speed-dial-chrome",
     "updated_at": "2026-09-23T13:56:58.000+00:00"
+  },
+  {
+    "id": "screen-recorder-chrome-extensions",
+    "title": "Chrome Screen Recorder Extensions: Record Your Screen in One Click (2026)",
+    "slug": "screen-recorder-chrome-extensions",
+    "description": "Screen recorder chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Screen recorder chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for screen recorder chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-21T00:00:00.000Z",
+    "category": "Browser Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/screen-recorder-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/screen-recorder-chrome-extensions/featured.webp",
+    "reading_time": "25",
+    "read_time": "25",
+    "views": 0,
+    "tags": [
+      "Screen Recorder Chrome Extension",
+      "Record Screen From Browser No Watermark",
+      "Screencast Chrome Tab Recording",
+      "Webcam Overlay Screen Recorder Chrome"
+    ],
+    "keywords": [
+      "screen recorder chrome extension",
+      "record screen from browser no watermark",
+      "screencast chrome tab recording",
+      "webcam overlay screen recorder chrome",
+      "async video message chrome tool"
+    ],
+    "canonicalPath": "/blog/screen-recorder-chrome-extensions",
+    "updated_at": "2026-09-21T10:41:45.000Z"
+  },
+  {
+    "id": "session-isolation-multiple-accounts",
+    "title": "One Browser, Many Identities: Session-Isolation Extensions for Multiple Accounts",
+    "slug": "session-isolation-multiple-accounts",
+    "description": "Use multiple accounts same website chrome — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Use multiple accounts same website chrome — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for use multiple accounts same website chrome: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-21T00:00:00.000Z",
+    "category": "Browser Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/session-isolation-multiple-accounts/featured.webp",
+    "featured_image": "/content/images/session-isolation-multiple-accounts/featured.webp",
+    "reading_time": "29",
+    "read_time": "29",
+    "views": 0,
+    "tags": [
+      "Use Multiple Accounts Same Website Chrome",
+      "Session Isolation Extension Chrome",
+      "Separate Cookie Jars Browser",
+      "Chrome Multi Login Tool"
+    ],
+    "keywords": [
+      "use multiple accounts same website chrome",
+      "session isolation extension chrome",
+      "separate cookie jars browser",
+      "chrome multi login tool",
+      "parallel account sessions chrome"
+    ],
+    "canonicalPath": "/blog/session-isolation-multiple-accounts",
+    "updated_at": "2026-09-21T10:41:45.000Z"
+  },
+  {
+    "id": "watch-party-chrome-extensions",
+    "title": "Watch Party Chrome Extensions: Stream Together From Anywhere (2026)",
+    "slug": "watch-party-chrome-extensions",
+    "description": "Watch party chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Watch party chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for watch party chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-21T00:00:00.000Z",
+    "category": "Entertainment",
+    "author": "James Mitchell",
+    "image_url": "/content/images/watch-party-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/watch-party-chrome-extensions/featured.webp",
+    "reading_time": "24",
+    "read_time": "24",
+    "views": 0,
+    "tags": [
+      "Watch Party Chrome Extension",
+      "Teleparty Netflix Watch Party",
+      "Watch Streaming Together Online",
+      "Amazon Prime Video Watch Party"
+    ],
+    "keywords": [
+      "watch party chrome extension",
+      "teleparty netflix watch party",
+      "watch streaming together online",
+      "amazon prime video watch party",
+      "sync video playback friends browser"
+    ],
+    "canonicalPath": "/blog/watch-party-chrome-extensions",
+    "updated_at": "2026-09-23T14:07:53.000+00:00"
+  },
+  {
+    "id": "weather-clock-chrome-extensions",
+    "title": "Weather & Clock Chrome Extensions: Glanceable Info in Your Toolbar",
+    "slug": "weather-clock-chrome-extensions",
+    "description": "Weather forecast chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Weather forecast chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for weather forecast chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-21T00:00:00.000Z",
+    "category": "Lifestyle",
+    "author": "James Mitchell",
+    "image_url": "/content/images/weather-clock-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/weather-clock-chrome-extensions/featured.webp",
+    "reading_time": "28",
+    "read_time": "28",
+    "views": 0,
+    "tags": [
+      "Weather Forecast Chrome Extension",
+      "World Clock Toolbar Chrome",
+      "Toolbar Weather Widget Browser",
+      "Time Zone Clock Chrome Extension"
+    ],
+    "keywords": [
+      "weather forecast chrome extension",
+      "world clock toolbar chrome",
+      "toolbar weather widget browser",
+      "time zone clock chrome extension",
+      "glanceable dashboard toolbar"
+    ],
+    "canonicalPath": "/blog/weather-clock-chrome-extensions",
+    "updated_at": "2026-09-23T13:56:58.000+00:00"
+  },
+  {
+    "id": "zoom-magnifier-chrome-extensions",
+    "title": "Zoom & Magnifier Chrome Extensions: See Every Pixel Clearly",
+    "slug": "zoom-magnifier-chrome-extensions",
+    "description": "Zoom chrome extension per site — a 2026 guide to the options, step-by-step setup, and the trade-offs to know before installing.",
+    "meta_description": "Zoom chrome extension per site — a 2026 guide to the options, step-by-step setup, and the trade-offs to know before installing.",
+    "excerpt": "A guide to zoom chrome extension per site: the options in 2026, which tools to consider, and how to set everything up in minutes.",
+    "published_at": "2026-09-21T00:00:00.000Z",
+    "category": "Accessibility",
+    "author": "James Mitchell",
+    "image_url": "/content/images/zoom-magnifier-chrome-extensions/featured.webp",
+    "featured_image": "/content/images/zoom-magnifier-chrome-extensions/featured.webp",
+    "reading_time": "18",
+    "read_time": "18",
+    "views": 0,
+    "tags": [
+      "Zoom Chrome Extension Per Site",
+      "Page Magnifier Chrome Extension",
+      "Per Website Zoom Level Control",
+      "Font Size Changer Chrome Accessibility"
+    ],
+    "keywords": [
+      "zoom chrome extension per site",
+      "page magnifier chrome extension",
+      "per website zoom level control",
+      "font size changer chrome accessibility",
+      "screen magnifier browser tool"
+    ],
+    "canonicalPath": "/blog/zoom-magnifier-chrome-extensions",
+    "updated_at": "2026-09-21T10:41:45.000Z"
   },
   {
     "id": "a1b2c3d4-dev-0007",
@@ -2477,66 +2477,35 @@
     "updated_at": "2026-09-20T07:52:26.000Z"
   },
   {
-    "id": "web-highlighter-annotation-extensions-research",
-    "title": "Web Highlighter Extensions: Annotate Any Web Page for Research (2026)",
-    "slug": "web-highlighter-annotation-extensions-research",
-    "description": "Web highlighter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Web highlighter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for web highlighter chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "id": "chrome-passkeys-passwordless-guide-2026",
+    "title": "Chrome Passkeys: The Complete Passwordless Sign-In Guide for 2026",
+    "slug": "chrome-passkeys-passwordless-guide-2026",
+    "description": "Chrome passkeys — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Chrome passkeys — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for chrome passkeys: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
     "published_at": "2026-09-20T00:00:00.000Z",
-    "category": "Productivity & Tools",
+    "category": "Security & Privacy",
     "author": "James Mitchell",
-    "image_url": "/content/images/web-highlighter-annotation-extensions-research/featured.webp",
-    "featured_image": "/content/images/web-highlighter-annotation-extensions-research/featured.webp",
-    "reading_time": "22",
-    "read_time": "22",
+    "image_url": "/content/images/chrome-passkeys-passwordless-guide-2026/featured.webp",
+    "featured_image": "/content/images/chrome-passkeys-passwordless-guide-2026/featured.webp",
+    "reading_time": "20",
+    "read_time": "20",
     "views": 0,
     "tags": [
-      "Web Highlighter Chrome Extension",
-      "Annotate Websites Chrome",
-      "Highlight And Save Notes Extension",
-      "Research Annotation Tools Online"
+      "Chrome Passkeys",
+      "Passwordless Sign In Chrome",
+      "Google Passkeys Setup",
+      "Passkeys Vs Passwords"
     ],
     "keywords": [
-      "web highlighter chrome extension",
-      "annotate websites chrome",
-      "highlight and save notes extension",
-      "research annotation tools online",
-      "digital highlighter for study"
+      "chrome passkeys",
+      "passwordless sign in chrome",
+      "google passkeys setup",
+      "passkeys vs passwords",
+      "sync passkeys across devices",
+      "google password manager passkey"
     ],
-    "canonicalPath": "/blog/web-highlighter-annotation-extensions-research",
-    "updated_at": "2026-09-20T07:52:26.000Z"
-  },
-  {
-    "id": "vertical-tabs-chrome-sidebar-guide",
-    "title": "Vertical Tabs in Chrome: How to Manage Tabs in a Sidebar (2026)",
-    "slug": "vertical-tabs-chrome-sidebar-guide",
-    "description": "Vertical tabs chrome — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Vertical tabs chrome — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for vertical tabs chrome: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-20T00:00:00.000Z",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/vertical-tabs-chrome-sidebar-guide/featured.webp",
-    "featured_image": "/content/images/vertical-tabs-chrome-sidebar-guide/featured.webp",
-    "reading_time": "25",
-    "read_time": "25",
-    "views": 0,
-    "tags": [
-      "Vertical Tabs Chrome",
-      "Chrome Sidebar Tabs",
-      "Tab Manager Extension Chrome",
-      "Organize Tabs Vertically"
-    ],
-    "keywords": [
-      "vertical tabs chrome",
-      "chrome sidebar tabs",
-      "tab manager extension chrome",
-      "organize tabs vertically",
-      "chrome vertical tab bar 2026",
-      "edge style tabs chrome"
-    ],
-    "canonicalPath": "/blog/vertical-tabs-chrome-sidebar-guide",
+    "canonicalPath": "/blog/chrome-passkeys-passwordless-guide-2026",
     "updated_at": "2026-09-20T07:52:26.000Z"
   },
   {
@@ -2571,38 +2540,6 @@
     "updated_at": "2026-09-20T07:52:26.000Z"
   },
   {
-    "id": "chrome-passkeys-passwordless-guide-2026",
-    "title": "Chrome Passkeys: The Complete Passwordless Sign-In Guide for 2026",
-    "slug": "chrome-passkeys-passwordless-guide-2026",
-    "description": "Chrome passkeys — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "meta_description": "Chrome passkeys — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
-    "excerpt": "Guidance for chrome passkeys: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
-    "published_at": "2026-09-20T00:00:00.000Z",
-    "category": "Security & Privacy",
-    "author": "James Mitchell",
-    "image_url": "/content/images/chrome-passkeys-passwordless-guide-2026/featured.webp",
-    "featured_image": "/content/images/chrome-passkeys-passwordless-guide-2026/featured.webp",
-    "reading_time": "20",
-    "read_time": "20",
-    "views": 0,
-    "tags": [
-      "Chrome Passkeys",
-      "Passwordless Sign In Chrome",
-      "Google Passkeys Setup",
-      "Passkeys Vs Passwords"
-    ],
-    "keywords": [
-      "chrome passkeys",
-      "passwordless sign in chrome",
-      "google passkeys setup",
-      "passkeys vs passwords",
-      "sync passkeys across devices",
-      "google password manager passkey"
-    ],
-    "canonicalPath": "/blog/chrome-passkeys-passwordless-guide-2026",
-    "updated_at": "2026-09-20T07:52:26.000Z"
-  },
-  {
     "id": "rss-reader-chrome-extensions-2026",
     "title": "RSS Reader Chrome Extensions in 2026: Follow Feeds Without Leaving Your Browser",
     "slug": "rss-reader-chrome-extensions-2026",
@@ -2632,6 +2569,69 @@
     ],
     "canonicalPath": "/blog/rss-reader-chrome-extensions-2026",
     "updated_at": "2026-09-23T13:56:58.000+00:00"
+  },
+  {
+    "id": "vertical-tabs-chrome-sidebar-guide",
+    "title": "Vertical Tabs in Chrome: How to Manage Tabs in a Sidebar (2026)",
+    "slug": "vertical-tabs-chrome-sidebar-guide",
+    "description": "Vertical tabs chrome — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Vertical tabs chrome — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for vertical tabs chrome: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-20T00:00:00.000Z",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/vertical-tabs-chrome-sidebar-guide/featured.webp",
+    "featured_image": "/content/images/vertical-tabs-chrome-sidebar-guide/featured.webp",
+    "reading_time": "25",
+    "read_time": "25",
+    "views": 0,
+    "tags": [
+      "Vertical Tabs Chrome",
+      "Chrome Sidebar Tabs",
+      "Tab Manager Extension Chrome",
+      "Organize Tabs Vertically"
+    ],
+    "keywords": [
+      "vertical tabs chrome",
+      "chrome sidebar tabs",
+      "tab manager extension chrome",
+      "organize tabs vertically",
+      "chrome vertical tab bar 2026",
+      "edge style tabs chrome"
+    ],
+    "canonicalPath": "/blog/vertical-tabs-chrome-sidebar-guide",
+    "updated_at": "2026-09-20T07:52:26.000Z"
+  },
+  {
+    "id": "web-highlighter-annotation-extensions-research",
+    "title": "Web Highlighter Extensions: Annotate Any Web Page for Research (2026)",
+    "slug": "web-highlighter-annotation-extensions-research",
+    "description": "Web highlighter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "meta_description": "Web highlighter chrome extension — a 2026 guide with step-by-step setup, honest trade-offs, and picks from the ExtensionTo editorial team.",
+    "excerpt": "Guidance for web highlighter chrome extension: what works in 2026, which tools are worth installing, and how to set everything up in minutes.",
+    "published_at": "2026-09-20T00:00:00.000Z",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/web-highlighter-annotation-extensions-research/featured.webp",
+    "featured_image": "/content/images/web-highlighter-annotation-extensions-research/featured.webp",
+    "reading_time": "22",
+    "read_time": "22",
+    "views": 0,
+    "tags": [
+      "Web Highlighter Chrome Extension",
+      "Annotate Websites Chrome",
+      "Highlight And Save Notes Extension",
+      "Research Annotation Tools Online"
+    ],
+    "keywords": [
+      "web highlighter chrome extension",
+      "annotate websites chrome",
+      "highlight and save notes extension",
+      "research annotation tools online",
+      "digital highlighter for study"
+    ],
+    "canonicalPath": "/blog/web-highlighter-annotation-extensions-research",
+    "updated_at": "2026-09-20T07:52:26.000Z"
   },
   {
     "id": "a1b2c3d4-dev-0006",
@@ -3998,39 +3998,6 @@
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
-    "id": "3a54b308-ee0c-5b22-bba6-b46baa775083",
-    "title": "Split Screen in Chrome: Native Split View vs Extensions",
-    "slug": "split-screen-chrome-tabs-guide",
-    "description": "Every way to split Chrome tabs side by side: Chrome's native Split View, four extensions, the layouts that work, and the sites that break splits.",
-    "meta_description": "Split screen chrome extension vs native Split View: four tools compared against Chrome's built-in splitter — layouts kept, fixes, honest verdicts.",
-    "excerpt": "Chrome Community threads about side-by-side tabs still end in 'install an extension': the native Split View compared against four extensions for real work.",
-    "published_at": "2026-08-31T21:30:00.000+00:00",
-    "category": "Productivity & Workflow",
-    "author": "James Mitchell",
-    "image_url": "/content/images/split-screen-chrome-tabs-guide/featured.webp",
-    "featured_image": "/content/images/split-screen-chrome-tabs-guide/featured.webp",
-    "reading_time": 18,
-    "read_time": 18,
-    "views": 0,
-    "tags": [
-      "chrome",
-      "split screen",
-      "tabs",
-      "productivity",
-      "multitasking",
-      "extensions"
-    ],
-    "keywords": [
-      "split screen chrome extension",
-      "split screen chrome",
-      "chrome split view tabs",
-      "how to split screen on chrome",
-      "chrome tabs side by side"
-    ],
-    "canonicalPath": "/blog/split-screen-chrome-tabs-guide",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
-  },
-  {
     "id": "26a1cb40-8309-5deb-8fea-6528be5c2279",
     "title": "The 6 Best Text-to-Speech Chrome Extensions in 2026",
     "slug": "best-text-to-speech-chrome-extensions-2026",
@@ -4093,6 +4060,103 @@
       "clipboard sync chrome"
     ],
     "canonicalPath": "/blog/clipboard-history-chrome-extension-guide",
+    "updated_at": "2026-09-23T14:07:53.000+00:00"
+  },
+  {
+    "id": "3a54b308-ee0c-5b22-bba6-b46baa775083",
+    "title": "Split Screen in Chrome: Native Split View vs Extensions",
+    "slug": "split-screen-chrome-tabs-guide",
+    "description": "Every way to split Chrome tabs side by side: Chrome's native Split View, four extensions, the layouts that work, and the sites that break splits.",
+    "meta_description": "Split screen chrome extension vs native Split View: four tools compared against Chrome's built-in splitter — layouts kept, fixes, honest verdicts.",
+    "excerpt": "Chrome Community threads about side-by-side tabs still end in 'install an extension': the native Split View compared against four extensions for real work.",
+    "published_at": "2026-08-31T21:30:00.000+00:00",
+    "category": "Productivity & Workflow",
+    "author": "James Mitchell",
+    "image_url": "/content/images/split-screen-chrome-tabs-guide/featured.webp",
+    "featured_image": "/content/images/split-screen-chrome-tabs-guide/featured.webp",
+    "reading_time": 18,
+    "read_time": 18,
+    "views": 0,
+    "tags": [
+      "chrome",
+      "split screen",
+      "tabs",
+      "productivity",
+      "multitasking",
+      "extensions"
+    ],
+    "keywords": [
+      "split screen chrome extension",
+      "split screen chrome",
+      "chrome split view tabs",
+      "how to split screen on chrome",
+      "chrome tabs side by side"
+    ],
+    "canonicalPath": "/blog/split-screen-chrome-tabs-guide",
+    "updated_at": "2026-09-23T14:07:53.000+00:00"
+  },
+  {
+    "id": "3feb36a5-e27b-563a-833f-9c2340fa7fd1",
+    "title": "The 6 Best Note-Taking Chrome Extensions in 2026",
+    "slug": "best-note-taking-chrome-extensions-2026",
+    "description": "Six note-taking Chrome extensions compared for research: capture speed, markdown support, offline behavior, privacy, and setup differences.",
+    "meta_description": "Six note-taking Chrome extensions compared for research work: quick capture, full-page notes, markdown, offline access, and which one stands out.",
+    "excerpt": "A comparison of six note-taking Chrome extensions for real research work: quick capture, full-page notes, markdown support, and offline access.",
+    "published_at": "2026-08-31T18:00:00.000+00:00",
+    "category": "Productivity & Workflow",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-note-taking-chrome-extensions-2026/featured.webp",
+    "featured_image": "/content/images/best-note-taking-chrome-extensions-2026/featured.webp",
+    "reading_time": 15,
+    "read_time": 15,
+    "views": 0,
+    "tags": [
+      "chrome",
+      "note taking",
+      "extensions",
+      "productivity",
+      "research",
+      "students"
+    ],
+    "keywords": [
+      "chrome extensions for note taking",
+      "best note taking chrome extension",
+      "chrome notes extension",
+      "note taking extension chrome 2026"
+    ],
+    "canonicalPath": "/blog/best-note-taking-chrome-extensions-2026",
+    "updated_at": "2026-09-23T14:07:53.000+00:00"
+  },
+  {
+    "id": "8b1e1db4-39fc-577a-afae-2258328f4914",
+    "title": "Chrome Extension Keyboard Shortcuts Not Working: 8 Fixes That Actually Work (2026)",
+    "slug": "chrome-extension-keyboard-shortcuts-not-working-fix",
+    "description": "Eight fixes for Chrome extension keyboard shortcuts that stopped working: the shortcuts page, conflict resolution, background wake-ups, profile checks, and resets.",
+    "meta_description": "Fix Chrome extension shortcuts in minutes: assign keys on the shortcuts page, resolve conflicts, wake sleeping extensions, and stop apps from stealing keys.",
+    "excerpt": "Stack Overflow and Reddit threads on dead extension shortcuts stop at 'check chrome://extensions/shortcuts'. Every fix worth trying, ranked by hit rate.",
+    "published_at": "2026-08-31T18:00:00.000+00:00",
+    "category": "Troubleshooting",
+    "author": "James Mitchell",
+    "image_url": "/content/images/chrome-extension-keyboard-shortcuts-not-working-fix/featured.webp",
+    "featured_image": "/content/images/chrome-extension-keyboard-shortcuts-not-working-fix/featured.webp",
+    "reading_time": 15,
+    "read_time": 15,
+    "views": 0,
+    "tags": [
+      "chrome",
+      "keyboard shortcuts",
+      "extensions",
+      "troubleshooting",
+      "productivity",
+      "fix"
+    ],
+    "keywords": [
+      "chrome extension keyboard shortcuts not working",
+      "chrome extension shortcuts not working",
+      "chrome extensions shortcuts page",
+      "chrome commands shortcut conflict"
+    ],
+    "canonicalPath": "/blog/chrome-extension-keyboard-shortcuts-not-working-fix",
     "updated_at": "2026-09-23T14:07:53.000+00:00"
   },
   {
@@ -4189,70 +4253,6 @@
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
-    "id": "3feb36a5-e27b-563a-833f-9c2340fa7fd1",
-    "title": "The 6 Best Note-Taking Chrome Extensions in 2026",
-    "slug": "best-note-taking-chrome-extensions-2026",
-    "description": "Six note-taking Chrome extensions compared for research: capture speed, markdown support, offline behavior, privacy, and setup differences.",
-    "meta_description": "Six note-taking Chrome extensions compared for research work: quick capture, full-page notes, markdown, offline access, and which one stands out.",
-    "excerpt": "A comparison of six note-taking Chrome extensions for real research work: quick capture, full-page notes, markdown support, and offline access.",
-    "published_at": "2026-08-31T18:00:00.000+00:00",
-    "category": "Productivity & Workflow",
-    "author": "James Mitchell",
-    "image_url": "/content/images/best-note-taking-chrome-extensions-2026/featured.webp",
-    "featured_image": "/content/images/best-note-taking-chrome-extensions-2026/featured.webp",
-    "reading_time": 15,
-    "read_time": 15,
-    "views": 0,
-    "tags": [
-      "chrome",
-      "note taking",
-      "extensions",
-      "productivity",
-      "research",
-      "students"
-    ],
-    "keywords": [
-      "chrome extensions for note taking",
-      "best note taking chrome extension",
-      "chrome notes extension",
-      "note taking extension chrome 2026"
-    ],
-    "canonicalPath": "/blog/best-note-taking-chrome-extensions-2026",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
-  },
-  {
-    "id": "8b1e1db4-39fc-577a-afae-2258328f4914",
-    "title": "Chrome Extension Keyboard Shortcuts Not Working: 8 Fixes That Actually Work (2026)",
-    "slug": "chrome-extension-keyboard-shortcuts-not-working-fix",
-    "description": "Eight fixes for Chrome extension keyboard shortcuts that stopped working: the shortcuts page, conflict resolution, background wake-ups, profile checks, and resets.",
-    "meta_description": "Fix Chrome extension shortcuts in minutes: assign keys on the shortcuts page, resolve conflicts, wake sleeping extensions, and stop apps from stealing keys.",
-    "excerpt": "Stack Overflow and Reddit threads on dead extension shortcuts stop at 'check chrome://extensions/shortcuts'. Every fix worth trying, ranked by hit rate.",
-    "published_at": "2026-08-31T18:00:00.000+00:00",
-    "category": "Troubleshooting",
-    "author": "James Mitchell",
-    "image_url": "/content/images/chrome-extension-keyboard-shortcuts-not-working-fix/featured.webp",
-    "featured_image": "/content/images/chrome-extension-keyboard-shortcuts-not-working-fix/featured.webp",
-    "reading_time": 15,
-    "read_time": 15,
-    "views": 0,
-    "tags": [
-      "chrome",
-      "keyboard shortcuts",
-      "extensions",
-      "troubleshooting",
-      "productivity",
-      "fix"
-    ],
-    "keywords": [
-      "chrome extension keyboard shortcuts not working",
-      "chrome extension shortcuts not working",
-      "chrome extensions shortcuts page",
-      "chrome commands shortcut conflict"
-    ],
-    "canonicalPath": "/blog/chrome-extension-keyboard-shortcuts-not-working-fix",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
-  },
-  {
     "id": "e3c9e569-7d36-569a-bbc7-95ce1018255d",
     "title": "How to Organize Chrome Extensions on the Toolbar: Pin, Order, Group, and Declutter (2026)",
     "slug": "organize-chrome-extensions-toolbar-guide",
@@ -4346,69 +4346,6 @@
     ],
     "canonicalPath": "/blog/best-chrome-extensions-for-social-media-managers",
     "updated_at": "2026-08-25T12:00:00+01:00"
-  },
-  {
-    "id": "75a297a2-d89f-5f9e-a5f1-644c11e5dfa3",
-    "title": "Agenda Hero Chrome Extension: Setup, Magic Events, and Daily Workflows (2026)",
-    "slug": "agenda-hero-chrome-extension-guide",
-    "description": "An Agenda Hero Chrome extension guide: connect Google Calendar, turn emails and web pages into events, use Magic events, and troubleshoot sync problems.",
-    "meta_description": "Set up Agenda Hero for Chrome step by step: turn emails and pages into calendar events, use Magic events, sync Google Calendar, and fix common issues.",
-    "excerpt": "Set up Agenda Hero on Chrome for real scheduling work: Magic events, Google Calendar sync, and the fixes for common setup snags.",
-    "published_at": "2026-08-31T09:00:00.000+00:00",
-    "category": "Productivity & Workflow",
-    "author": "James Mitchell",
-    "image_url": "/content/images/agenda-hero-chrome-extension-guide/featured.webp",
-    "featured_image": "/content/images/agenda-hero-chrome-extension-guide/featured.webp",
-    "reading_time": 16,
-    "read_time": 16,
-    "views": 0,
-    "tags": [
-      "chrome",
-      "agenda hero",
-      "calendar",
-      "productivity",
-      "google calendar",
-      "browser extensions"
-    ],
-    "keywords": [
-      "agenda hero chrome extension",
-      "agenda hero chrome",
-      "agenda hero magic events",
-      "agenda hero google calendar",
-      "email to calendar event chrome"
-    ],
-    "canonicalPath": "/blog/agenda-hero-chrome-extension-guide",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
-  },
-  {
-    "id": "fc0404ea-f98e-53b9-ad41-8a8c750a404f",
-    "title": "AI Formula Generator: Excel vs Google Sheets (2026 Comparison)",
-    "slug": "ai-formula-generator-excel-vs-google-sheets",
-    "description": "We ran the same AI formula prompts in Excel Copilot and Google Sheets in 2026. Here is where each generator wins on accuracy, price, and offline work.",
-    "meta_description": "AI formula generation compared in Excel vs Google Sheets for 2026: prompt behavior, accuracy, pricing, and a verdict for every user type.",
-    "excerpt": "We ran the same AI formula prompts in Excel Copilot and Google Sheets in 2026. Here is where each generator wins on accuracy, price, and offline work.",
-    "published_at": "2026-08-31T09:00:00.000+00:00",
-    "category": "Productivity & AI",
-    "author": "James Mitchell",
-    "image_url": "/content/images/ai-formula-generator-excel-vs-google-sheets/featured.webp",
-    "featured_image": "/content/images/ai-formula-generator-excel-vs-google-sheets/featured.webp",
-    "reading_time": 11,
-    "read_time": 11,
-    "views": 0,
-    "tags": [
-      "chrome",
-      "google sheets",
-      "excel",
-      "ai formulas"
-    ],
-    "keywords": [
-      "ai formula generator excel",
-      "AI formula generator Excel vs Google Sheets",
-      "Excel Copilot vs Google Sheets Gemini formulas",
-      "AI spreadsheet formula generator 2026"
-    ],
-    "canonicalPath": "/blog/ai-formula-generator-excel-vs-google-sheets",
-    "updated_at": "2026-09-23T13:54:38.000+00:00"
   },
   {
     "id": "120188c8-829f-5ffb-bd7e-e238901ad247",
@@ -4539,6 +4476,69 @@
     ],
     "canonicalPath": "/blog/chrome-samsung-smart-tv-casting-guide",
     "updated_at": "2026-09-23T14:07:53.000+00:00"
+  },
+  {
+    "id": "75a297a2-d89f-5f9e-a5f1-644c11e5dfa3",
+    "title": "Agenda Hero Chrome Extension: Setup, Magic Events, and Daily Workflows (2026)",
+    "slug": "agenda-hero-chrome-extension-guide",
+    "description": "An Agenda Hero Chrome extension guide: connect Google Calendar, turn emails and web pages into events, use Magic events, and troubleshoot sync problems.",
+    "meta_description": "Set up Agenda Hero for Chrome step by step: turn emails and pages into calendar events, use Magic events, sync Google Calendar, and fix common issues.",
+    "excerpt": "Set up Agenda Hero on Chrome for real scheduling work: Magic events, Google Calendar sync, and the fixes for common setup snags.",
+    "published_at": "2026-08-31T09:00:00.000+00:00",
+    "category": "Productivity & Workflow",
+    "author": "James Mitchell",
+    "image_url": "/content/images/agenda-hero-chrome-extension-guide/featured.webp",
+    "featured_image": "/content/images/agenda-hero-chrome-extension-guide/featured.webp",
+    "reading_time": 16,
+    "read_time": 16,
+    "views": 0,
+    "tags": [
+      "chrome",
+      "agenda hero",
+      "calendar",
+      "productivity",
+      "google calendar",
+      "browser extensions"
+    ],
+    "keywords": [
+      "agenda hero chrome extension",
+      "agenda hero chrome",
+      "agenda hero magic events",
+      "agenda hero google calendar",
+      "email to calendar event chrome"
+    ],
+    "canonicalPath": "/blog/agenda-hero-chrome-extension-guide",
+    "updated_at": "2026-09-23T14:07:53.000+00:00"
+  },
+  {
+    "id": "fc0404ea-f98e-53b9-ad41-8a8c750a404f",
+    "title": "AI Formula Generator: Excel vs Google Sheets (2026 Comparison)",
+    "slug": "ai-formula-generator-excel-vs-google-sheets",
+    "description": "We ran the same AI formula prompts in Excel Copilot and Google Sheets in 2026. Here is where each generator wins on accuracy, price, and offline work.",
+    "meta_description": "AI formula generation compared in Excel vs Google Sheets for 2026: prompt behavior, accuracy, pricing, and a verdict for every user type.",
+    "excerpt": "We ran the same AI formula prompts in Excel Copilot and Google Sheets in 2026. Here is where each generator wins on accuracy, price, and offline work.",
+    "published_at": "2026-08-31T09:00:00.000+00:00",
+    "category": "Productivity & AI",
+    "author": "James Mitchell",
+    "image_url": "/content/images/ai-formula-generator-excel-vs-google-sheets/featured.webp",
+    "featured_image": "/content/images/ai-formula-generator-excel-vs-google-sheets/featured.webp",
+    "reading_time": 11,
+    "read_time": 11,
+    "views": 0,
+    "tags": [
+      "chrome",
+      "google sheets",
+      "excel",
+      "ai formulas"
+    ],
+    "keywords": [
+      "ai formula generator excel",
+      "AI formula generator Excel vs Google Sheets",
+      "Excel Copilot vs Google Sheets Gemini formulas",
+      "AI spreadsheet formula generator 2026"
+    ],
+    "canonicalPath": "/blog/ai-formula-generator-excel-vs-google-sheets",
+    "updated_at": "2026-09-23T13:54:38.000+00:00"
   },
   {
     "id": "4daec284-b8a4-5bdc-887c-140de1eacda2",
@@ -5002,37 +5002,6 @@
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
-    "id": "a1b2c3d4-sec-0002",
-    "title": "Chrome Extension Security Risks: A 10-Minute Permission Audit",
-    "slug": "chrome-extension-security-risks-permission-audit-guide",
-    "description": "A practical, source-backed guide to auditing Chrome extension permissions and reducing browser security risks.",
-    "meta_description": "Spot Chrome extension security risks in 10 minutes. Learn how to read permissions, restrict site access, audit updates, and remove risky extensions.",
-    "excerpt": "Learn how to spot Chrome extension security risks, interpret permissions, restrict site access, and remove extensions you cannot justify.",
-    "published_at": "2026-08-25T12:00:00+01:00",
-    "category": "Security & Privacy",
-    "author": "Manus AI",
-    "image_url": "/content/images/chrome-extension-security-risks-permission-audit-guide/featured.webp",
-    "featured_image": "/content/images/chrome-extension-security-risks-permission-audit-guide/featured.webp",
-    "reading_time": 11,
-    "read_time": 11,
-    "views": 0,
-    "tags": [
-      "security",
-      "privacy",
-      "permissions",
-      "audit",
-      "chrome extensions"
-    ],
-    "keywords": [
-      "chrome extension security risks",
-      "how to check chrome extension permissions",
-      "are Chrome extensions safe",
-      "Chrome extension permission audit"
-    ],
-    "canonicalPath": "/blog/chrome-extension-security-risks-permission-audit-guide",
-    "updated_at": "2026-09-14T12:00:00.000+00:00"
-  },
-  {
     "id": "b001872a-chrome-exten",
     "title": "Chrome Extensions for Reading PDFs Online: Annotate, Highlight, and Convert Without Downloading",
     "slug": "chrome-extensions-for-reading-pdfs-online",
@@ -5062,6 +5031,37 @@
       "read pdf in browser"
     ],
     "canonicalPath": "/blog/chrome-extensions-for-reading-pdfs-online",
+    "updated_at": "2026-09-14T12:00:00.000+00:00"
+  },
+  {
+    "id": "a1b2c3d4-sec-0002",
+    "title": "Chrome Extension Security Risks: A 10-Minute Permission Audit",
+    "slug": "chrome-extension-security-risks-permission-audit-guide",
+    "description": "A practical, source-backed guide to auditing Chrome extension permissions and reducing browser security risks.",
+    "meta_description": "Spot Chrome extension security risks in 10 minutes. Learn how to read permissions, restrict site access, audit updates, and remove risky extensions.",
+    "excerpt": "Learn how to spot Chrome extension security risks, interpret permissions, restrict site access, and remove extensions you cannot justify.",
+    "published_at": "2026-08-25T12:00:00+01:00",
+    "category": "Security & Privacy",
+    "author": "Manus AI",
+    "image_url": "/content/images/chrome-extension-security-risks-permission-audit-guide/featured.webp",
+    "featured_image": "/content/images/chrome-extension-security-risks-permission-audit-guide/featured.webp",
+    "reading_time": 11,
+    "read_time": 11,
+    "views": 0,
+    "tags": [
+      "security",
+      "privacy",
+      "permissions",
+      "audit",
+      "chrome extensions"
+    ],
+    "keywords": [
+      "chrome extension security risks",
+      "how to check chrome extension permissions",
+      "are Chrome extensions safe",
+      "Chrome extension permission audit"
+    ],
+    "canonicalPath": "/blog/chrome-extension-security-risks-permission-audit-guide",
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
@@ -5096,17 +5096,17 @@
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
-    "id": "e6c28b0f-a601-4443-ba01-12325ba8386d",
-    "title": "Zoom Chrome Extension: What It Does, How to Set It Up, and What It Is Not",
-    "slug": "zoom-chrome-extension-guide",
-    "description": "Zoom Scheduler for Chrome: schedule meetings from Google Calendar, and how it differs from Zoom's web app.",
-    "meta_description": "Learn how to use the official Zoom Chrome Extension to schedule and manage meetings via Google Calendar, and find out how it differs from Zoom's web app.",
-    "excerpt": "A clear guide to the Zoom Chrome Extension. Learn how to set up and use it efficiently and how it differs from Zoom's web app.",
+    "id": "8258d0e7-5600-4bcd-a275-f8c29d8dbd83",
+    "title": "Java Plugins in Chrome: What Still Works, What Does Not, and Safer Alternatives",
+    "slug": "java-plugins-chrome-compatibility-guide",
+    "description": "Chrome dropped NPAPI in 2015, killing Java applets. What still works, what doesn't, and the safer alternatives.",
+    "meta_description": "Java Plugins in Chrome: What Still Works, What Does Not, and Safer Alternatives — Are Java applets still supported in Chrome? Get a clear answer, understand...",
+    "excerpt": "Are Java applets still supported in Chrome? Get a clear answer, understand the current compatibility landscape, and explore safer, supported alternatives in this detailed guide.",
     "published_at": "2026-08-23T00:00:00.000Z",
     "category": "Chrome Extensions",
     "author": "Miccart Phen",
-    "image_url": "/content/images/zoom-chrome-extension-guide/featured.webp",
-    "featured_image": "/content/images/zoom-chrome-extension-guide/featured.webp",
+    "image_url": "/content/images/java-plugins-chrome-compatibility-guide/featured.webp",
+    "featured_image": "/content/images/java-plugins-chrome-compatibility-guide/featured.webp",
     "reading_time": 6,
     "read_time": 6,
     "views": 0,
@@ -5115,43 +5115,10 @@
       "browser extensions"
     ],
     "keywords": [
-      "extension zoom chrome"
+      "chrome plugins java"
     ],
-    "canonicalPath": "/blog/zoom-chrome-extension-guide",
-    "updated_at": "2026-09-23T13:54:38.000+00:00"
-  },
-  {
-    "id": "60451c45-45ed-4b27-a787-7a3d55bfdc0f",
-    "title": "Chrome Extension Permissions: How to Review Access Before You Install",
-    "slug": "chrome-extension-permissions-guide",
-    "description": "That install dialog is a contract — learn to read it. Decoding permission warnings before you click ‘Add to Chrome.’",
-    "meta_description": "Chrome Extension Permissions: How to Review Access Before You Install — Before you click “Add to Chrome,” learn how to read permission warnings, recognize op...",
-    "excerpt": "Before you click “Add to Chrome,” learn how to read permission warnings, recognize optional permissions and activeTab, and limit site access safely.",
-    "published_at": "2026-08-23T00:00:00.000Z",
-    "category": "Chrome Extensions",
-    "author": "Miccart Phen",
-    "image_url": "/content/images/chrome-extension-permissions-guide/featured.webp",
-    "featured_image": "/content/images/chrome-extension-permissions-guide/featured.webp",
-    "reading_time": 7,
-    "read_time": 7,
-    "views": 0,
-    "tags": [
-      "Chrome",
-      "Extensions",
-      "Permissions",
-      "Privacy",
-      "Security"
-    ],
-    "keywords": [
-      "chrome extension permissions guide",
-      "permission warnings",
-      "optional permissions",
-      "activeTab",
-      "host permissions",
-      "site access controls"
-    ],
-    "canonicalPath": "/blog/chrome-extension-permissions-guide",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
+    "canonicalPath": "/blog/java-plugins-chrome-compatibility-guide",
+    "updated_at": "2026-09-23T14:07:53.000+00:00"
   },
   {
     "id": "77f85717-3324-4a51-ba1f-8a465bb80781",
@@ -5204,29 +5171,37 @@
     "updated_at": "2026-09-23T13:54:38.000+00:00"
   },
   {
-    "id": "63150bb5-4d8d-430a-8bf8-c3474e3f36f1",
-    "title": "IE Tab for Chrome: Run Legacy Sites, Configure URL Rules, and Manage the Risks",
-    "slug": "ie-tab-chrome-legacy-sites-guide",
-    "description": "Legacy sites that demand Internet Explorer, without leaving Chrome: how IE Tab works, URL rules, and the security risks to manage.",
-    "meta_description": "Learn how to use IE Tab in Chrome for legacy applications, manage risks, configure Auto URL Filters, and explore enterprise constraints and alternatives.",
-    "excerpt": "A practical guide to using IE Tab in Chrome to access legacy applications. Understand configuration options, manage security challenges, and explore enterprise alternatives.",
+    "id": "60451c45-45ed-4b27-a787-7a3d55bfdc0f",
+    "title": "Chrome Extension Permissions: How to Review Access Before You Install",
+    "slug": "chrome-extension-permissions-guide",
+    "description": "That install dialog is a contract — learn to read it. Decoding permission warnings before you click ‘Add to Chrome.’",
+    "meta_description": "Chrome Extension Permissions: How to Review Access Before You Install — Before you click “Add to Chrome,” learn how to read permission warnings, recognize op...",
+    "excerpt": "Before you click “Add to Chrome,” learn how to read permission warnings, recognize optional permissions and activeTab, and limit site access safely.",
     "published_at": "2026-08-23T00:00:00.000Z",
     "category": "Chrome Extensions",
     "author": "Miccart Phen",
-    "image_url": "/content/images/ie-tab-chrome-legacy-sites-guide/featured.webp",
-    "featured_image": "/content/images/ie-tab-chrome-legacy-sites-guide/featured.webp",
+    "image_url": "/content/images/chrome-extension-permissions-guide/featured.webp",
+    "featured_image": "/content/images/chrome-extension-permissions-guide/featured.webp",
     "reading_time": 7,
     "read_time": 7,
     "views": 0,
     "tags": [
       "Chrome",
-      "browser extensions"
+      "Extensions",
+      "Permissions",
+      "Privacy",
+      "Security"
     ],
     "keywords": [
-      "ie tab chrome"
+      "chrome extension permissions guide",
+      "permission warnings",
+      "optional permissions",
+      "activeTab",
+      "host permissions",
+      "site access controls"
     ],
-    "canonicalPath": "/blog/ie-tab-chrome-legacy-sites-guide",
-    "updated_at": "2026-09-23T13:54:38.000+00:00"
+    "canonicalPath": "/blog/chrome-extension-permissions-guide",
+    "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
     "id": "35b0b10e-181f-450e-be1b-f5858c5715e8",
@@ -5264,17 +5239,42 @@
     "updated_at": "2026-09-23T13:54:38.000+00:00"
   },
   {
-    "id": "8258d0e7-5600-4bcd-a275-f8c29d8dbd83",
-    "title": "Java Plugins in Chrome: What Still Works, What Does Not, and Safer Alternatives",
-    "slug": "java-plugins-chrome-compatibility-guide",
-    "description": "Chrome dropped NPAPI in 2015, killing Java applets. What still works, what doesn't, and the safer alternatives.",
-    "meta_description": "Java Plugins in Chrome: What Still Works, What Does Not, and Safer Alternatives — Are Java applets still supported in Chrome? Get a clear answer, understand...",
-    "excerpt": "Are Java applets still supported in Chrome? Get a clear answer, understand the current compatibility landscape, and explore safer, supported alternatives in this detailed guide.",
+    "id": "63150bb5-4d8d-430a-8bf8-c3474e3f36f1",
+    "title": "IE Tab for Chrome: Run Legacy Sites, Configure URL Rules, and Manage the Risks",
+    "slug": "ie-tab-chrome-legacy-sites-guide",
+    "description": "Legacy sites that demand Internet Explorer, without leaving Chrome: how IE Tab works, URL rules, and the security risks to manage.",
+    "meta_description": "Learn how to use IE Tab in Chrome for legacy applications, manage risks, configure Auto URL Filters, and explore enterprise constraints and alternatives.",
+    "excerpt": "A practical guide to using IE Tab in Chrome to access legacy applications. Understand configuration options, manage security challenges, and explore enterprise alternatives.",
     "published_at": "2026-08-23T00:00:00.000Z",
     "category": "Chrome Extensions",
     "author": "Miccart Phen",
-    "image_url": "/content/images/java-plugins-chrome-compatibility-guide/featured.webp",
-    "featured_image": "/content/images/java-plugins-chrome-compatibility-guide/featured.webp",
+    "image_url": "/content/images/ie-tab-chrome-legacy-sites-guide/featured.webp",
+    "featured_image": "/content/images/ie-tab-chrome-legacy-sites-guide/featured.webp",
+    "reading_time": 7,
+    "read_time": 7,
+    "views": 0,
+    "tags": [
+      "Chrome",
+      "browser extensions"
+    ],
+    "keywords": [
+      "ie tab chrome"
+    ],
+    "canonicalPath": "/blog/ie-tab-chrome-legacy-sites-guide",
+    "updated_at": "2026-09-23T13:54:38.000+00:00"
+  },
+  {
+    "id": "e6c28b0f-a601-4443-ba01-12325ba8386d",
+    "title": "Zoom Chrome Extension: What It Does, How to Set It Up, and What It Is Not",
+    "slug": "zoom-chrome-extension-guide",
+    "description": "Zoom Scheduler for Chrome: schedule meetings from Google Calendar, and how it differs from Zoom's web app.",
+    "meta_description": "Learn how to use the official Zoom Chrome Extension to schedule and manage meetings via Google Calendar, and find out how it differs from Zoom's web app.",
+    "excerpt": "A clear guide to the Zoom Chrome Extension. Learn how to set up and use it efficiently and how it differs from Zoom's web app.",
+    "published_at": "2026-08-23T00:00:00.000Z",
+    "category": "Chrome Extensions",
+    "author": "Miccart Phen",
+    "image_url": "/content/images/zoom-chrome-extension-guide/featured.webp",
+    "featured_image": "/content/images/zoom-chrome-extension-guide/featured.webp",
     "reading_time": 6,
     "read_time": 6,
     "views": 0,
@@ -5283,39 +5283,10 @@
       "browser extensions"
     ],
     "keywords": [
-      "chrome plugins java"
+      "extension zoom chrome"
     ],
-    "canonicalPath": "/blog/java-plugins-chrome-compatibility-guide",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
-  },
-  {
-    "id": "02930aac-a163-4200-b830-fbe78682bb4e",
-    "title": "Picture-in-Picture Chrome: How to Use It and Fix Common Problems",
-    "slug": "picture-in-picture-chrome-guide",
-    "description": "Watch videos in a floating window while you work — PiP setup in Chrome, when to use Google's extension, and fixes for common glitches.",
-    "meta_description": "Learn how to use Picture-in-Picture in Chrome, when to use Google's extension, and how to fix missing controls, blank windows, and compatibility issues.",
-    "excerpt": "Use Picture-in-Picture in Chrome without guessing: learn the built-in video workflow, the official Google extension, current limits, and a practical troubleshooting path.",
-    "published_at": "2026-08-22T00:00:00.000Z",
-    "category": "Media & Downloads",
-    "author": "Miccart Phen",
-    "image_url": "/content/images/picture-in-picture-chrome-guide/featured.webp",
-    "featured_image": "/content/images/picture-in-picture-chrome-guide/featured.webp",
-    "reading_time": 8,
-    "read_time": 8,
-    "views": 0,
-    "tags": [
-      "picture-in-picture",
-      "chrome video",
-      "multitasking"
-    ],
-    "keywords": [
-      "pip chrome",
-      "picture in picture chrome",
-      "chrome pip not working",
-      "picture in picture extension"
-    ],
-    "canonicalPath": "/blog/picture-in-picture-chrome-guide",
-    "updated_at": "2026-09-14T12:00:00.000+00:00"
+    "canonicalPath": "/blog/zoom-chrome-extension-guide",
+    "updated_at": "2026-09-23T13:54:38.000+00:00"
   },
   {
     "id": "f0dba3b5-9d8f-4c3b-94ac-2c0e20260822",
@@ -5348,32 +5319,32 @@
     "updated_at": "2026-09-23T14:07:53.000+00:00"
   },
   {
-    "id": "f275ef3c-c412-432a-a97a-ac56b7f8dfeb",
-    "title": "Tampermonkey Chrome: Install and Run Userscripts Safely",
-    "slug": "tampermonkey-chrome-userscripts-guide",
-    "description": "Run userscripts in Chrome with Tampermonkey — safe installation, permission hygiene, and your first script walkthrough.",
-    "meta_description": "Install Tampermonkey in Chrome, review userscripts, grant the right permission, and run a small script safely with a practical checklist.",
-    "excerpt": "Learn how to install Tampermonkey in Chrome, review userscripts, grant the right permission, and create a small script without exposing every website to unknown code.",
+    "id": "02930aac-a163-4200-b830-fbe78682bb4e",
+    "title": "Picture-in-Picture Chrome: How to Use It and Fix Common Problems",
+    "slug": "picture-in-picture-chrome-guide",
+    "description": "Watch videos in a floating window while you work — PiP setup in Chrome, when to use Google's extension, and fixes for common glitches.",
+    "meta_description": "Learn how to use Picture-in-Picture in Chrome, when to use Google's extension, and how to fix missing controls, blank windows, and compatibility issues.",
+    "excerpt": "Use Picture-in-Picture in Chrome without guessing: learn the built-in video workflow, the official Google extension, current limits, and a practical troubleshooting path.",
     "published_at": "2026-08-22T00:00:00.000Z",
-    "category": "Chrome Extensions",
+    "category": "Media & Downloads",
     "author": "Miccart Phen",
-    "image_url": "/content/images/tampermonkey-chrome-userscripts-guide/featured.webp",
-    "featured_image": "/content/images/tampermonkey-chrome-userscripts-guide/featured.webp",
+    "image_url": "/content/images/picture-in-picture-chrome-guide/featured.webp",
+    "featured_image": "/content/images/picture-in-picture-chrome-guide/featured.webp",
     "reading_time": 8,
     "read_time": 8,
     "views": 0,
     "tags": [
-      "tampermonkey",
-      "userscripts",
-      "chrome security"
+      "picture-in-picture",
+      "chrome video",
+      "multitasking"
     ],
     "keywords": [
-      "tampermonkey chrome",
-      "install tampermonkey",
-      "chrome userscripts",
-      "userscript permissions"
+      "pip chrome",
+      "picture in picture chrome",
+      "chrome pip not working",
+      "picture in picture extension"
     ],
-    "canonicalPath": "/blog/tampermonkey-chrome-userscripts-guide",
+    "canonicalPath": "/blog/picture-in-picture-chrome-guide",
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
@@ -5406,6 +5377,35 @@
     ],
     "canonicalPath": "/blog/mailtrack-gmail-chrome-guide",
     "updated_at": "2026-09-23T14:07:53.000+00:00"
+  },
+  {
+    "id": "f275ef3c-c412-432a-a97a-ac56b7f8dfeb",
+    "title": "Tampermonkey Chrome: Install and Run Userscripts Safely",
+    "slug": "tampermonkey-chrome-userscripts-guide",
+    "description": "Run userscripts in Chrome with Tampermonkey — safe installation, permission hygiene, and your first script walkthrough.",
+    "meta_description": "Install Tampermonkey in Chrome, review userscripts, grant the right permission, and run a small script safely with a practical checklist.",
+    "excerpt": "Learn how to install Tampermonkey in Chrome, review userscripts, grant the right permission, and create a small script without exposing every website to unknown code.",
+    "published_at": "2026-08-22T00:00:00.000Z",
+    "category": "Chrome Extensions",
+    "author": "Miccart Phen",
+    "image_url": "/content/images/tampermonkey-chrome-userscripts-guide/featured.webp",
+    "featured_image": "/content/images/tampermonkey-chrome-userscripts-guide/featured.webp",
+    "reading_time": 8,
+    "read_time": 8,
+    "views": 0,
+    "tags": [
+      "tampermonkey",
+      "userscripts",
+      "chrome security"
+    ],
+    "keywords": [
+      "tampermonkey chrome",
+      "install tampermonkey",
+      "chrome userscripts",
+      "userscript permissions"
+    ],
+    "canonicalPath": "/blog/tampermonkey-chrome-userscripts-guide",
+    "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
     "id": "3d68f5db-1ef0-4ad2-9f70-4c7bfbe7626d",
@@ -5464,33 +5464,6 @@
     "updated_at": "2026-09-23T14:07:53.000+00:00"
   },
   {
-    "id": "fe6dab6d-a4c9-4e9a-82ab-97caef3ca633",
-    "title": "Chrome Extensions for Time Zone Conversion",
-    "slug": "chrome-extensions-for-time-zone-conversion",
-    "description": "Stop guessing meeting times across time zones: how Chrome scheduling extensions handle DST shifts, calendar sync, and multi-city conversions.",
-    "meta_description": "Chrome extensions for time zone conversion — scheduling tools vs clock widgets, Daylight Saving Time handling, and calendar integration.",
-    "excerpt": "Chrome extensions for time zone conversion — scheduling tools vs clock widgets, Daylight Saving Time handling, and calendar integration.",
-    "published_at": "2026-08-17T00:00:00.000Z",
-    "category": "Productivity & Tools",
-    "author": "Admin",
-    "image_url": "/content/images/generated/chrome-extensions-for-time-zone-conversion.jpg",
-    "featured_image": "/content/images/generated/chrome-extensions-for-time-zone-conversion.jpg",
-    "reading_time": 9,
-    "read_time": 9,
-    "views": 0,
-    "tags": [
-      "time zones",
-      "scheduling",
-      "productivity",
-      "chrome extensions"
-    ],
-    "keywords": [
-      "chrome extensions for time zone conversion"
-    ],
-    "canonicalPath": "/blog/chrome-extensions-for-time-zone-conversion",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
-  },
-  {
     "id": "27dbddde-1202-43ad-921d-0ec063149905",
     "title": "Chrome Extensions for Comparing Prices While Shopping",
     "slug": "chrome-extensions-for-comparing-prices-while-shopping",
@@ -5516,6 +5489,33 @@
     ],
     "canonicalPath": "/blog/chrome-extensions-for-comparing-prices-while-shopping",
     "updated_at": "2026-09-23T13:54:38.000+00:00"
+  },
+  {
+    "id": "fe6dab6d-a4c9-4e9a-82ab-97caef3ca633",
+    "title": "Chrome Extensions for Time Zone Conversion",
+    "slug": "chrome-extensions-for-time-zone-conversion",
+    "description": "Stop guessing meeting times across time zones: how Chrome scheduling extensions handle DST shifts, calendar sync, and multi-city conversions.",
+    "meta_description": "Chrome extensions for time zone conversion — scheduling tools vs clock widgets, Daylight Saving Time handling, and calendar integration.",
+    "excerpt": "Chrome extensions for time zone conversion — scheduling tools vs clock widgets, Daylight Saving Time handling, and calendar integration.",
+    "published_at": "2026-08-17T00:00:00.000Z",
+    "category": "Productivity & Tools",
+    "author": "Admin",
+    "image_url": "/content/images/generated/chrome-extensions-for-time-zone-conversion.jpg",
+    "featured_image": "/content/images/generated/chrome-extensions-for-time-zone-conversion.jpg",
+    "reading_time": 9,
+    "read_time": 9,
+    "views": 0,
+    "tags": [
+      "time zones",
+      "scheduling",
+      "productivity",
+      "chrome extensions"
+    ],
+    "keywords": [
+      "chrome extensions for time zone conversion"
+    ],
+    "canonicalPath": "/blog/chrome-extensions-for-time-zone-conversion",
+    "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
     "id": "c74188ec-7afd-4b17-8c98-99a37e859acd",
@@ -5656,30 +5656,31 @@
     "updated_at": "2026-09-20T21:54:45.000+00:00"
   },
   {
-    "id": "vpn-article6-torrenting-vpn",
-    "title": "Best VPN Chrome Extension for Torrenting 2026: The 4 That Won't Get You Caught (And the Rest That Will)",
-    "slug": "vpn-article6-torrenting-vpn",
-    "description": "Best VPN Chrome Extension for Torrenting 2026: The 4 That Won't Get You Caught And the Rest That Will",
-    "meta_description": "Not every VPN Chrome extension is built for torrenting. Here's which ones protect your connection for legal torrenting, and which will get you caught.",
-    "excerpt": "Best VPN Chrome Extension for Torrenting 2026: The 4 That Won't Get You Caught And the Rest That Will",
-    "published_at": "2026-08-09",
+    "id": "ee78df07-8ecb-489b-9e74-05bd4852423c",
+    "title": "Chrome Extensions for Online Privacy in 2026: A Threat-Based Guide",
+    "slug": "chrome-extensions-for-online-privacy-2026",
+    "description": "Stop installing random ‘privacy’ tools. A threat-based approach: match the extension to the actual tracking technique used against you.",
+    "meta_description": "A threat-based guide to Chrome privacy extensions in 2026 — trackers, fingerprinting, passwords, and what Manifest V3 actually changed.",
+    "excerpt": "A threat-based guide to Chrome privacy extensions in 2026 — trackers, fingerprinting, passwords, and what Manifest V3 actually changed.",
+    "published_at": "2026-08-09T00:00:00.000Z",
     "category": "Security & Privacy",
-    "author": "James Mitchell",
-    "image_url": "/content/images/vpn-article6-torrenting-vpn.jpg",
-    "featured_image": "/content/images/vpn-article6-torrenting-vpn.jpg",
-    "reading_time": 5,
-    "read_time": 5,
+    "author": "Admin",
+    "image_url": "/content/images/generated/chrome-extensions-for-online-privacy-2026.jpg",
+    "featured_image": "/content/images/generated/chrome-extensions-for-online-privacy-2026.jpg",
+    "reading_time": 8,
+    "read_time": 8,
     "views": 0,
-    "tags": [],
-    "keywords": [
-      "best vpn for torrenting chrome 2026",
-      "vpn torrenting extension",
-      "safe torrenting vpn",
-      "vpn for p2p chrome extension",
-      "torrenting vpn no logs"
+    "tags": [
+      "privacy",
+      "security",
+      "chrome extensions",
+      "trackers"
     ],
-    "canonicalPath": "/blog/vpn-article6-torrenting-vpn",
-    "updated_at": "2026-09-14T12:00:00.000+00:00"
+    "keywords": [
+      "chrome extensions for online privacy in 2026"
+    ],
+    "canonicalPath": "/blog/chrome-extensions-for-online-privacy-2026",
+    "updated_at": "2026-09-23T13:54:38.000+00:00"
   },
   {
     "id": "d0fad31c-d456-477d-aa7d-46d3a4ac8aa2",
@@ -5709,58 +5710,30 @@
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
-    "id": "ee78df07-8ecb-489b-9e74-05bd4852423c",
-    "title": "Chrome Extensions for Online Privacy in 2026: A Threat-Based Guide",
-    "slug": "chrome-extensions-for-online-privacy-2026",
-    "description": "Stop installing random ‘privacy’ tools. A threat-based approach: match the extension to the actual tracking technique used against you.",
-    "meta_description": "A threat-based guide to Chrome privacy extensions in 2026 — trackers, fingerprinting, passwords, and what Manifest V3 actually changed.",
-    "excerpt": "A threat-based guide to Chrome privacy extensions in 2026 — trackers, fingerprinting, passwords, and what Manifest V3 actually changed.",
-    "published_at": "2026-08-09T00:00:00.000Z",
+    "id": "vpn-article6-torrenting-vpn",
+    "title": "Best VPN Chrome Extension for Torrenting 2026: The 4 That Won't Get You Caught (And the Rest That Will)",
+    "slug": "vpn-article6-torrenting-vpn",
+    "description": "Best VPN Chrome Extension for Torrenting 2026: The 4 That Won't Get You Caught And the Rest That Will",
+    "meta_description": "Not every VPN Chrome extension is built for torrenting. Here's which ones protect your connection for legal torrenting, and which will get you caught.",
+    "excerpt": "Best VPN Chrome Extension for Torrenting 2026: The 4 That Won't Get You Caught And the Rest That Will",
+    "published_at": "2026-08-09",
     "category": "Security & Privacy",
-    "author": "Admin",
-    "image_url": "/content/images/generated/chrome-extensions-for-online-privacy-2026.jpg",
-    "featured_image": "/content/images/generated/chrome-extensions-for-online-privacy-2026.jpg",
-    "reading_time": 8,
-    "read_time": 8,
+    "author": "James Mitchell",
+    "image_url": "/content/images/vpn-article6-torrenting-vpn.jpg",
+    "featured_image": "/content/images/vpn-article6-torrenting-vpn.jpg",
+    "reading_time": 5,
+    "read_time": 5,
     "views": 0,
-    "tags": [
-      "privacy",
-      "security",
-      "chrome extensions",
-      "trackers"
-    ],
+    "tags": [],
     "keywords": [
-      "chrome extensions for online privacy in 2026"
+      "best vpn for torrenting chrome 2026",
+      "vpn torrenting extension",
+      "safe torrenting vpn",
+      "vpn for p2p chrome extension",
+      "torrenting vpn no logs"
     ],
-    "canonicalPath": "/blog/chrome-extensions-for-online-privacy-2026",
-    "updated_at": "2026-09-23T13:54:38.000+00:00"
-  },
-  {
-    "id": "50a3232c-6373-4dd7-8666-99593023e235",
-    "title": "How to Manage Chrome Bookmarks Efficiently: A Complete System",
-    "slug": "how-to-manage-chrome-bookmarks-efficiently",
-    "description": "40 bookmarks or 4,000: a complete system with a folder structure that scales, built on Chrome's own Bookmark Manager.",
-    "meta_description": "A complete system for managing Chrome bookmarks efficiently — folder structure, keyboard shortcuts, sync explained, and cleaning up years of clutter.",
-    "excerpt": "A complete system for managing Chrome bookmarks efficiently — folder structure, keyboard shortcuts, sync explained, and cleaning up years of clutter.",
-    "published_at": "2026-08-09T00:00:00.000Z",
-    "category": "Productivity & Tools",
-    "author": "Admin",
-    "image_url": "/content/images/generated/how-to-manage-chrome-bookmarks-efficiently.jpg",
-    "featured_image": "/content/images/generated/how-to-manage-chrome-bookmarks-efficiently.jpg",
-    "reading_time": 12,
-    "read_time": 12,
-    "views": 0,
-    "tags": [
-      "bookmarks",
-      "productivity",
-      "chrome tips",
-      "organization"
-    ],
-    "keywords": [
-      "how to manage chrome bookmarks efficiently"
-    ],
-    "canonicalPath": "/blog/how-to-manage-chrome-bookmarks-efficiently",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
+    "canonicalPath": "/blog/vpn-article6-torrenting-vpn",
+    "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
     "id": "06fb1066-9d5d-4593-aab2-0539fae539b5",
@@ -5787,6 +5760,33 @@
       "how to sync chrome bookmarks across devices"
     ],
     "canonicalPath": "/blog/how-to-sync-chrome-bookmarks-across-devices",
+    "updated_at": "2026-09-23T13:56:58.000+00:00"
+  },
+  {
+    "id": "50a3232c-6373-4dd7-8666-99593023e235",
+    "title": "How to Manage Chrome Bookmarks Efficiently: A Complete System",
+    "slug": "how-to-manage-chrome-bookmarks-efficiently",
+    "description": "40 bookmarks or 4,000: a complete system with a folder structure that scales, built on Chrome's own Bookmark Manager.",
+    "meta_description": "A complete system for managing Chrome bookmarks efficiently — folder structure, keyboard shortcuts, sync explained, and cleaning up years of clutter.",
+    "excerpt": "A complete system for managing Chrome bookmarks efficiently — folder structure, keyboard shortcuts, sync explained, and cleaning up years of clutter.",
+    "published_at": "2026-08-09T00:00:00.000Z",
+    "category": "Productivity & Tools",
+    "author": "Admin",
+    "image_url": "/content/images/generated/how-to-manage-chrome-bookmarks-efficiently.jpg",
+    "featured_image": "/content/images/generated/how-to-manage-chrome-bookmarks-efficiently.jpg",
+    "reading_time": 12,
+    "read_time": 12,
+    "views": 0,
+    "tags": [
+      "bookmarks",
+      "productivity",
+      "chrome tips",
+      "organization"
+    ],
+    "keywords": [
+      "how to manage chrome bookmarks efficiently"
+    ],
+    "canonicalPath": "/blog/how-to-manage-chrome-bookmarks-efficiently",
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
@@ -7503,66 +7503,6 @@
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
-    "id": "screenshot-tools-chrome-comparison",
-    "title": "Best Chrome Screenshot Tools: 5 Ways Compared",
-    "slug": "screenshot-tools-chrome-comparison",
-    "description": "Five ways to screenshot in Chrome compared — DevTools, Print Screen, and three extensions — on speed and workflow fit.",
-    "meta_description": "Chrome screenshot tools compared: built-in DevTools, Print Screen, Quick Screenshot Lite, Snagit, and Lightshot — speed, quality, and workflow fit.",
-    "excerpt": "Five ways to take screenshots in Chrome: built-in DevTools, Print Screen, Quick Screenshot Lite, Snagit, and Lightshot — speed, quality, and workflow efficiency.",
-    "published_at": "2026-06-06T10:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/screenshot-tools-chrome-comparison/featured.webp",
-    "featured_image": "/content/images/screenshot-tools-chrome-comparison/featured.webp",
-    "reading_time": 8,
-    "read_time": 8,
-    "views": 0,
-    "tags": [
-      "screenshot comparison",
-      "chrome screenshot",
-      "screen capture tools",
-      "screenshot extension"
-    ],
-    "keywords": [
-      "best chrome screenshot tools",
-      "screenshot tool comparison",
-      "chrome screenshot extension vs built-in",
-      "screen capture methods chrome"
-    ],
-    "canonicalPath": "/blog/screenshot-tools-chrome-comparison",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
-  },
-  {
-    "id": "bc16d225-475e-486e-b3cb-5b66a0b0a8fd",
-    "title": "Automating Business Reports with Formula Builder: A Practical Guide",
-    "slug": "automating-business-reports-with-formula-builder",
-    "description": "From spreadsheet drudgery to one-click reports: how Formula Builder Pro stacks up against manual Excel work, and the workflow that makes it sing.",
-    "meta_description": "Automating business reports with Formula Builder Pro compared with manual Excel work: workflow, output quality, and the companion tools that fill the gaps.",
-    "excerpt": "Automating business reports with Formula Builder Pro: how it compares with manual Excel work, which companion extensions fill the gaps, and whether it saves enough time to matter.",
-    "published_at": "2026-06-06T10:00:00.000000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/automating-business-reports-with-formula-builder/featured.webp",
-    "featured_image": "/content/images/automating-business-reports-with-formula-builder/featured.webp",
-    "reading_time": 7,
-    "read_time": 7,
-    "views": 0,
-    "tags": [
-      "formula builder",
-      "business reports",
-      "automation",
-      "Chrome extensions"
-    ],
-    "keywords": [
-      "Automating business reports with Formula Builder",
-      "Formula Builder Pro",
-      "automate reports Chrome",
-      "business reporting tools"
-    ],
-    "canonicalPath": "/blog/automating-business-reports-with-formula-builder",
-    "updated_at": "2026-09-23T13:54:38.000+00:00"
-  },
-  {
     "id": "capture-screen-chrome-guide",
     "title": "How to Capture Screen in Chrome: 4 Methods Compared",
     "slug": "capture-screen-chrome-guide",
@@ -7623,63 +7563,34 @@
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
-    "id": "chrome-screen-capture-guide",
-    "title": "Chrome Screen Capture Guide: How to Take, Edit, and Manage Screenshots in 2026",
-    "slug": "chrome-screen-capture-guide",
-    "description": "Built-in tools, shortcuts, extensions, annotation: a complete screenshot workflow distilled from 10,000+ captures, designed to save you hours every week.",
-    "meta_description": "Complete Chrome screen capture guide covering built-in tools, keyboard shortcuts, extensions like Quick Screenshot Lite, annotation tips, and workflow...",
-    "excerpt": "Complete guide to screen capture in Chrome. From keyboard shortcuts to extensions, learn how to take, annotate, and manage screenshots efficiently with tips from real daily use.",
+    "id": "creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide",
+    "title": "Best Password Manager for Chrome: 4 Tools Compared (2026)",
+    "slug": "creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide",
+    "description": "Four password managers compared: autofill reliability, security features, and day-to-day convenience.",
+    "meta_description": "4 password managers for Chrome compared: security features, autofill speed, and which one keeps your passwords safe in 2026.",
+    "excerpt": "4 password managers for Chrome compared across security, speed, and ease of use: which one keeps your passwords truly safe in 2026.",
     "published_at": "2026-06-06T10:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/chrome-screen-capture-guide/featured.webp",
-    "featured_image": "/content/images/chrome-screen-capture-guide/featured.webp",
+    "image_url": "/content/images/creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide/featured.webp",
+    "featured_image": "/content/images/creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide/featured.webp",
     "reading_time": 8,
     "read_time": 8,
     "views": 0,
     "tags": [
-      "screen capture",
-      "chrome screenshot",
-      "screenshot guide",
-      "screen capture tips"
+      "password manager",
+      "securakey pro",
+      "chrome security",
+      "password security",
+      "online privacy"
     ],
     "keywords": [
-      "chrome screen capture guide",
-      "how to screenshot chrome",
-      "chrome screenshot tips",
-      "screen capture extension chrome"
+      "best password manager chrome",
+      "securakey pro review",
+      "chrome password manager comparison",
+      "secure password storage chrome"
     ],
-    "canonicalPath": "/blog/chrome-screen-capture-guide",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
-  },
-  {
-    "id": "chrome-screenshot-tutorial",
-    "title": "Chrome Screenshot Tutorial: Step-by-Step Guide for Beginners and Pros",
-    "slug": "chrome-screenshot-tutorial",
-    "description": "From Print Screen-and-Paste to pro workflows: every screenshot method in Chrome explained step by step, from basic shortcuts to advanced annotation.",
-    "meta_description": "A step-by-step Chrome screenshot tutorial covering every method, from basic shortcuts to advanced full-page captures with annotations, blur, and cloud save.",
-    "excerpt": "Step-by-step Chrome screenshot tutorial covering every method. From basic shortcuts to advanced full-page captures with annotations, blur, and cloud save. Real examples included.",
-    "published_at": "2026-06-06T10:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/chrome-screenshot-tutorial/featured.webp",
-    "featured_image": "/content/images/chrome-screenshot-tutorial/featured.webp",
-    "reading_time": 8,
-    "read_time": 8,
-    "views": 0,
-    "tags": [
-      "screenshot tutorial",
-      "chrome screenshot",
-      "screen capture tutorial",
-      "how to screenshot chrome"
-    ],
-    "keywords": [
-      "chrome screenshot tutorial",
-      "how to screenshot in chrome",
-      "chrome screenshot step by step",
-      "screenshot chrome extension tutorial"
-    ],
-    "canonicalPath": "/blog/chrome-screenshot-tutorial",
+    "canonicalPath": "/blog/creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide",
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
@@ -7714,37 +7625,6 @@
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
-    "id": "creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide",
-    "title": "Best Password Manager for Chrome: 4 Tools Compared (2026)",
-    "slug": "creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide",
-    "description": "Four password managers compared: autofill reliability, security features, and day-to-day convenience.",
-    "meta_description": "4 password managers for Chrome compared: security features, autofill speed, and which one keeps your passwords safe in 2026.",
-    "excerpt": "4 password managers for Chrome compared across security, speed, and ease of use: which one keeps your passwords truly safe in 2026.",
-    "published_at": "2026-06-06T10:00:00.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide/featured.webp",
-    "featured_image": "/content/images/creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide/featured.webp",
-    "reading_time": 8,
-    "read_time": 8,
-    "views": 0,
-    "tags": [
-      "password manager",
-      "securakey pro",
-      "chrome security",
-      "password security",
-      "online privacy"
-    ],
-    "keywords": [
-      "best password manager chrome",
-      "securakey pro review",
-      "chrome password manager comparison",
-      "secure password storage chrome"
-    ],
-    "canonicalPath": "/blog/creating-strong-unhackable-passwords-for-beginners-a-comprehensive-guide",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
-  },
-  {
     "id": "crystal-extension-chrome",
     "title": "Crystal Extension for Chrome Review: 4 Tab Managers",
     "slug": "crystal-extension-chrome",
@@ -7773,6 +7653,37 @@
       "crystal vs workona vs toby"
     ],
     "canonicalPath": "/blog/crystal-extension-chrome",
+    "updated_at": "2026-09-23T13:56:58.000+00:00"
+  },
+  {
+    "id": "comodo-chrome-guide",
+    "title": "Comodo Chrome Review: vs Chrome, Brave, and Firefox (2026)",
+    "slug": "comodo-chrome-guide",
+    "description": "Comodo's Chromium browser against Chrome, Brave, and Firefox: page speed, memory, and whether the security trade-offs pay off.",
+    "meta_description": "Comodo Chrome compared with Google Chrome, Brave, and Firefox on security, speed, and memory usage: the full 2026 review, and where each browser wins.",
+    "excerpt": "Comodo Chrome compared with Google Chrome, Brave, and Firefox for security, speed, and memory usage: the full review, and where each browser wins.",
+    "published_at": "2026-06-06T10:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/comodo-chrome-guide/featured.webp",
+    "featured_image": "/content/images/comodo-chrome-guide/featured.webp",
+    "reading_time": 8,
+    "read_time": 8,
+    "views": 0,
+    "tags": [
+      "comodo chrome",
+      "secure browser",
+      "browser comparison",
+      "online security",
+      "privacy browser"
+    ],
+    "keywords": [
+      "comodo chrome review",
+      "secure browser comparison",
+      "best security browser 2026",
+      "comodo vs brave vs chrome"
+    ],
+    "canonicalPath": "/blog/comodo-chrome-guide",
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
@@ -7807,6 +7718,37 @@
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
+    "id": "contentsquare-extension-chrome",
+    "title": "Contentsquare Extension for Chrome: UX Analytics Review",
+    "slug": "contentsquare-extension-chrome",
+    "description": "Four UX analytics platforms tested on three real websites: data accuracy, recording quality, setup ease, and pricing compared side by side.",
+    "meta_description": "Contentsquare extension for Chrome reviewed against Hotjar, Crazy Egg, and Microsoft Clarity: heatmaps, session replays, and analytics depth.",
+    "excerpt": "Contentsquare, Hotjar, Crazy Egg, and Microsoft Clarity compared: heatmaps, session replays, pricing, and which UX analytics tool fits your team.",
+    "published_at": "2026-06-06T10:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/contentsquare-extension-chrome/featured.webp",
+    "featured_image": "/content/images/contentsquare-extension-chrome/featured.webp",
+    "reading_time": 8,
+    "read_time": 8,
+    "views": 0,
+    "tags": [
+      "contentsquare",
+      "ux analytics",
+      "heatmap tool",
+      "session replay",
+      "chrome extension"
+    ],
+    "keywords": [
+      "contentsquare extension chrome review",
+      "best ux analytics tool",
+      "heatmap chrome extension",
+      "contentsquare vs hotjar vs crazy egg"
+    ],
+    "canonicalPath": "/blog/contentsquare-extension-chrome",
+    "updated_at": "2026-09-14T12:00:00.000+00:00"
+  },
+  {
     "id": "cookies-quick-manager-chrome",
     "title": "Best Cookie Manager for Chrome: 4 Cookie Extensions Compared",
     "slug": "cookies-quick-manager-chrome",
@@ -7838,66 +7780,124 @@
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
-    "id": "comodo-chrome-guide",
-    "title": "Comodo Chrome Review: vs Chrome, Brave, and Firefox (2026)",
-    "slug": "comodo-chrome-guide",
-    "description": "Comodo's Chromium browser against Chrome, Brave, and Firefox: page speed, memory, and whether the security trade-offs pay off.",
-    "meta_description": "Comodo Chrome compared with Google Chrome, Brave, and Firefox on security, speed, and memory usage: the full 2026 review, and where each browser wins.",
-    "excerpt": "Comodo Chrome compared with Google Chrome, Brave, and Firefox for security, speed, and memory usage: the full review, and where each browser wins.",
+    "id": "chrome-screenshot-tutorial",
+    "title": "Chrome Screenshot Tutorial: Step-by-Step Guide for Beginners and Pros",
+    "slug": "chrome-screenshot-tutorial",
+    "description": "From Print Screen-and-Paste to pro workflows: every screenshot method in Chrome explained step by step, from basic shortcuts to advanced annotation.",
+    "meta_description": "A step-by-step Chrome screenshot tutorial covering every method, from basic shortcuts to advanced full-page captures with annotations, blur, and cloud save.",
+    "excerpt": "Step-by-step Chrome screenshot tutorial covering every method. From basic shortcuts to advanced full-page captures with annotations, blur, and cloud save. Real examples included.",
     "published_at": "2026-06-06T10:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/comodo-chrome-guide/featured.webp",
-    "featured_image": "/content/images/comodo-chrome-guide/featured.webp",
+    "image_url": "/content/images/chrome-screenshot-tutorial/featured.webp",
+    "featured_image": "/content/images/chrome-screenshot-tutorial/featured.webp",
     "reading_time": 8,
     "read_time": 8,
     "views": 0,
     "tags": [
-      "comodo chrome",
-      "secure browser",
-      "browser comparison",
-      "online security",
-      "privacy browser"
+      "screenshot tutorial",
+      "chrome screenshot",
+      "screen capture tutorial",
+      "how to screenshot chrome"
     ],
     "keywords": [
-      "comodo chrome review",
-      "secure browser comparison",
-      "best security browser 2026",
-      "comodo vs brave vs chrome"
+      "chrome screenshot tutorial",
+      "how to screenshot in chrome",
+      "chrome screenshot step by step",
+      "screenshot chrome extension tutorial"
     ],
-    "canonicalPath": "/blog/comodo-chrome-guide",
+    "canonicalPath": "/blog/chrome-screenshot-tutorial",
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
-    "id": "contentsquare-extension-chrome",
-    "title": "Contentsquare Extension for Chrome: UX Analytics Review",
-    "slug": "contentsquare-extension-chrome",
-    "description": "Four UX analytics platforms tested on three real websites: data accuracy, recording quality, setup ease, and pricing compared side by side.",
-    "meta_description": "Contentsquare extension for Chrome reviewed against Hotjar, Crazy Egg, and Microsoft Clarity: heatmaps, session replays, and analytics depth.",
-    "excerpt": "Contentsquare, Hotjar, Crazy Egg, and Microsoft Clarity compared: heatmaps, session replays, pricing, and which UX analytics tool fits your team.",
+    "id": "chrome-screen-capture-guide",
+    "title": "Chrome Screen Capture Guide: How to Take, Edit, and Manage Screenshots in 2026",
+    "slug": "chrome-screen-capture-guide",
+    "description": "Built-in tools, shortcuts, extensions, annotation: a complete screenshot workflow distilled from 10,000+ captures, designed to save you hours every week.",
+    "meta_description": "Complete Chrome screen capture guide covering built-in tools, keyboard shortcuts, extensions like Quick Screenshot Lite, annotation tips, and workflow...",
+    "excerpt": "Complete guide to screen capture in Chrome. From keyboard shortcuts to extensions, learn how to take, annotate, and manage screenshots efficiently with tips from real daily use.",
     "published_at": "2026-06-06T10:00:00.000+00:00",
     "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/contentsquare-extension-chrome/featured.webp",
-    "featured_image": "/content/images/contentsquare-extension-chrome/featured.webp",
+    "image_url": "/content/images/chrome-screen-capture-guide/featured.webp",
+    "featured_image": "/content/images/chrome-screen-capture-guide/featured.webp",
     "reading_time": 8,
     "read_time": 8,
     "views": 0,
     "tags": [
-      "contentsquare",
-      "ux analytics",
-      "heatmap tool",
-      "session replay",
-      "chrome extension"
+      "screen capture",
+      "chrome screenshot",
+      "screenshot guide",
+      "screen capture tips"
     ],
     "keywords": [
-      "contentsquare extension chrome review",
-      "best ux analytics tool",
-      "heatmap chrome extension",
-      "contentsquare vs hotjar vs crazy egg"
+      "chrome screen capture guide",
+      "how to screenshot chrome",
+      "chrome screenshot tips",
+      "screen capture extension chrome"
     ],
-    "canonicalPath": "/blog/contentsquare-extension-chrome",
-    "updated_at": "2026-09-14T12:00:00.000+00:00"
+    "canonicalPath": "/blog/chrome-screen-capture-guide",
+    "updated_at": "2026-09-23T13:56:58.000+00:00"
+  },
+  {
+    "id": "bc16d225-475e-486e-b3cb-5b66a0b0a8fd",
+    "title": "Automating Business Reports with Formula Builder: A Practical Guide",
+    "slug": "automating-business-reports-with-formula-builder",
+    "description": "From spreadsheet drudgery to one-click reports: how Formula Builder Pro stacks up against manual Excel work, and the workflow that makes it sing.",
+    "meta_description": "Automating business reports with Formula Builder Pro compared with manual Excel work: workflow, output quality, and the companion tools that fill the gaps.",
+    "excerpt": "Automating business reports with Formula Builder Pro: how it compares with manual Excel work, which companion extensions fill the gaps, and whether it saves enough time to matter.",
+    "published_at": "2026-06-06T10:00:00.000000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/automating-business-reports-with-formula-builder/featured.webp",
+    "featured_image": "/content/images/automating-business-reports-with-formula-builder/featured.webp",
+    "reading_time": 7,
+    "read_time": 7,
+    "views": 0,
+    "tags": [
+      "formula builder",
+      "business reports",
+      "automation",
+      "Chrome extensions"
+    ],
+    "keywords": [
+      "Automating business reports with Formula Builder",
+      "Formula Builder Pro",
+      "automate reports Chrome",
+      "business reporting tools"
+    ],
+    "canonicalPath": "/blog/automating-business-reports-with-formula-builder",
+    "updated_at": "2026-09-23T13:54:38.000+00:00"
+  },
+  {
+    "id": "screenshot-tools-chrome-comparison",
+    "title": "Best Chrome Screenshot Tools: 5 Ways Compared",
+    "slug": "screenshot-tools-chrome-comparison",
+    "description": "Five ways to screenshot in Chrome compared — DevTools, Print Screen, and three extensions — on speed and workflow fit.",
+    "meta_description": "Chrome screenshot tools compared: built-in DevTools, Print Screen, Quick Screenshot Lite, Snagit, and Lightshot — speed, quality, and workflow fit.",
+    "excerpt": "Five ways to take screenshots in Chrome: built-in DevTools, Print Screen, Quick Screenshot Lite, Snagit, and Lightshot — speed, quality, and workflow efficiency.",
+    "published_at": "2026-06-06T10:00:00.000+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/screenshot-tools-chrome-comparison/featured.webp",
+    "featured_image": "/content/images/screenshot-tools-chrome-comparison/featured.webp",
+    "reading_time": 8,
+    "read_time": 8,
+    "views": 0,
+    "tags": [
+      "screenshot comparison",
+      "chrome screenshot",
+      "screen capture tools",
+      "screenshot extension"
+    ],
+    "keywords": [
+      "best chrome screenshot tools",
+      "screenshot tool comparison",
+      "chrome screenshot extension vs built-in",
+      "screen capture methods chrome"
+    ],
+    "canonicalPath": "/blog/screenshot-tools-chrome-comparison",
+    "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
     "id": "babd4e43-164e-4b31-9b6f-af21017f11f5",
@@ -14842,39 +14842,6 @@
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
-    "id": "42f891f9-d3b7-4612-bb95-dd620b54af60",
-    "title": "Ad Blocker for Android Chrome: Complete Guide 2026",
-    "slug": "adblock-chrome-android-complete-guide-2026",
-    "description": "A 2026 guide to blocking ads on Android Chrome — Kiwi, Quetta, Firefox, DNS, and more — with setup steps, comparisons, and privacy trade-offs for every method.",
-    "meta_description": "A 2026 guide to blocking ads on Android Chrome — Kiwi, Quetta, Firefox, DNS, and more — with setup steps, comparisons, and privacy trade-offs for every method.",
-    "excerpt": "A 2026 guide to blocking ads on Android Chrome — Kiwi, Quetta, Firefox, DNS, and more — with setup steps for each method.",
-    "published_at": "2026-03-31T08:51:05.000+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/adblock-chrome-android-complete-guide-2026/featured.webp",
-    "featured_image": "/content/images/adblock-chrome-android-complete-guide-2026/featured.webp",
-    "reading_time": 27,
-    "read_time": 27,
-    "views": 0,
-    "tags": [
-      "adblock",
-      "android",
-      "chrome",
-      "mobile",
-      "ublock",
-      "kiwi"
-    ],
-    "keywords": [
-      "adblock chrome android",
-      "ad blocker android chrome",
-      "best ad blocker android chrome 2026",
-      "ublock origin android",
-      "chrome android adblock no root"
-    ],
-    "canonicalPath": "/blog/adblock-chrome-android-complete-guide-2026",
-    "updated_at": "2026-09-14T12:00:00.000+00:00"
-  },
-  {
     "id": "954ea46d-09c0-41e5-81bc-f80d25ba70fc",
     "title": "Best Chrome Privacy Extensions 2026: Ghostery, uBlock & More",
     "slug": "best-chrome-privacy-extensions-2026-complete-guide",
@@ -14907,6 +14874,40 @@
     ],
     "canonicalPath": "/blog/best-chrome-privacy-extensions-2026-complete-guide",
     "updated_at": "2026-09-23T13:56:58.000+00:00"
+  },
+  {
+    "id": "fee36c91-689d-4681-ac15-e28652aba2c6",
+    "title": "Best YouTube Downloader Chrome Extension 2026: Safe & Fast",
+    "slug": "best-youtube-downloader-chrome-extension-2026",
+    "description": "Download YouTube videos and MP3s safely from Chrome in 2026: 7 free extensions compared for audio quality, download speed, and safety.",
+    "meta_description": "Download YouTube videos and MP3s safely from Chrome in 2026: 7 free extensions compared for audio quality, download speed, and safety.",
+    "excerpt": "Download YouTube videos and MP3s safely from Chrome in 2026: 7 free extensions compared for audio quality, download speed, and safety.",
+    "published_at": "2026-03-31T08:51:05.000+00:00",
+    "category": "Media & Downloads",
+    "author": "James Mitchell",
+    "image_url": "/content/images/best-youtube-downloader-chrome-extension-2026/featured.webp",
+    "featured_image": "/content/images/best-youtube-downloader-chrome-extension-2026/featured.webp",
+    "reading_time": 11,
+    "read_time": 11,
+    "views": 0,
+    "tags": [
+      "youtube",
+      "downloader",
+      "mp3",
+      "chrome",
+      "extension",
+      "free",
+      "mp4"
+    ],
+    "keywords": [
+      "youtube downloader chrome extension",
+      "youtube to mp3 chrome extension 2026",
+      "download youtube video chrome",
+      "chrome extension youtube mp3 320kbps",
+      "safe youtube downloader chrome"
+    ],
+    "canonicalPath": "/blog/best-youtube-downloader-chrome-extension-2026",
+    "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
     "id": "9af94f0a-bd7d-458e-bdd0-d570f5212fe5",
@@ -14942,37 +14943,36 @@
     "updated_at": "2026-09-23T13:56:58.000+00:00"
   },
   {
-    "id": "fee36c91-689d-4681-ac15-e28652aba2c6",
-    "title": "Best YouTube Downloader Chrome Extension 2026: Safe & Fast",
-    "slug": "best-youtube-downloader-chrome-extension-2026",
-    "description": "Download YouTube videos and MP3s safely from Chrome in 2026: 7 free extensions compared for audio quality, download speed, and safety.",
-    "meta_description": "Download YouTube videos and MP3s safely from Chrome in 2026: 7 free extensions compared for audio quality, download speed, and safety.",
-    "excerpt": "Download YouTube videos and MP3s safely from Chrome in 2026: 7 free extensions compared for audio quality, download speed, and safety.",
+    "id": "42f891f9-d3b7-4612-bb95-dd620b54af60",
+    "title": "Ad Blocker for Android Chrome: Complete Guide 2026",
+    "slug": "adblock-chrome-android-complete-guide-2026",
+    "description": "A 2026 guide to blocking ads on Android Chrome — Kiwi, Quetta, Firefox, DNS, and more — with setup steps, comparisons, and privacy trade-offs for every method.",
+    "meta_description": "A 2026 guide to blocking ads on Android Chrome — Kiwi, Quetta, Firefox, DNS, and more — with setup steps, comparisons, and privacy trade-offs for every method.",
+    "excerpt": "A 2026 guide to blocking ads on Android Chrome — Kiwi, Quetta, Firefox, DNS, and more — with setup steps for each method.",
     "published_at": "2026-03-31T08:51:05.000+00:00",
-    "category": "Media & Downloads",
+    "category": "Productivity & Tools",
     "author": "James Mitchell",
-    "image_url": "/content/images/best-youtube-downloader-chrome-extension-2026/featured.webp",
-    "featured_image": "/content/images/best-youtube-downloader-chrome-extension-2026/featured.webp",
-    "reading_time": 11,
-    "read_time": 11,
+    "image_url": "/content/images/adblock-chrome-android-complete-guide-2026/featured.webp",
+    "featured_image": "/content/images/adblock-chrome-android-complete-guide-2026/featured.webp",
+    "reading_time": 27,
+    "read_time": 27,
     "views": 0,
     "tags": [
-      "youtube",
-      "downloader",
-      "mp3",
+      "adblock",
+      "android",
       "chrome",
-      "extension",
-      "free",
-      "mp4"
+      "mobile",
+      "ublock",
+      "kiwi"
     ],
     "keywords": [
-      "youtube downloader chrome extension",
-      "youtube to mp3 chrome extension 2026",
-      "download youtube video chrome",
-      "chrome extension youtube mp3 320kbps",
-      "safe youtube downloader chrome"
+      "adblock chrome android",
+      "ad blocker android chrome",
+      "best ad blocker android chrome 2026",
+      "ublock origin android",
+      "chrome android adblock no root"
     ],
-    "canonicalPath": "/blog/best-youtube-downloader-chrome-extension-2026",
+    "canonicalPath": "/blog/adblock-chrome-android-complete-guide-2026",
     "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
@@ -16361,30 +16361,6 @@
     "updated_at": "2026-09-20T21:54:45.000+00:00"
   },
   {
-    "id": "064163e6-ef34-4bcb-a81e-d4b9aec4b23f",
-    "title": "Kiwi vs Yandex vs Lemur 2026: Best Browser for Chrome Extensions on Android",
-    "slug": "kiwi-vs-yandex-vs-lemur-android-extensions",
-    "description": "Three Android browsers, the same 10 extensions, one week of testing — the verdict on which runs Chrome extensions best on your phone.",
-    "meta_description": "Kiwi, Yandex, and Lemur compared for running Chrome extensions on Android: extension support, speed, and privacy differences, with setup steps for each.",
-    "excerpt": "Kiwi, Yandex, and Lemur browsers compared for Chrome extensions on Android. Here is which one runs extensions best without compromising privacy.",
-    "published_at": "2026-03-16T17:27:37.129+00:00",
-    "category": "Productivity & Tools",
-    "author": "James Mitchell",
-    "image_url": "/content/images/kiwi-vs-yandex-vs-lemur-android-extensions/featured.webp",
-    "featured_image": "/content/images/kiwi-vs-yandex-vs-lemur-android-extensions/featured.webp",
-    "reading_time": 8,
-    "read_time": 8,
-    "views": 1,
-    "tags": [],
-    "keywords": [
-      "kiwi vs yandex vs lemur",
-      "chrome extensions on android",
-      "android browser with extensions"
-    ],
-    "canonicalPath": "/blog/kiwi-vs-yandex-vs-lemur-android-extensions",
-    "updated_at": "2026-09-14T12:00:00.000+00:00"
-  },
-  {
     "id": "b64bc2b5-6323-4646-9946-da36e286f763",
     "title": "Chrome Extensions vs Web Apps 2026: Which Is Better for Productivity?",
     "slug": "chrome-extensions-vs-web-apps-comparison",
@@ -16407,6 +16383,30 @@
     ],
     "canonicalPath": "/blog/chrome-extensions-vs-web-apps-comparison",
     "updated_at": "2026-09-23T13:56:58.000+00:00"
+  },
+  {
+    "id": "064163e6-ef34-4bcb-a81e-d4b9aec4b23f",
+    "title": "Kiwi vs Yandex vs Lemur 2026: Best Browser for Chrome Extensions on Android",
+    "slug": "kiwi-vs-yandex-vs-lemur-android-extensions",
+    "description": "Three Android browsers, the same 10 extensions, one week of testing — the verdict on which runs Chrome extensions best on your phone.",
+    "meta_description": "Kiwi, Yandex, and Lemur compared for running Chrome extensions on Android: extension support, speed, and privacy differences, with setup steps for each.",
+    "excerpt": "Kiwi, Yandex, and Lemur browsers compared for Chrome extensions on Android. Here is which one runs extensions best without compromising privacy.",
+    "published_at": "2026-03-16T17:27:37.129+00:00",
+    "category": "Productivity & Tools",
+    "author": "James Mitchell",
+    "image_url": "/content/images/kiwi-vs-yandex-vs-lemur-android-extensions/featured.webp",
+    "featured_image": "/content/images/kiwi-vs-yandex-vs-lemur-android-extensions/featured.webp",
+    "reading_time": 8,
+    "read_time": 8,
+    "views": 1,
+    "tags": [],
+    "keywords": [
+      "kiwi vs yandex vs lemur",
+      "chrome extensions on android",
+      "android browser with extensions"
+    ],
+    "canonicalPath": "/blog/kiwi-vs-yandex-vs-lemur-android-extensions",
+    "updated_at": "2026-09-14T12:00:00.000+00:00"
   },
   {
     "id": "f383f99e-6d40-4c1a-9328-b47152891095",
