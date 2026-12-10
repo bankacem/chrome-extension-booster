@@ -144,3 +144,7 @@ Unattended access requires your Google account credentials and the host PIN, and
 ### Why is Chrome Remote Desktop slower than TeamViewer?
 
 Relay routing and image encoding choices favor reliability over raw frame rate, so fast-motion video can stutter. For desktop work — browsers, documents, terminals — the difference is rarely noticeable on any connection that streams video acceptably. If you routinely remote into machines for media work, that is the use case where paid tools earn their license.
+
+### Related Guides on ExtensionTo
+
+- [BetterTTV for Chrome: Complete Setup Guide for Twitch and YouTube (2026)](/blog/betterttv-google-chrome-guide)

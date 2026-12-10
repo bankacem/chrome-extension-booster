@@ -143,3 +143,7 @@ No. These extensions are a few kilobytes of JavaScript that only act when a vide
 ### Can I use keyboard shortcuts to change video speed?
 
 Yes, and shortcuts are the main reason to install an extension rather than using built-in menus. Typical defaults are `S` and `D` to decrease and increase speed and `R` to reset, and every major tool lets you rebind them to avoid conflicts with site hotkeys.
+
+### Related Guides on ExtensionTo
+
+- [Boost Your Online Presence with the Best Chrome Extension for Website Speed Test](/blog/test-your-website-speed-directly-in-chrome)

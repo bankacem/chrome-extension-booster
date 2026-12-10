@@ -129,6 +129,10 @@ It is a legitimate, long-standing tool when installed from official sources. Rev
 
 Yes, resuming across sessions is one of the manager's core features, and it works whenever the host server supports range requests. For servers that do not, a paused transfer may have to restart from the beginning.
 
+### Related Guides on ExtensionTo
+
+- [EagleGet Extension for Chrome: Full Guide](/blog/eagleget-extension-chrome-8)
+
 ### Get Quick Screenshot Lite Now
 
 Capture full page or visible area screenshots instantly.

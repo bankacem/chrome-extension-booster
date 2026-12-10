@@ -157,3 +157,7 @@ Review the publisher, permissions, privacy disclosure, support link, update hist
 [5] [Vimium official repository](https://github.com/philc/vimium)
 
 [6] [Vimium — Chrome Web Store](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihhndojpepiihcmeb)
+
+### Related Guides on ExtensionTo
+
+- [Best Dictionary Extensions for Chrome in 2026: Google Dictionary vs Dictionary Anywhere vs Merriam-Webster vs Urban Dictionary](/blog/best-dictionary-extensions-chrome-2026)

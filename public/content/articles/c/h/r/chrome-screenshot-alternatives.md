@@ -169,3 +169,7 @@ For quick captures without installing anything, use Windows Snipping Tool (Win+S
 **The one screenshot tool I recommend to everyone:** [Quick Screenshot Lite](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee). It does one thing — capture browser content fast — and does it better than any alternative here. At 35MB and $0, it is the definition of a well-designed Chrome extension.
 
 Related reading: [Best Chrome Screenshot Tools: 5 Ways Compared](/blog/screenshot-tools-chrome-comparison) · [Best Screenshot Extensions for Chrome: Full Capture, Annotation & Comparison (20](/blog/screenshot-extensions-chrome)
+
+### Related Guides on ExtensionTo
+
+- [Pro Chrome Extension Reviews](/blog/pro-chrome-extension-reviews)

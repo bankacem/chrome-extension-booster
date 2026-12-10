@@ -151,3 +151,7 @@ Install Kiwi Browser, then add Quick Screenshot Lite, uBlock Origin, and Dark Re
 [Get Quick Screenshot Lite for Chrome](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee) — works on Kiwi Browser for full-page mobile screenshots.
 
 Related reading: [Kiwi vs Yandex vs Lemur 2026: Best Browser for Chrome Extensions on Android](/blog/kiwi-vs-yandex-vs-lemur-android-extensions) · [Kiwi Browser Extensions Guide: How to Run Chrome Extensions on Android](/blog/kiwi-browser-extensions-guide)
+
+### Related Guides on ExtensionTo
+
+- [How to Check a Chrome Extension Version and Update Status](/blog/chrome-extension-version-check-guide)

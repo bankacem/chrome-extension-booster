@@ -128,3 +128,7 @@ Usually, yes. Fewer background processes means less memory use and faster startu
 ### Does removing an extension on one computer remove it everywhere?
 
 If you are signed into Chrome with sync enabled on multiple desktops, extension installs generally sync, so removal propagates to the synced machines. Mobile devices are separate: Chrome on Android and iOS never ran the extensions in the first place.
+
+### Related Guides on ExtensionTo
+
+- [How to Remove a Chrome Extension Installed by Enterprise Policy (2026)](/blog/remove-chrome-extension-installed-by-enterprise-policy)

@@ -130,3 +130,7 @@ A: StayFocusd blocks distracting sites outright once you hit your limit; Forest 
 You don't need a browser full of extensions to work well from home — you need the right two or three for the specific friction you're actually running into. Start with whichever category above matches your biggest pain point this week, whether that's a scattered inbox, a wandering attention span, or a password you've reused one too many times, and build from there.
 
 Related reading: [Best Chrome Extensions for Remote Workers in 2026: Tools That Actually Help](/blog/best-chrome-extensions-for-remote-workers-2026) · [Top 10 Google Sheets Extensions for Accounting: Streamlining Financial Workflows](/blog/top-10-google-sheets-extensions-for-accounting-8)
+
+### Related Guides on ExtensionTo
+
+- [Chrome Extension Content Security Policy: Common MV3 Errors and Fixes](/blog/chrome-extension-content-security-policy-guide)

@@ -335,6 +335,7 @@ While this guide focuses on browser extensions, mobile applications exist for In
 ### Related Guides on ExtensionTo
 
 - [Downloading Instagram Stories with a Chrome Extension](/blog/download-stories-instagram-extension-5)
+- [Desktop Instagram for Chrome: Full Guide](/blog/desktop-instagram-chrome-7)
 
 ## Final Verdict
 

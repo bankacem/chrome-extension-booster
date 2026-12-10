@@ -239,6 +239,10 @@ Yes, all the major Chrome extensions to control YouTube speed offer free version
 ### Can these extensions help with language learning?
 Absolutely! Slowing down videos to 0.75x or 0.5x can be particularly helpful for language learners, making it easier to distinguish pronunciation and follow along with unfamiliar speech patterns. Many language learners report significant improvements in comprehension when using speed control.
 
+### Related Guides on ExtensionTo
+
+- [Autoscroll & Reading Aid Extensions: Hands-Free Long Reads](/blog/chrome-autoscroll-reading-aids)
+
 ### Sources
 
 - [Chrome Extension Documentation](https://developer.chrome.com/docs/extensions/)

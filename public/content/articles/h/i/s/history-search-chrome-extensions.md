@@ -319,3 +319,7 @@ Better History stands out as the most comprehensive solution for most users seek
 The most important factor is choosing an extension that aligns with your specific needs, browsing habits, and privacy requirements. Whether you opt for a free option like History Search by Extensity or a premium solution, the right extension can transform how you interact with your browsing history, saving you time and frustration.
 
 If you're looking for more ways to enhance your Chrome experience, be sure to explore our curated library of tested Chrome extensions and guides at [https://extensionto.com](), where you'll find in-depth reviews of tools like webpage screenshot extensions and dictionary plugins that can further boost your productivity.
+
+### Related Guides on ExtensionTo
+
+- [Mouse Gesture Extensions for Chrome: Navigate Without the Keyboard](/blog/mouse-gestures-chrome-extensions)

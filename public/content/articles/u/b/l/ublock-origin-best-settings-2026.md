@@ -146,3 +146,8 @@ Yes, with caution. uBlock Origin plus a privacy-focused extension like a VPN or 
 ### Is uBlock Origin really free with no catch?
 
 Yes. It is open source, accepts no paid placements, has no premium tier, and its developer has kept it ad-free by policy since the project began. That funding model — donations only — is precisely why it can block everything by default.
+
+### Related Guides on ExtensionTo
+
+- [Chrome Extension Settings Lost After Reinstall: What Can Be Recovered](/blog/chrome-extension-settings-lost-after-reinstall-guide)
+- [How to Back Up Chrome Extension Settings and Restore Them Safely](/blog/chrome-extensions-backup-and-restore-guide)

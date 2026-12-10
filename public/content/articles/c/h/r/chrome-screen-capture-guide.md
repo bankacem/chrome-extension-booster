@@ -232,3 +232,7 @@ For pixel-perfect development screenshots, use Chrome DevTools. For everything e
 [Install Quick Screenshot Lite](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee) and build your screenshot workflow today.
 
 Related reading: [Best Screenshot Extensions for Chrome: Full Capture, Annotation & Comparison (20](/blog/screenshot-extensions-chrome) · [Chrome Screenshot Addon Guide: How to Capture, Annotate, and Share Like a Pro (2](/blog/chrome-screenshot-addon-guide)
+
+### Related Guides on ExtensionTo
+
+- [How to Capture Screen in Chrome: 4 Methods Compared](/blog/capture-screen-chrome-guide)

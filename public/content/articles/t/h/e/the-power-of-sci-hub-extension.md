@@ -137,3 +137,7 @@ Capture full page or visible area screenshots instantly.
 
 [Add to Chrome - It's Free](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee)
 [View Full Details](/extension/quick-screenshot-lite)
+
+### Related Guides on ExtensionTo
+
+- [Unlocking Data Visualization: The Power of Tableau Chrome Extension](/blog/unlocking-data-visualization-the-power-of-tableau-chrome-extension)

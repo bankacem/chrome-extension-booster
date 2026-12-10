@@ -175,3 +175,8 @@ Chrome's built-in Cast feature is the best option for streaming from Chrome to y
 [Install Quick Screenshot Lite](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee) — capture screenshots of your casting setup for documentation and troubleshooting.
 
 Related reading: [Using the Cypress Plugin for Chrome](/blog/cypress-plugin-chrome-2) · [Chromecast on Mac: Setup, Troubleshooting & Best Streaming Extensions (2026)](/blog/chromecast-mac-guide)
+
+### Related Guides on ExtensionTo
+
+- [Chrome Printing Guide: Best Print Settings, Extensions & Cloud Solutions (2026)](/blog/chrome-printing-guide)
+- [Chromecast Extension for Google Chrome: The Ultimate Casting Guide for 2026](/blog/chromecast-extension-google-chrome)

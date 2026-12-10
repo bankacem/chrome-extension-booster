@@ -191,3 +191,7 @@ Across four approaches and 10 devices, a **layered strategy** comes out on top:
 No single solution is perfect. But a layered approach covers the gaps in each individual tool and gives you the best protection for your kids.
 
 Related reading: [Parental Controls for Google Chrome on PC: Complete Setup Guide (2026)](/blog/parental-controls-google-chrome-pc) · [A Chrome Extension for Google Chat Notifications](/blog/unlocking-the-power-of-google-chat-extension)
+
+### Related Guides on ExtensionTo
+
+- [Chrome Extension Web Accessible Resources: Scope, Risks, and Testing](/blog/chrome-extension-web-accessible-resources-guide)

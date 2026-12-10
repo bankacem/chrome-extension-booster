@@ -200,3 +200,7 @@ They can, through service workers, content scripts, and memory use, but the impa
 ### Can I use the same extension setup on a second computer?
 
 Yes, if Chrome sync is enabled and the extension supports account-based settings. Re-check permissions and site access on the new device, because per-site grants are not always carried over automatically.
+
+### Related Guides on ExtensionTo
+
+- [Chrome Extensions in Guest Mode: What Works and What Does Not](/blog/chrome-extension-guest-mode-guide)

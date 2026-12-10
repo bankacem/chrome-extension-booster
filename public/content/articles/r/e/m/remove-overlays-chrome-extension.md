@@ -131,3 +131,7 @@ Occasionally, yes. Sites that rely on modal dialogs for logins or consent may mi
 ### Do overlay removers work on paywalls?
 
 Some claim to, and you should avoid them. Bypassing paywalls violates most sites' terms of service, and those extensions typically request far broader access to your browsing data than a legitimate overlay remover ever needs.
+
+### Related Guides on ExtensionTo
+
+- [Block Video Ads: Best Chrome Extensions for Productivity](/blog/block-video-ads-chrome-extension)

@@ -344,6 +344,10 @@ Some extensions may not function properly when their associated tabs are suspend
 ### Is tab suspension safe for sensitive websites like online banking?
 Yes, tab suspension is generally safe for sensitive websites. Most suspender extensions preserve security indicators like padlocks and don't interfere with authentication. However, if you're concerned, you can whitelist banking and other sensitive sites to ensure they remain active and accessible without interruption.
 
+### Related Guides on ExtensionTo
+
+- [Best Chrome Extensions for Old PCs with 4GB RAM: Boosting Performance and Productivity](/blog/best-chrome-extensions-for-pcs-with-4gb-ram)
+
 ### Sources
 
 - [Chrome Extension Documentation](https://developer.chrome.com/docs/extensions/)

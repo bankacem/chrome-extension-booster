@@ -129,3 +129,8 @@ Yes, potentially. Opening 30 or more tabs simultaneously creates a significant s
 **What happens to saved groups if I uninstall the extension?**
 
 In most cases, uninstalling an extension removes all data that the extension stored using `chrome.storage.local`, which is where the majority of tab group extensions keep saved group data. This means your saved groups will be permanently deleted when you uninstall the extension. Some extensions offer a data export feature in their options page, and a few display a warning before uninstallation reminding you to export your data. If you are considering switching to a different extension, export your saved groups from the current extension before uninstalling it. Always verify that the export was successful by opening the exported file and confirming it contains your group data before proceeding with the uninstallation.
+
+### Related Guides on ExtensionTo
+
+- [Chrome Extension Settings Lost After Reinstall: What Can Be Recovered](/blog/chrome-extension-settings-lost-after-reinstall-guide)
+- [How to Back Up Chrome Extension Settings and Restore Them Safely](/blog/chrome-extensions-backup-and-restore-guide)

@@ -264,3 +264,8 @@ Chrome can disable unsupported extensions, and a work or school administrator ca
 [2] [Declare permissions — Chrome for Developers](https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions)
 
 [3] [Use alternative installation methods — Chrome for Developers](https://developer.chrome.com/docs/extensions/how-to/distribute/install-extensions)
+
+### Related Guides on ExtensionTo
+
+- [How to Choose, Install, and Manage Chrome Extensions Safely](/blog/extension-get-chrome-3)
+- [How to Install an Extension to Chrome Browser](/blog/extension-to-chrome-browser-10)

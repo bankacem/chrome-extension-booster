@@ -106,6 +106,10 @@ To get the most out of the **cypress plugin chrome**, it's essential to optimize
 
 By following these tips and using the **cypress plugin chrome** in conjunction with other tools, such as our [Light Popup Blocker](/extension/light-popup-blocker) extension, you can streamline your workflow, boost productivity, and take your web automation testing to the next level. For more information on how to optimize your workflow and get the most out of the **cypress plugin chrome**, check out our [How to Fix Chrome High Memory Usage on Windows 11](/blog/how-to-fix-chrome-high-memory-usage-on-windows-11) guide.
 
+### Related Guides on ExtensionTo
+
+- [Unlocking Efficient Automation: The Power of Cypress Extension Chrome](/blog/cypress-extension-chrome-1)
+
 ### Get Quick Screenshot Lite Now
 
 Capture full page or visible area screenshots instantly.

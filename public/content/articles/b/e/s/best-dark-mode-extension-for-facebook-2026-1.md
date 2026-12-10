@@ -106,6 +106,10 @@ Under the hood, these extensions restyle pages by injecting theme rules through 
 
 Once a dark theme is set up, it's worth carrying it everywhere. Our general guide to [Chrome dark mode extensions](/blog/extension-chrome-dark-mode) covers the category as a whole, and we have platform-specific walkthroughs for [turning on dark mode on Google Search](/blog/how-to-enable-dark-mode-on-google-search) and for [using dark mode on Twitter](/blog/dark-mode-for-twitter-the-ultimate-guide-3). Same eyes, same evenings — so the same comfort rules apply.
 
+### Related Guides on ExtensionTo
+
+- [Using Dark Mode on Quora for Better Focus: A Comprehensive Guide](/blog/using-dark-mode-on-quora-for-better-focus-4)
+
 ### Get Auto Dark Mode Switcher Now
 
 Automatically switch between dark and light modes.

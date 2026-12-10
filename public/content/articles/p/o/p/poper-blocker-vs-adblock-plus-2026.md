@@ -164,3 +164,7 @@ Adblock Plus is free and donation-supported. It participates in the Acceptable A
 The usual culprits, in order: outdated extension or rules, a second blocker conflicting with it, an accidental allowlist entry, a sleeping or crashed MV3 service worker, corrupted installation, or site-access permissions narrowed to a few pages. The six fixes above walk through each in that order, and most cases resolve in the first two steps.
 
 Pick by problem, not by brand: popups and overlays call for the specialist, ads and trackers call for the general blocker, and both deserve a settings pass the day you install them. Bookmark the fix list above, because every blocker eventually has a bad week.
+
+### Related Guides on ExtensionTo
+
+- [Cookie Consent Blockers for Chrome: Stop Banner Pop-Ups for Good (2026)](/blog/cookie-consent-blocker-chrome)

@@ -153,3 +153,7 @@ For a related workflow, see the [Chrome productivity shortcuts](/blog/chrome-omn
 
 1. [Zoom Support: Zoom Scheduler Overview](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060514)
 2. [Zoom Scheduler - Chrome Web Store](https://chromewebstore.google.com/detail/zoom-chrome-extension/kgjfgplpablkjnlkjmjdecgdpfankdle?hl=en-US)
+
+### Related Guides on ExtensionTo
+
+- [Java Plugins in Chrome: What Still Works, What Does Not, and Safer Alternatives](/blog/java-plugins-chrome-compatibility-guide)

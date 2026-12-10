@@ -231,6 +231,8 @@ If this raised follow-up questions, these related guides go deeper on the neighb
 - [Spreadsheet Software Small Businesses Need](/blog/discover-the-best-spreadsheets-software-for-small-business)
 - [Unlocking Efficiency: The Best Spreadsheets Software for Small Business](/blog/unlocking-efficiency-the-best-spreadsheets-software-for-small-business)
 - [>-](/blog/chrome-screenshot-tools)
+- [AI Competitor Analysis Chrome Extension: The Ultimate Guide for 2026](/blog/article-18-ai-competitor-analysis)
+- [Chrome Extensions That Stay Under 1MB](/blog/discover-the-best-chrome-extensions-under-1mb)
 ## FAQ
 
 ### What is the best spreadsheet tool for a small business?

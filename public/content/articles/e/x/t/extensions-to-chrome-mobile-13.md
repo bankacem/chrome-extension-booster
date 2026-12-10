@@ -356,6 +356,10 @@ Check the extension's rating and review count in the Chrome Web Store, look at t
 ### Related Guides on ExtensionTo
 
 - [Kiwi Browser Extensions Guide: Unlocking the Full Potential of Your Mobile Browser](/blog/kiwi-browser-extensions-a-full-guide)
+- [Unlock Efficient Bug Tracking with Bugherd Extension Chrome: A Comprehensive Guide](/blog/bugherd-extension-chrome-2)
+- [Chromecast Extension for Chrome: Full Guide](/blog/extension-chrome-cast-1)
+- [Getting Extensions to Work on Chrome Mobile](/blog/extension-chrome-mobile-6)
+- [A Look at the Chrome WAPI Extension](/blog/extension-chrome-wapi-17)
 
 ## Final Verdict {#final-verdict}
 

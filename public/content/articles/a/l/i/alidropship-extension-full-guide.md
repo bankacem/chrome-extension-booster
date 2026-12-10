@@ -334,6 +334,7 @@ Yes, the extension is designed to be user-friendly and is particularly suitable 
 ### Related Guides on ExtensionTo
 
 - [Boost Your Twitter Productivity with the Best Chrome Extension for Twitter Productivity](/blog/a-chrome-extension-for-power-twitter-users)
+- [Tracking Amazon Best Seller Rank with a Chrome Extension](/blog/unlocking-the-power-of-extension-bsr-amazon-boosting-sales)
 
 ### Sources
 

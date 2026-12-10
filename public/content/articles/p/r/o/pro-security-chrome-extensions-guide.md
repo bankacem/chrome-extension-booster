@@ -243,3 +243,7 @@ Malwarebytes Browser Guard is the strongest free option, combining phishing dete
 Use tools like CRXcavator (by Duo Security) to score each extension's risk. Then open `chrome://extensions`, review every permission listed, and restrict host access to only the sites that need it. Remove any extension you haven't used in the past 30 days.
 
 For official guidance, review <a href="https://support.google.com/chrome/answer/114836?hl=en" target="_blank" rel="noopener noreferrer">Google's official Chrome privacy and security settings guide</a> before changing browser settings.
+
+### Related Guides on ExtensionTo
+
+- [How to Remove a Chrome Extension Installed by Enterprise Policy (2026)](/blog/remove-chrome-extension-installed-by-enterprise-policy)

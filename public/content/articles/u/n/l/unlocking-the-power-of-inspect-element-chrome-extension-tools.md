@@ -159,3 +159,7 @@ On pages your browser can open, yes. Pages with restrictive security policies or
  [
  View Full Details
  ](/extension/quick-screenshot-lite)
+
+### Related Guides on ExtensionTo
+
+- [CSS Viewer Extensions for Chrome: Inspect Any Site's Styles Instantly](/blog/unlock-the-power-of-css-css-viewer-extension-for-chrome)

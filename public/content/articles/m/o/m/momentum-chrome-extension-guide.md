@@ -230,3 +230,7 @@ Open chrome://extensions, find Momentum, and click Remove (or toggle it off). Op
 ### Does Momentum work offline?
 
 Backgrounds, quotes, weather, and syncing typically require an internet connection. Locally stored focus items and to-dos generally remain visible, but expect a reduced experience until you're back online.
+
+### Related Guides on ExtensionTo
+
+- [WhatsApp Web Enhancer Extensions: Keyboard, Privacy and Bulk Tools](/blog/whatsapp-web-enhancer-extensions)

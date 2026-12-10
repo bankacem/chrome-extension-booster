@@ -137,3 +137,7 @@ Yes — several translation extensions exist, each with different language cover
 **Get Quick Screenshot Lite now** — capture full-page or visible-area screenshots instantly.
 
 [Add to Chrome — it's free](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee) · [View full details](/extension/quick-screenshot-lite)
+
+### Related Guides on ExtensionTo
+
+- [Unlocking Data Visualization: The Power of Tableau Chrome Extension](/blog/unlocking-data-visualization-the-power-of-tableau-chrome-extension)

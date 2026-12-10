@@ -124,6 +124,7 @@ Keep going with these hand-picked guides from the same series of topics:
 - [Manifest V3 and Chrome Adblockers: What Changed & What Still Works (2026)](/blog/manifest-v3-adblock-chrome-guide)
 - [>-](/blog/why-you-need-an-antivirus-extension-for-chrome)
 - [What Is a Browser Extension? The Complete 2026 Guide](/blog/what-is-a-browser-extension-2026)
+- [Handling CORS in Chrome: What This Extension Does](/blog/extension-chrome-cors)
 ## Frequently Asked Questions
 
 ### Q: What is Manifest V3 in Chrome?

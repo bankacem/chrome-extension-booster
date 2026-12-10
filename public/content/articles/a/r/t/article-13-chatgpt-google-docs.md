@@ -478,3 +478,9 @@ Or upgrade to Pro for unlimited AI actions, team collaboration, and advanced doc
 - [OpenAI API Documentation](https://platform.openai.com/docs/)
 
 Related reading: [📊 ChatGPT for Google Sheets Chrome Extensions (2026) — Turn Your Spreadsheet Int](/blog/chatgpt-for-google-sheets-extensions-2026) · [🎯 Stop Wasting Time Typing the Same Prompts: Best ChatGPT Prompt Manager Extensi](/blog/stop-wasting-time-typing-the-same-prompts)
+
+### Related Guides on ExtensionTo
+
+- [ChatGPT for Reddit Posts Chrome: The Ultimate Guide for 2026](/blog/article-15-chatgpt-reddit-posts)
+- [ChatGPT for Slack Integration Chrome: The Ultimate Guide for 2026](/blog/article-17-chatgpt-slack-integration)
+- [ChatGPT for Amazon Reviews Chrome Extension: The Ultimate Guide for 2026](/blog/article-2-chatgpt-amazon-reviews)

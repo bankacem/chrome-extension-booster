@@ -142,3 +142,7 @@ No. Cleaner apps kill background processes that Windows then reloads, burning mo
 If the machine takes DDR3 and you have 4GB, an 8GB kit is usually inexpensive and will do more for you than any browser choice — the same laptop felt like new hardware after its SSD and RAM upgrades. That said, the settings in this guide cost nothing and take 15 minutes, so do them first and see where you land.
 
 On a low-end PC, the browser that wins is the one whose memory features you actually switch on. Pick from the table, spend a quarter-hour on the four settings, and your old machine has a real second act.
+
+### Related Guides on ExtensionTo
+
+- [Chrome Web Store Extensions on Firefox: What Works in 2026](/blog/chrome-web-store-firefox-extensions-guide)

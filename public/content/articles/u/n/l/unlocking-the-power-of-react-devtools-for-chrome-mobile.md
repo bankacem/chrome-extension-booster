@@ -121,6 +121,10 @@ Q: How do I get started with React DevTools for Chrome mobile?
 
 A: To get started with React DevTools for Chrome mobile, simply install the React DevTools extension from the Chrome Web Store and open the Chrome DevTools panel to access the tools.
 
+### Related Guides on ExtensionTo
+
+- [Getting Extensions to Work on Chrome Mobile](/blog/extension-chrome-mobile-6)
+
 ### Get Quick Screenshot Lite Now
 
 Capture full page or visible area screenshots instantly.

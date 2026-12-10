@@ -211,3 +211,8 @@ Review the publisher, requested permissions, privacy disclosure, update history,
 4. [Google Chrome Help — Turn "Do Not Track" on or off](https://support.google.com/chrome/answer/2790761?hl=en&co=GENIE.Platform%3DDesktop)
 5. [Google Chrome Help — Browse in Incognito mode](https://support.google.com/chrome/answer/95464?hl=en&co=GENIE.Platform%3DDesktop)
 6. [Chrome for Developers — Permissions](https://developer.chrome.com/docs/extensions/reference/permissions-list)
+
+### Related Guides on ExtensionTo
+
+- [Cookie Consent Blockers for Chrome: Stop Banner Pop-Ups for Good (2026)](/blog/cookie-consent-blocker-chrome)
+- [Watch Party Chrome Extensions: Stream Together From Anywhere (2026)](/blog/watch-party-chrome-extensions)

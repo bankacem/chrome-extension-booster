@@ -150,3 +150,7 @@ No. Safari runs its own Web Extension format through the App Store. Many popular
 ### Is Safari's extension system safer than Chrome's?
 
 Different, and in specific ways stronger: app review, privacy labels, per-site live permissions, and a small catalog where scam listings die fast. Chrome counters with scale and silent patching. For users who want to control *what each extension can see per site*, Safari is the stronger platform; for users who want maximal tooling choice, Chrome remains the default.
+
+### Related Guides on ExtensionTo
+
+- [Chrome Web Store Extensions on Firefox: What Works in 2026](/blog/chrome-web-store-firefox-extensions-guide)

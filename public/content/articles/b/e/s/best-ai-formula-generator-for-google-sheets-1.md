@@ -243,3 +243,9 @@ No. Use a small, non-sensitive example unless the tool's data handling has been 
 2. [Google Docs Editors Help — Collaborate with Gemini in Google Sheets](https://support.google.com/docs/answer/14218565?hl=en)
 3. [Google Docs Editors Help — Use the AI function in Google Sheets](https://support.google.com/docs/answer/15820999?hl=en)
 4. [Google Workspace — Gemini in Google Sheets](https://workspace.google.com/resources/spreadsheet-ai/)
+
+### Related Guides on ExtensionTo
+
+- [Best Chrome Extensions for Google Meet in 2026: Enhance Your Video Calls](/blog/best-chrome-extensions-google-meet)
+- [Best Google Meet Recorder Extensions for Chrome in 2026: Tactiq vs Fireflies vs Otter vs tl;dv](/blog/best-google-meet-recorder-extensions-2026)
+- [Chrometana Review: Redirect Bing Searches to Google & Alternatives (2026)](/blog/chrometana-extension-review)

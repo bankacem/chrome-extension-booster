@@ -82,6 +82,7 @@ Keep going with these hand-picked guides from the same series of topics:
 
 - [Top 10 Google Sheets Extensions for Accounting: Streamlining Financial Workflows in 2025](/blog/top-10-google-sheets-extensions-for-accounting-8)
 - [ChatGPT for Google Sheets: 9 Real Workflows That Actually Work (2026)](/blog/chatgpt-for-google-sheets-workflows)
+- [BetterTTV for Chrome: Complete Setup Guide for Twitch and YouTube (2026)](/blog/betterttv-google-chrome-guide)
 ## Key Takeaways
 
 - **The parsing is the product.** Agenda Hero's value is turning unstructured text into structured calendar events with title, time, duration, and location already populated. On my machine, a well-written email became a saved event in roughly 8 to 15 seconds, versus 45 to 90 seconds typing it into Google Calendar myself.

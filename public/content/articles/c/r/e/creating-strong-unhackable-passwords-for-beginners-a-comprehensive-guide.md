@@ -218,3 +218,10 @@ After two weeks of testing, here is my recommendation:
 Install [Light Popup Blocker](https://chromewebstore.google.com/detail/light-popup-blocker/oimngcokgckajdlphggpjpbeljoakpii) alongside your password manager to block phishing popups before they trick you into entering credentials on fake login pages.
 
 Related reading: [Chrome Session Managers Tested: SessionBox vs OneTab vs Tab Manager Plus (2026)](/blog/session-manager-chrome) · [Crystal Extension for Chrome Review: 4 Tab Managers](/blog/crystal-extension-chrome)
+
+### Related Guides on ExtensionTo
+
+- [Best Authenticator Extensions for Chrome in 2026: Authenticator vs 2FA Authenticator vs 2FAS vs TOTP Authenticator](/blog/best-authenticator-extensions-chrome-2026)
+- [Best History Manager Extensions for Chrome in 2026: Better History vs History Trends Unlimited vs TraceMind vs Recent History](/blog/best-history-manager-extensions-chrome-2026)
+- [Best Proxy Extensions for Chrome in 2026: FoxyProxy vs ZeroOmega vs ProxyEmpire vs Proxy Switcher and Manager](/blog/best-proxy-extensions-chrome-2026)
+- [Chrome Extension Storage Limits: Local, Sync, and Session Data Explained](/blog/chrome-extension-storage-limits-guide)

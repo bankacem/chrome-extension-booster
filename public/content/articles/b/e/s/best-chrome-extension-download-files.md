@@ -185,3 +185,7 @@ Always pair your download manager with Redirect Shield to block fake download bu
 [Get Quick Screenshot Lite](https://chromewebstore.google.com/detail/quick-screenshot-lite/hddickadgkbfpcelmckpjhcfnoeognee) — Capture download confirmations, receipts, and error messages with one click.
 
 Related reading: [Instagram Downloader Chrome Extensions: 5 Tools (2026)](/blog/instagram-downloader-chrome) · [ClipConverter Extension for Chrome: Full 2026 Review](/blog/clipconverter-extension-chrome)
+
+### Related Guides on ExtensionTo
+
+- [Tag Assistant Legacy vs Companion: The 2026 Migration Guide](/blog/tag-assistant-legacy-vs-companion-2026)

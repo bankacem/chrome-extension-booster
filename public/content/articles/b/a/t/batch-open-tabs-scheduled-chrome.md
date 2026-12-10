@@ -535,6 +535,10 @@ Yes, batch tab opening works on Chromebooks, though options may be more limited 
 ### What's the difference between batch opening and session management?
 Batch opening focuses on simultaneously opening multiple URLs from a list, typically for immediate use. Session management, on the other hand, is about saving and restoring sets of tabs for later use. While some extensions combine both functionalities, they address different needs—batch opening for immediate access and session management for preserving browsing state.
 
+### Related Guides on ExtensionTo
+
+- [Tab Counter & Browser Stats Extensions: Know Your Tab Habit](/blog/tab-counter-stats-chrome-extensions)
+
 ### Sources
 
 - [Chrome Extension Documentation](https://developer.chrome.com/docs/extensions/)

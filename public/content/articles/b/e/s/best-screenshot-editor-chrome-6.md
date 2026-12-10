@@ -52,3 +52,7 @@ Almost every screenshot contains something you don't mean to send: a logged-in u
 
 ## Picking the right one
 Start from what you do most. Full-page captures of articles and product pages? GoFullPage handles the capture, or use Awesome Screenshot or Nimbus if you also need to mark them up. Quick "look at this" grabs? Lightshot gets it done in seconds. Tutorials, bug reports, or design feedback that need arrows, text, and blur? Pick Awesome Screenshot or Nimbus, and choose Nimbus if direct upload to Google Drive or Classroom matters to you. If you're documenting something confidential, favor whichever tool lets you stay fully local — automatic cloud uploads are convenient, but they're a setting, not a requirement.
+
+### Related Guides on ExtensionTo
+
+- [A Faster Screenshot Extension for 2025](/blog/fast-screenshot-extension-2025-9)
