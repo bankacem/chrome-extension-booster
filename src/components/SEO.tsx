@@ -19,8 +19,20 @@ interface SEOProps {
 }
 
 const SITE_NAME = "ExtensionTo";
-const SITE_URL = "https://extensionto.com";
-const DEFAULT_IMAGE = "https://extensionto.com/og-image.png";
+export const SITE_URL = "https://extensionto.com";
+export const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
+
+/**
+ * Turns a site-relative path into an absolute URL on the canonical origin.
+ * Social scrapers and JSON-LD consumers need absolute URLs, and they must not
+ * depend on window.location.origin (preview deployments, prerender crawlers).
+ */
+export function absoluteUrl(path?: string, fallback: string = DEFAULT_IMAGE): string {
+  if (!path) return fallback;
+  const trimmed = path.trim();
+  if (/^https?:\/\//i.test(trimmed)) return trimmed;
+  return `${SITE_URL}${trimmed.startsWith("/") ? "" : "/"}${trimmed}`;
+}
 
 function buildHreflangPath(canonicalPath: string, lang: LangCode): string {
   if (lang === "en") return canonicalPath;
