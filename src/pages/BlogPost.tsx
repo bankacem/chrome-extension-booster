@@ -5,7 +5,7 @@ import { Calendar, Clock, ArrowLeft, Tag, User, Share2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import SEO from "@/components/SEO";
+import SEO, { absoluteUrl, SITE_URL } from "@/components/SEO";
 import ResponsiveArticleImage from "@/components/ResponsiveArticleImage";
 import SchemaMarkup from "@/components/SchemaMarkup";
 import DirectDownloadSection from "@/components/seo/DirectDownloadSection";
@@ -393,14 +393,14 @@ const BlogPost = () => {
     "@type": "Article",
     "headline": article.title,
     "description": article.meta_description || article.excerpt,
-    "image": article.featured_image ? resolveImagePath(article.featured_image) : undefined,
+    "image": article.featured_image ? absoluteUrl(resolveImagePath(article.featured_image)) : undefined,
     "articleSection": article.category || undefined,
     "inLanguage": lang || "en",
     "author": {
       "@type": editorialProfile.type,
       "name": editorialProfile.name,
-      "url": `${window.location.origin}${editorialProfile.url}`,
-      "image": `${window.location.origin}${resolveImagePath(editorialProfile.image)}`
+      "url": absoluteUrl(editorialProfile.url),
+      "image": absoluteUrl(resolveImagePath(editorialProfile.image))
     },
     "datePublished": article.published_at,
     "dateModified": article.updated_at || article.published_at,
@@ -409,12 +409,12 @@ const BlogPost = () => {
       "name": "ExtensionTo",
       "logo": {
         "@type": "ImageObject",
-        "url": `${window.location.origin}/og-image.png`
+        "url": absoluteUrl("/og-image.png")
       }
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `${window.location.origin}${routePrefix}/blog/${article.slug}`
+      "@id": absoluteUrl(`${routePrefix}/blog/${article.slug}`)
     }
   } : null;
 
@@ -426,19 +426,19 @@ const BlogPost = () => {
         "@type": "ListItem",
         "position": 1,
         "name": t("nav.home"),
-        "item": window.location.origin
+        "item": SITE_URL
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": t("nav.blog"),
-        "item": `${window.location.origin}${routePrefix}/blog`
+        "item": absoluteUrl(`${routePrefix}/blog`)
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": article.title,
-        "item": `${window.location.origin}${routePrefix}/blog/${article.slug}`
+        "item": absoluteUrl(`${routePrefix}/blog/${article.slug}`)
       }
     ]
   } : null;
@@ -478,7 +478,7 @@ const BlogPost = () => {
         hreflangLanguages={availableHreflangLanguages}
         ogImage={
           article.featured_image
-            ? `${window.location.origin}${resolveImagePath(article.featured_image)}`
+            ? absoluteUrl(resolveImagePath(article.featured_image))
             : undefined
         }
       />
