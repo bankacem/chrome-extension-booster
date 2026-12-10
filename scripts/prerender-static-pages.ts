@@ -101,7 +101,10 @@ function replaceHead(template: string, head: string): string {
     .replace(/<link\s+[^>]*rel=["']canonical["'][^>]*>\s*/gi, "")
     .replace(/<link\s+[^>]*rel=["']alternate["'][^>]*>\s*/gi, "")
     .replace(/<script\s+[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>\s*/gi, "")
-    .replace("</head>", `${head}\n</head>`);
+    // Insert the SEO block as early as possible (right after viewport) so the
+    // first bytes of the response carry title/canonical/JSON-LD before any
+    // third-party script or font CSS. The templates always contain viewport.
+    .replace(/<meta\s+name=["']viewport["'][^>]*>/i, (match) => `${match}\n${head}`);
 }
 
 function replaceHtmlLang(html: string, lang: string): string {

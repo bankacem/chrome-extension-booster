@@ -425,7 +425,9 @@ async function main() {
 
       let html = template;
       for (const re of STRIP_HEAD) html = html.replace(re, "");
-      html = html.replace("</head>", `  ${head}\n    ${schema.replaceAll('<script type="application/ld+json">', '<script data-rh="true" type="application/ld+json">')}\n  </head>`);
+    // SEO-critical tags go immediately after viewport (before third-party tags);
+    // JSON-LD follows the head block so title/canonical are parsed first.
+    html = html.replace(/<meta\s+name=["']viewport["'][^>]*>/i, (match) => `${match}\n  ${head}\n    ${schema.replaceAll('<script type="application/ld+json">', '<script data-rh="true" type="application/ld+json">')}`);
       html = replaceRoot(html, articleHtml);
 
       // Canary checks (owner brief 2026-10-08 item 4): the written page MUST
