@@ -410,7 +410,9 @@ async function main() {
       .replace(/<link\s+[^>]*rel=["']alternate["'][^>]*>\s*/gi, "")
       .replace(/<script\s+[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>\s*/gi, "");
 
-    html = html.replace("</head>", `  ${head}\n    ${schema.replaceAll('<script type="application/ld+json">', '<script data-rh="true" type="application/ld+json">')}\n  </head>`);
+    // SEO-critical tags go immediately after viewport (before third-party tags);
+    // JSON-LD follows the head block so title/canonical are parsed first.
+    html = html.replace(/<meta\s+name=["']viewport["'][^>]*>/i, (match) => `${match}\n  ${head}\n    ${schema.replaceAll('<script type="application/ld+json">', '<script data-rh="true" type="application/ld+json">')}`);
     html = html.replace('<div id="root"></div>', `<div id="root">${articleHtml}</div>`);
 
     const outDir = path.join(DIST_DIR, "blog", slug);
