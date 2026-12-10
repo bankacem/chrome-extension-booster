@@ -65,6 +65,17 @@
   ],
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "chrome-extension-booster.vercel.app"
+        }
+      ],
+      "destination": "https://extensionto.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/blog/the-definitive-guide-to-chrome-extension-download-youtube-video-high-quality-enhancing-your-offline-mliju5mvrvj",
       "destination": "/blog/downloading-high-quality-youtube-video",
       "permanent": true
