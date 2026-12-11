@@ -18,7 +18,7 @@ keywords:
   - "install kiwi browser android"
   - "kiwi browser chrome extensions"
   - "kiwi browser alternatives 2026"
-meta_description: "Kiwi Browser Download & Install Guide (2026): Safe Sources, Setup, Extensions — Kiwi Browser was archived in January 2025 and pulled from the Play Store, so..."
+meta_description: "Learn how to install the archived Kiwi Browser, use Chrome extensions on Android, assess security risks and consider current alternatives."
 status: published
 published_at: '2026-09-07T11:00:00.000+00:00'
 scheduled_at: '2026-09-07T11:00:00.000+00:00'

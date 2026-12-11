@@ -6,7 +6,7 @@ status: published
 excerpt: "Before you click “Add to Chrome,” learn how to read permission warnings, recognize optional permissions and activeTab, and limit site access safely."
 description: >-
   That install dialog is a contract — learn to read it. Decoding permission warnings before you click ‘Add to Chrome.’
-meta_description: "Chrome Extension Permissions: How to Review Access Before You Install — Before you click “Add to Chrome,” learn how to read permission warnings, recognize op..."
+meta_description: "Learn to read Chrome extension permission warnings, understand optional permissions and activeTab, and control access to websites."
 featured_image: "/content/images/chrome-extension-permissions-guide/featured.webp"
 category: "Chrome Extensions"
 tags:

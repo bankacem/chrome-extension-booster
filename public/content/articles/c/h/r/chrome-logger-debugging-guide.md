@@ -6,7 +6,7 @@ description: >-
 slug: chrome-logger-debugging-guide
 status: published
 excerpt: "Understand Chrome Logger's server-side debugging capabilities, setup process, security concerns, and alternatives for safer development workflows."
-meta_description: "Chrome Logger Guide: Server-Side Debugging, Setup, and Security Limits — Understand Chrome Logger's server-side debugging capabilities, setup process, securi..."
+meta_description: "Learn how Chrome Logger sends server-side logs to DevTools, how to set it up and which security limitations to consider."
 featured_image: /content/images/chrome-logger-debugging-guide/featured.webp
 category: Chrome Extensions
 tags: [Chrome, browser extensions]

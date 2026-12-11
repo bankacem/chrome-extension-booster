@@ -12,7 +12,7 @@ keywords:
   - manifest v2 deprecated
   - chrome extension not working 2026
   - what is manifest v3
-meta_description: "Chrome Manifest V3 Migration Guide: What Users Need to Know in 2026 — A practical user guide to Chrome's Manifest V2 phase-out: what changes, how to check an..."
+meta_description: "Understand Chrome’s Manifest V3 transition, how to check an extension and what to do if an older extension stops working."
 status: published
 published_at: "2026-08-27T12:00:00+01:00"
 scheduled_at: "2026-08-27T12:00:00+01:00"

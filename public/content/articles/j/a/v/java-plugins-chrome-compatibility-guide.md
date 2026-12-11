@@ -6,7 +6,7 @@ description: >-
 slug: java-plugins-chrome-compatibility-guide
 status: published
 excerpt: "Are Java applets still supported in Chrome? Get a clear answer, understand the current compatibility landscape, and explore safer, supported alternatives in this detailed guide."
-meta_description: "Java Plugins in Chrome: What Still Works, What Does Not, and Safer Alternatives — Are Java applets still supported in Chrome? Get a clear answer, understand..."
+meta_description: "Find out why Chrome no longer supports Java applets, what compatibility options remain and which safer alternatives to consider."
 featured_image: /content/images/java-plugins-chrome-compatibility-guide/featured.webp
 category: Chrome Extensions
 tags: [Chrome, browser extensions]

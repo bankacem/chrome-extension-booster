@@ -18,7 +18,7 @@ keywords:
   - "how to install safari extensions"
   - "safari extensions iphone"
   - "chrome extensions on safari"
-meta_description: "Safari Extensions in 2026: How They Work, Best Picks, and vs Chrome — Safari extensions install from the App Store and run on Mac, iPhone, and iPad under App..."
+meta_description: "Explore Safari extensions for Mac, iPhone and iPad: App Store installation, site permissions, recommended tools and differences from Chrome."
 status: published
 published_at: '2026-09-07T12:00:00.000+00:00'
 scheduled_at: '2026-09-07T12:00:00.000+00:00'
