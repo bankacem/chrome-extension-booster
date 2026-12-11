@@ -10,7 +10,7 @@ title: >-
   AI Product Description Writer Chrome Extension: The Complete 2026 Guide to
   Selling Faster on Amazon, Shopify & Etsy
 author: "James Mitchell"
-meta_description: "AI Product Description Writer Chrome Extension: The Complete 2026 Guide to Selling Faster on Amazon, Shopify & Etsy — AI Product Description Writer Chrome Ex..."
+meta_description: "Compare AI product description extensions for Chrome and learn how to draft listings, review output and protect seller data."
 description: >-
   AI Product Description Writer Chrome Extension: The Complete 2026 Guide to
   Selling Faster on Amazon, Shopify & Etsy

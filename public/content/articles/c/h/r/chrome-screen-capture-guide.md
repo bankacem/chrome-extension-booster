@@ -20,7 +20,7 @@ keywords:
   - how to screenshot chrome
   - chrome screenshot tips
   - screen capture extension chrome
-meta_description: "Complete Chrome screen capture guide covering built-in tools, keyboard shortcuts, extensions like Quick Screenshot Lite, annotation tips, and workflow..."
+meta_description: "Learn how to capture screenshots in Chrome with built-in tools and extensions, then annotate, organize and share your images."
 status: published
 published_at: '2026-06-06T10:00:00.000+00:00'
 scheduled_at: '2026-06-06T10:00:00+00:00'

@@ -10,7 +10,7 @@ title: >-
   AI Social Media Captions Chrome Extension: The Complete 2026 Guide to Going
   Viral in Seconds
 author: "James Mitchell"
-meta_description: "AI Social Media Captions Chrome Extension: The Complete 2026 Guide to Going Viral in Seconds — AI Social Media Captions Chrome Extension: The Complete 2026 G..."
+meta_description: "Explore AI caption extensions for Chrome, compare features and learn how to draft social posts while reviewing privacy settings."
 description: >-
   AI Social Media Captions Chrome Extension: The Complete 2026 Guide to Going
   Viral in Seconds

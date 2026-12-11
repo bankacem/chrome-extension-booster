@@ -9,7 +9,7 @@ category: Redirect & Navigation
 tags: []
 keywords:
   - decentraleyes chrome
-meta_description: "Empowering Online Security: Unleashing the Potential of Decentraleyes Chrome — As the digital landscape continues to evolve, the importance of online securit..."
+meta_description: "Learn how the Decentraleyes Chrome extension serves common resources locally, with setup tips and privacy considerations."
 status: published
 published_at: '2026-05-17T18:15:00.298+00:00'
 scheduled_at: '2026-05-17T18:15:00+00:00'
