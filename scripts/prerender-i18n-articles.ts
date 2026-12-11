@@ -356,13 +356,13 @@ async function main() {
       // articles-index.json title is the source of truth (same precedence as
       // the EN prerenderer and BlogPost.tsx client path).
       const fullTitle: string = String(a.title || frontmatter.title || slug).replace(/\s+/g, " ").trim();
-      const seoTitle: string = String(frontmatter.seo_title || a.seo_title || fullTitle).replace(/\s+/g, " ").trim();
+      const seoTitle: string = String(a.seo_title || frontmatter.seo_title || fullTitle).replace(/\s+/g, " ").trim();
       const description: string = String(
-        frontmatter.meta_description || a.meta_description || frontmatter.excerpt || a.excerpt || a.description || ""
+        a.meta_description || frontmatter.meta_description || a.excerpt || frontmatter.excerpt || a.description || ""
       ).replace(/\s+/g, " ").trim();
-      const ogImage = absoluteImage(String(frontmatter.featured_image || a.featured_image || ""));
-      const publishedTime = String(frontmatter.published_at || a.published_at || "");
-      const modifiedTime = String(frontmatter.updated_at || a.updated_at || publishedTime);
+      const ogImage = absoluteImage(String(a.featured_image || frontmatter.featured_image || ""));
+      const publishedTime = String(a.published_at || frontmatter.published_at || "");
+      const modifiedTime = String(a.updated_at || frontmatter.updated_at || publishedTime);
       const author = String(frontmatter.author || a.author || "ExtensionTo");
 
       const canonicalUrl = `${SITE_URL}/${lang}/blog/${slug}`;

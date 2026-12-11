@@ -20,6 +20,7 @@ import { detectExtensionFromContent } from "@/lib/autoExtensionLinker";
 import { getExtensionBySlug, Extension } from "@/lib/extensionsData";
 import { getEditorialProfile } from "@/lib/editorialProfiles";
 import ReactMarkdown from "react-markdown";
+import { removeOpeningFeaturedImage } from "@/utils/articleImages";
 import rehypeRaw from "rehype-raw";
 import remarkGfm from "remark-gfm";
 
@@ -73,7 +74,7 @@ const parseMarkdown = (text: string) => {
 
 const processArticleContent = (content: string, featuredImage?: string) => {
   if (!content) return "";
-  let processed = content;
+  let processed = removeOpeningFeaturedImage(content, featuredImage);
 
   if (featuredImage) {
     const cleanFeatured = featuredImage.replace(/^\/+/, "");
@@ -274,7 +275,7 @@ const BlogPost = () => {
       
       const text = await response.text();
       const { frontmatter, content } = parseMarkdown(text);
-      const processedContent = processArticleContent(content, frontmatter.featured_image);
+      const processedContent = processArticleContent(content, localizedEntry?.featured_image || matched?.featured_image || frontmatter.featured_image);
       // IMPORTANT: never let a frontmatter `slug` field override the routing slug.
       // Some legacy content files have a corrupted multi-line `slug:` value in
       // their YAML frontmatter (a leftover from a past migration bug). The URL
