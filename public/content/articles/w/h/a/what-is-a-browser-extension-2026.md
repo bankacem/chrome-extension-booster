@@ -18,7 +18,7 @@ keywords:
   - "how do browser extensions work"
   - "extension vs add-on"
   - "are browser extensions safe"
-meta_description: "What Is a Browser Extension? The Complete 2026 Guide — A plain-English definition of browser extensions, how they work under the hood (manifests, permissions..."
+meta_description: "Learn what browser extensions do, how permissions and manifests work, how they differ from plugins, and how to assess their safety."
 status: published
 published_at: '2026-09-07T09:00:00.000+00:00'
 scheduled_at: '2026-09-07T09:00:00.000+00:00'
