@@ -85,7 +85,7 @@ Staying productive is crucial for freelancers, and the right Chrome extensions c
 
 Staying organized is essential for freelancers, and the right Chrome extensions can help you manage your tasks, projects, and time more effectively. Here are some of the top organization extensions for freelancers:
 
-- [ProTab Suspender](/extension/protab-suspender): [Automatically](/blog/pop-up-blocker-for-chrome-partial) suspend inactive tabs to save memory and reduce clutter.
+- [ProTab Suspender](/extension/protab-suspender): [Automatically](/blog/best-free-popup-blocker-for-chrome-2026) suspend inactive tabs to save memory and reduce clutter.
 
  - [Light Popup Blocker](/extension/light-popup-blocker): Block annoying popups and intrusive ads, helping you stay focused on your work.
 

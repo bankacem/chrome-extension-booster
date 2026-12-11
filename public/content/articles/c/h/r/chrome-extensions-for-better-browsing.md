@@ -53,7 +53,7 @@ With so many **Chrome extensions for better browsing** available, it's essential
 
 Staying productive while browsing can be a challenge, but with the right **Chrome extensions for better browsing**, you can stay focused and on track. Here are some of our top picks for productivity extensions:
 
-- [ProTab Suspender](/extension/protab-suspender): [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs to save memory and reduce clutter.
+- [ProTab Suspender](/extension/protab-suspender): [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs to save memory and reduce clutter.
 - [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): Automatically switch between dark and light modes to reduce eye strain and improve focus.
 - [Light Popup Blocker](/extension/light-popup-blocker): Block annoying popups and intrusive ads to minimize distractions.
 

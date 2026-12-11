@@ -111,7 +111,7 @@ While it doesn't offer the depth that Keepa provides — no stock availability h
 
 ## Coupon Finding Extensions
 
-Coupon extensions eliminate the worst part of online shopping: searching for promo codes. You reach checkout, see the coupon field, search for codes, try five that don't work, and give up. These tools [automatically](/blog/pop-up-blocker-for-chrome-partial) handle that entire process behind the scenes.
+Coupon extensions eliminate the worst part of online shopping: searching for promo codes. You reach checkout, see the coupon field, search for codes, try five that don't work, and give up. These tools [automatically](/blog/best-free-popup-blocker-for-chrome-2026) handle that entire process behind the scenes.
 
 ### Honey
 

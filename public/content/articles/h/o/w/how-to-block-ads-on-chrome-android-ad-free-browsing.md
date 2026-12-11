@@ -57,7 +57,7 @@ To use the Light Popup Blocker extension, simply follow these steps:
 1. Open the Chrome browser on your Android device.
 2. Go to the [Chrome Web Store](/blog/chrome-web-store-guide "Unlocking the Power of the Chrome Web Store: A Comprehensive Guide") and search for the [Light Popup Blocker](/extension/light-popup-blocker) extension.
 3. Click the "Add to Chrome" button to install the extension.
-4. Once installed, the extension will [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") block ads and popups on Chrome Android.
+4. Once installed, the extension will [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") block ads and popups on Chrome Android.
 
 ## Method 2: Enabling Chrome Android's Built-in Ad Blocker
 

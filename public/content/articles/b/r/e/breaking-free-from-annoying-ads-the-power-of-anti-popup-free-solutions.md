@@ -62,7 +62,7 @@ Some popular **anti popup free** solutions include:
 
 - [Light Popup Blocker](/extension/light-popup-blocker): A Chrome extension designed to block annoying popups and intrusive ads.
 - [Redirect Shield](/extension/redirect-shield): A Chrome extension that stops automatic redirects and protects against malicious chains.
-- [ProTab Suspender](/extension/protab-suspender): A Chrome extension that [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspends inactive tabs to save memory and reduce distractions.
+- [ProTab Suspender](/extension/protab-suspender): A Chrome extension that [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspends inactive tabs to save memory and reduce distractions.
 
 ## Conclusion
 

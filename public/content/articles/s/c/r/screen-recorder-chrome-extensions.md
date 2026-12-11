@@ -31,7 +31,7 @@ description: 'Screen recorder chrome extension — a 2026 guide with step-by-ste
 
 Chrome screen recorder extensions have transformed [how we capture and share](/blog/screenshot-extensions-chrome) digital content. These extensions can dramatically simplify creating tutorials, presentations, or quick feedback videos without leaving your browser. Whether you're a teacher creating lesson materials, a developer showcasing a bug, or a marketer preparing product demos, the right screen recorder Chrome extension can save you hours of work while producing professional results.
 
-[This comprehensive guide cuts](/blog/pop-up-blocker-for-chrome-partial) through the noise to bring you the most effective screen recording solutions for Chrome in 2026. Each recommended tool is evaluated on features against real-world use cases, with strengths and limitations laid out. By the end of this article, you'll have a clear understanding of which extension best fits your needs and how to maximize its capabilities.
+[This comprehensive guide cuts](/blog/best-free-popup-blocker-for-chrome-2026) through the noise to bring you the most effective screen recording solutions for Chrome in 2026. Each recommended tool is evaluated on features against real-world use cases, with strengths and limitations laid out. By the end of this article, you'll have a clear understanding of which extension best fits your needs and how to maximize its capabilities.
 
 ## Table of Contents
 - [Why Screen Recording in Chrome Matters More Than Ever](#why-screen-recording-matters)

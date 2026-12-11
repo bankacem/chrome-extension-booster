@@ -132,7 +132,7 @@ Before writing any code, ensure your environment matches these requirements:
 
 ### Scaffolding the Project
 
-For this tutorial, we build a vanilla Manifest V3 extension without a framework. This keeps the architecture transparent and makes each component easy to understand. If you prefer HMR and framework integration, run `npm create wxt@latest` or `npx plasmo init` instead. Frameworks handle Manifest V3 configuration [automatically](/blog/pop-up-blocker-for-chrome-partial), including hot module replacement, content script bundling, and multi-entry-point builds.
+For this tutorial, we build a vanilla Manifest V3 extension without a framework. This keeps the architecture transparent and makes each component easy to understand. If you prefer HMR and framework integration, run `npm create wxt@latest` or `npx plasmo init` instead. Frameworks handle Manifest V3 configuration [automatically](/blog/best-free-popup-blocker-for-chrome-2026), including hot module replacement, content script bundling, and multi-entry-point builds.
 
 1. Create a project directory and open it in VS Code:
 

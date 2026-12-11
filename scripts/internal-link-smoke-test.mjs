@@ -21,7 +21,9 @@ for (const [lang, slugs] of localizedSlugs) {
 }
 const merged = JSON.parse(fs.readFileSync(path.join(root, "public", "content", "merged-articles.json"), "utf8"));
 const vercel = JSON.parse(fs.readFileSync(path.join(root, "vercel.json"), "utf8"));
-const redirects = new Map((vercel.redirects || []).map((redirect) => [redirect.source, redirect.destination]));
+// Host-conditional redirects (such as the Vercel preview host) do not apply
+// to links on the canonical domain.
+const redirects = new Map((vercel.redirects || []).filter((redirect) => !redirect.has && !redirect.missing).map((redirect) => [redirect.source, redirect.destination]));
 const knownExceptions = new Set([
   "/blog/unlocking-the-power-of-chrome",
   "/blog/the-definitive-guide-to-chrome-extension-download-youtube-video-high-quality-enhancing-your-offline--mliju5mvrvj",

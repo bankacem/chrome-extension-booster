@@ -94,7 +94,7 @@ Chrome’s permission documentation explains that permissions help limit the imp
 
 ![A privacy review concept with a browser permission panel, a keyhole, and approved access indicators](/content/images/unlock-a-clutter-free-browsing-experience-the-power-of-a-poper-blocker-popup-blocker/popup-blocker-permission-review.jpg "Review popup-blocker permissions before granting website access")
 
-For a decision framework that compares coverage, permissions, privacy, maintenance, and exceptions across free options, use the [best free popup blocker for Chrome comparison](/blog/best-free-popup-blocker-for-chrome-2026) rather than relying on an old “number one” claim. If your priority is low overhead, the separate [lightweight popup blocker guide](/blog/pop-up-blocker-for-chrome-partial) owns that performance-focused question.
+For a decision framework that compares coverage, permissions, privacy, maintenance, and exceptions across free options, use the [best free popup blocker for Chrome comparison](/blog/best-free-popup-blocker-for-chrome-2026) rather than relying on an old “number one” claim. If your priority is low overhead, the separate [lightweight popup blocker guide](/blog/best-free-popup-blocker-for-chrome-2026) owns that performance-focused question.
 
 ## A safe troubleshooting order
 

@@ -55,7 +55,7 @@ Now that we've covered the basics of Kiwi browser settings for extensions, let's
 - [Formula Builder Pro](/extension/formula-builder-pro): A powerful extension for building and calculating complex formulas.
 - [SecuraKey Pro](/extension/securakey-pro): A secure password manager with encryption.
 - [Offline Reader Pro](/extension/offline-reader-pro): An extension for saving web pages for offline reading.
-- [Cookie Banner Blocker](/extension/cookie-banner-blocker): An extension for [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") dismissing cookie consent banners.
+- [Cookie Banner Blocker](/extension/cookie-banner-blocker): An extension for [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") dismissing cookie consent banners.
 
 ### Using Extensions to Enhance Productivity
 

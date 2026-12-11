@@ -67,7 +67,7 @@ By installing these productivity-boosting extensions, you can take your browsing
 Security is a top priority for many of us, and there are many **hidden Chrome extensions you should try** that can help. Here are a few of our favorites:
 
 - [SecuraKey Pro](/extension/securakey-pro): This extension can help you manage your passwords and protect your online security.
-- [Cookie Banner Blocker](/extension/cookie-banner-blocker): This extension can help you [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") dismiss cookie consent banners.
+- [Cookie Banner Blocker](/extension/cookie-banner-blocker): This extension can help you [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") dismiss cookie consent banners.
 
 By installing these security-enhancing extensions, you can protect your online identity and stay safe while browsing. Whether you're looking to block malicious redirects or manage your passwords, there's a **hidden Chrome extension you should try** that can help.
 

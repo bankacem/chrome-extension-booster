@@ -288,7 +288,7 @@ The **free pop up blocker Chrome** extensions we've discussed are designed speci
 ### Related Guides on ExtensionTo
 
 - [Ad Blocker for Android Chrome: Complete Guide 2026](/blog/adblock-chrome-android-complete-guide-2026)
-- [Free Pop Up Blocker for Google Chrome: What Works in 2026](/blog/pop-up-blocker-for-chrome-partial)
+- [Free Pop Up Blocker for Google Chrome: What Works in 2026](/blog/best-free-popup-blocker-for-chrome-2026)
 - [Unlock Ad-Free YouTube Browsing](/blog/unlock-ad-free-youtube-browsing-youtube-ad-blocker-extension-chrome)
 - [Best Free VPN Chrome Extension No Sign Up in 2026: The 5 That Actually Work (And the 47 That Don't)](/blog/vpn-article1-best-free-vpn-no-signup)
 

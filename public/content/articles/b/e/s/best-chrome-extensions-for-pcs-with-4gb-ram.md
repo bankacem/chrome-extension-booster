@@ -38,7 +38,7 @@ Before we dive into the best Chrome extensions, it's essential to understand the
 
 Chrome extensions can be a powerful tool for enhancing your browsing experience, but they can also consume valuable system resources. When using an old PC with 4GB RAM, it's crucial to choose extensions that are lightweight, efficient, and optimized for low-RAM systems. By selecting the right extensions, you can enjoy a range of benefits, including improved performance, increased productivity, and enhanced security.
 
-One of the most effective ways to boost performance on an old PC is to use extensions that help manage system resources. For example, the [ProTab Suspender](/extension/protab-suspender) extension can [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs, freeing up memory and reducing CPU usage. This can be a game-changer for old PCs with limited RAM, helping to prevent crashes and improve overall system stability.
+One of the most effective ways to boost performance on an old PC is to use extensions that help manage system resources. For example, the [ProTab Suspender](/extension/protab-suspender) extension can [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs, freeing up memory and reducing CPU usage. This can be a game-changer for old PCs with limited RAM, helping to prevent crashes and improve overall system stability.
 
 ## Top Chrome Extensions for Old PCs with 4GB RAM
 

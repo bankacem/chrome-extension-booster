@@ -119,7 +119,7 @@ To keep the flags in perspective, here is how each layer of tuning typically per
 | Tab suspender extension | Web Store | 10–20% further RAM cut at high tab counts | Low |
 | Smooth scrolling off | chrome://flags | Perceptual snappiness only | None |
 
-If the Settings-level rows are unfamiliar territory, start with our [guide to fixing Chrome high memory usage](/blog/how-to-fix-chrome-high-memory-usage-2026), which walks the full sequence step by step. The rendering flags are the right *last* layer: set them after the settings, not instead of them.
+If the Settings-level rows are unfamiliar territory, start with our [guide to fixing Chrome high memory usage](/blog/how-to-fix-chrome-high-memory-usage-the-ultimate-2026-speed-up-guide), which walks the full sequence step by step. The rendering flags are the right *last* layer: set them after the settings, not instead of them.
 
 A few diagnostics pair well with flag work. If the GPU process looks bloated in Task Manager, our [Chrome GPU process high memory fix](/blog/chrome-gpu-process-high-memory-fix) explains what belongs there and what does not. And if Chrome's process count itself is what bothers you, [why Chrome opens so many processes](/blog/why-does-chrome-open-so-many-processes) explains which of them are mandatory architecture and which are negotiable. For a deeper memory audit, Chrome's own [DevTools memory documentation](https://developer.chrome.com/docs/devtools/memory-problems) is the authoritative source, and [web.dev's rendering performance guide](https://web.dev/articles/rendering-performance) explains exactly the pipeline the rasterization flags modify.
 

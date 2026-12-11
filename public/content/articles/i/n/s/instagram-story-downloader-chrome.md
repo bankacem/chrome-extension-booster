@@ -68,7 +68,7 @@ Using an **Instagram story downloader Chrome** extension offers several benefits
 
 - **Convenience**: Download Instagram stories directly to your device, without having to use third-party apps or websites.
 - **Flexibility**: Choose from various download formats, including video, photo, and entire story archives.
-- **Time-saving**: [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") download Instagram stories, without having to manually save each one.
+- **Time-saving**: [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") download Instagram stories, without having to manually save each one.
 - **Easy sharing**: Share downloaded Instagram stories on other social media platforms, or via email and messaging apps.
 
 Our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension can also be useful for capturing Instagram stories, although it's primarily designed for taking screenshots of web pages.

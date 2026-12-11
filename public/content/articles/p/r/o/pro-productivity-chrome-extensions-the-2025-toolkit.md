@@ -183,7 +183,7 @@ Installing individual extensions is easy. Combining them into a coherent workflo
 
 **Research and knowledge management.** Clip useful articles with Notion Web Clipper directly into your project database. For content you want to find again by text rather than tag, Memex indexes it automatically. Notion handles structured knowledge; Memex handles unstructured discovery.
 
-**Time awareness.** Toggl Track runs quietly in the background, logging your actual time distribution. At the end of the week, the report reveals whether you spent hours on strategic work or on [notification](/blog/pop-up-blocker-for-chrome-partial) management and low-value email threads.
+**Time awareness.** Toggl Track runs quietly in the background, logging your actual time distribution. At the end of the week, the report reveals whether you spent hours on strategic work or on [notification](/blog/best-free-popup-blocker-for-chrome-2026) management and low-value email threads.
 
 **Communication quality.** Grammarly polishes every outgoing email for tone and clarity. Boomerang ensures messages arrive at the right time and that nothing falls through the cracks with follow-up reminders.
 
@@ -199,7 +199,7 @@ Every extension adds background processes to Chrome, and poorly optimized ones c
 
 **Prefer Manifest V3 extensions.** Google's updated framework requires more efficient background processing and stricter permissions. All tools recommended here run Manifest V3. Older Manifest V2 extensions tend to be heavier on memory and are being phased out.
 
-**Monitor memory.** Right-click any extension icon and select "Manage extensions" to see detailed memory usage. If a single extension exceeds 100 MB regularly, look for a lighter alternative. Tools like OneTab actually *reduce* memory usage, making them net-positive additions. Keep extensions [updated](/blog/pop-up-blocker-for-chrome-partial) to benefit from ongoing performance optimizations.
+**Monitor memory.** Right-click any extension icon and select "Manage extensions" to see detailed memory usage. If a single extension exceeds 100 MB regularly, look for a lighter alternative. Tools like OneTab actually *reduce* memory usage, making them net-positive additions. Keep extensions [updated](/blog/best-free-popup-blocker-for-chrome-2026) to benefit from ongoing performance optimizations.
 
 ## Companion Extensions That Complete Your Setup
 

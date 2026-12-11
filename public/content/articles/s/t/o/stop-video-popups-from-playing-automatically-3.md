@@ -71,7 +71,7 @@ In addition to these extensions, you can also use other Chrome extensions, such 
 In addition to **stopping video popups from playing automatically**, there are several other tips that can help enhance your browsing experience, including:
 
 - **Using a browser with built-in ad blocking**: Some browsers, such as Brave, come with built-in ad blocking, which can help reduce the number of video popups you see.
-- **Disabling [notifications](/blog/pop-up-blocker-for-chrome-partial "Block Newsletter Popups and ")**: Many websites ask for permission to send notifications, which can be distracting. Disabling notifications can help reduce the number of distractions you face while browsing.
+- **Disabling [notifications](/blog/best-free-popup-blocker-for-chrome-2026 "Block Newsletter Popups and ")**: Many websites ask for permission to send notifications, which can be distracting. Disabling notifications can help reduce the number of distractions you face while browsing.
 - **Using a website's reader mode**: Some websites have a reader mode that allows you to view the content without distractions, including video popups.
 
 ## Comparison Table

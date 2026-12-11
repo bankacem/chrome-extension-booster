@@ -35,7 +35,8 @@ permissions:
 jobs:
   seo-quality:
     name: Lint, typecheck, build and SEO smoke tests
-    runs-on: ubuntu-latest
+    # Playwright in this lockfile does not support ubuntu-26.04 yet.
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
 
     steps:
@@ -52,7 +53,17 @@ jobs:
         run: npm ci --legacy-peer-deps
 
       - name: Install Playwright browser
-        run: npx playwright install --with-deps chromium
+        run: |
+          set -o pipefail
+          if ! npx playwright install --with-deps chromium 2>&1 | tee /tmp/playwright-install.log; then
+            # Surface the failure even when a job's downloadable logs are unavailable.
+            while IFS= read -r line; do
+              line="${line//'%'/'%25'}"
+              line="${line//$'\r'/'%0D'}"
+              echo "::error::Playwright installation: $line"
+            done < <(tail -n 12 /tmp/playwright-install.log)
+            exit 1
+          fi
 
       - name: Lint
         run: npm run lint
@@ -75,6 +86,9 @@ jobs:
         run: python3 seo_agent_pro/test_meta_fallback_path.py
 
       - name: Build and prerender
+        # Match the Vercel build, which uses committed image derivatives.
+        env:
+          VERCEL: "1"
         run: npm run build
 
       - name: Performance budgets

@@ -94,7 +94,7 @@ uBlock Origin remains the gold standard for ad and content blocking in 2025, and
 
 The 2025 landscape does come with a caveat. Google's Manifest V3 transition has forced changes in how blockers operate. The original uBlock Origin still works on Chromium-based browsers but may eventually face limitations. The V3-compliant variant, uBlock Origin Lite, uses the Declarative Net Request API instead of web request interceptors. While slightly less flexible, it handles the vast majority of ad-blocking needs with no noticeable difference in everyday browsing.
 
-If you install only one security extension, make it this one. The reduction in data transferred, pages loaded faster, and exposure to [malicious auto-playing content](/blog/pop-up-blocker-for-chrome-partial) alone justifies its permanent place in your toolbar. It is entirely free with no ads or paywalls.
+If you install only one security extension, make it this one. The reduction in data transferred, pages loaded faster, and exposure to [malicious auto-playing content](/blog/best-free-popup-blocker-for-chrome-2026) alone justifies its permanent place in your toolbar. It is entirely free with no ads or paywalls.
 
 ### Bitwarden
 

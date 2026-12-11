@@ -43,7 +43,7 @@ Using our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension is
 1. Install the Quick Screenshot Lite extension from the [Chrome Web Store](/blog/chrome-web-store-guide "Unlocking the Power of the Chrome Web Store: A Comprehensive Guide").
 2. Click on the extension icon in the top right corner of the browser.
 3. Select the type of screenshot you want to take: full-page or visible area.
-4. The extension will [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") capture the screenshot and save it to your computer.
+4. The extension will [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") capture the screenshot and save it to your computer.
 
 ## Method 2: Using Keyboard Shortcuts
 

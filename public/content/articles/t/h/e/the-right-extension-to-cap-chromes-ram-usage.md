@@ -48,7 +48,7 @@ Several factors can affect Chrome's RAM usage, including:
 ![The Right Extension To Cap Chromes Ram Usage Overview](/content/images/the-right-extension-to-cap-chromes-ram-usage/the-right-extension-to-cap-chromes-ram-usage-overview.webp "The Right Extension To Cap Chromes Ram Usage Overview")
 
 
-Fortunately, there are several extensions available that can help you limit Chrome RAM usage. One of the most effective solutions is the [ProTab Suspender](/extension/protab-suspender) extension, which can [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs to free up memory. This extension is designed to work seamlessly with Chrome, suspending tabs that are not in use and reactivating them when you need them again.
+Fortunately, there are several extensions available that can help you limit Chrome RAM usage. One of the most effective solutions is the [ProTab Suspender](/extension/protab-suspender) extension, which can [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs to free up memory. This extension is designed to work seamlessly with Chrome, suspending tabs that are not in use and reactivating them when you need them again.
 
 ### How ProTab Suspender Works
 

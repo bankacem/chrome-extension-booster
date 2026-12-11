@@ -57,7 +57,7 @@ Google recently introduced a "Performance" suite specifically to address memory 
 3. Click on **Performance** in the left-hand sidebar.
 4. Toggle **Memory Saver** to ON.
 
-**What it does:** Memory Saver frees up memory from tabs you aren't currently using. This gives active tabs and other applications (like your game) more computer resources and keeps Chrome fast. When you click back onto an inactive tab, it [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") reloads. This is a game-changer for players who keep walkthroughs or maps open in the background.
+**What it does:** Memory Saver frees up memory from tabs you aren't currently using. This gives active tabs and other applications (like your game) more computer resources and keeps Chrome fast. When you click back onto an inactive tab, it [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") reloads. This is a game-changer for players who keep walkthroughs or maps open in the background.
 
 ## Tab Management: The Silent Performance Killer
 

@@ -92,7 +92,7 @@ When updating Chrome extensions, it's essential to follow best practices to ensu
 
 ## Disabling Chrome Extensions
 
-Disabling Chrome extensions is a great way to troubleshoot issues or free up system resources. You can disable extensions by going to the extensions page and toggling the switch next to each extension. You can also use extensions like [Cookie Banner Blocker](/extension/cookie-banner-blocker) to [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") dismiss cookie consent banners and improve your browsing experience.
+Disabling Chrome extensions is a great way to troubleshoot issues or free up system resources. You can disable extensions by going to the extensions page and toggling the switch next to each extension. You can also use extensions like [Cookie Banner Blocker](/extension/cookie-banner-blocker) to [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") dismiss cookie consent banners and improve your browsing experience.
 
 ### Best Practices for Disabling Extensions
 

@@ -84,7 +84,7 @@ Here are some frequently asked questions about Ghostery and online privacy:
 - **Q: How do I whitelist specific websites in Ghostery?** A: To whitelist specific websites in Ghostery, click on the Ghostery icon in your browser toolbar, select the "Options" menu, and add the website to the "Whitelist" section.
 - **Q: Can I use Ghostery on mobile devices?** A: Yes, Ghostery is available for mobile devices, including Android and iOS. You can download the Ghostery app from the Google Play Store or Apple App Store.
 - **Q: How do I update Ghostery to the latest version?** A: To update Ghostery to the latest version, click on the Ghostery icon in your browser toolbar, select the "Options" menu, and click on the "Update" button.
-- **Q: Can I use Ghostery with other privacy tools?** A: Yes, Ghostery can be used with other privacy tools, such as our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension, which [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes to reduce eye strain and improve readability.
+- **Q: Can I use Ghostery with other privacy tools?** A: Yes, Ghostery can be used with other privacy tools, such as our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension, which [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes to reduce eye strain and improve readability.
 
 | Feature | Ghostery | Other Privacy Tools |
 | --- | --- | --- |

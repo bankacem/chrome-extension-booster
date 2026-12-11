@@ -60,7 +60,7 @@ So, what are the best YouTube extensions Chrome has to offer? Here are some of o
 - **Video Downloader**: This extension allows you to download YouTube videos for offline viewing. It's perfect for commuters or anyone who wants to watch videos without an internet connection.
 - **AdBlock**: This extension blocks annoying ads on YouTube, giving you a cleaner and more enjoyable viewing experience.
 - **Dark Mode**: This extension allows you to switch to a dark mode on YouTube, which can be easier on the eyes and help you focus.
-- **Auto Dark Mode Switcher**: Our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension can [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes, so you don't have to.
+- **Auto Dark Mode Switcher**: Our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension can [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes, so you don't have to.
 - **Quick Screenshot Lite**: Our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension allows you to capture full page or visible area screenshots instantly, which can be useful for saving YouTube videos or tutorials.
 
 ## How to Install YouTube Extensions

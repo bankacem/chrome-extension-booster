@@ -61,7 +61,7 @@ You can manually allocate memory to each tab in Chrome by using the browser's bu
 
 ### 2. Using Chrome Extensions
 
-Another effective way to **limit memory per tab Chrome** is by using Chrome extensions. One such extension is the [ProTab Suspender](/extension/protab-suspender), which [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspends inactive tabs to save memory. By using this extension, you can significantly reduce memory consumption, improving your browser's performance.
+Another effective way to **limit memory per tab Chrome** is by using Chrome extensions. One such extension is the [ProTab Suspender](/extension/protab-suspender), which [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspends inactive tabs to save memory. By using this extension, you can significantly reduce memory consumption, improving your browser's performance.
 
 ### 3. Closing Unnecessary Tabs
 

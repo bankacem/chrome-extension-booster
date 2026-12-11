@@ -132,7 +132,7 @@ A: Some CSS viewer extensions for Chrome are free, while others may require a su
 | Extension | Features | Pricing |
 | --- | --- | --- |
 | Quick Screenshot Lite | Capture full-page or visible area screenshots | Free |
-| Auto Dark Mode Switcher | [Automatically](/blog/pop-up-blocker-for-chrome-partial) switch between dark and light modes | Free |
+| Auto Dark Mode Switcher | [Automatically](/blog/best-free-popup-blocker-for-chrome-2026) switch between dark and light modes | Free |
 | ProTab Suspender | Automatically suspend inactive tabs to save memory | Free |
 
  ### Get Quick Screenshot Lite Now

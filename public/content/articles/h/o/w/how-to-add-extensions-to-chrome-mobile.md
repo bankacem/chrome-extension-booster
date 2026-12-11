@@ -53,7 +53,7 @@ Once you've installed an extension, you can manage it by going to the Chrome men
 Some popular extensions for Chrome mobile include:
 
 - [Quick Screenshot Lite](/extension/quick-screenshot-lite): Capture full-page or visible area screenshots instantly.
-- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes.
+- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes.
 - [Redirect Shield](/extension/redirect-shield): Stop automatic redirects and protect from malicious chains.
 - [ProTab Suspender](/extension/protab-suspender): Automatically suspend inactive tabs to save memory.
 - [Light Popup Blocker](/extension/light-popup-blocker): Block annoying popups and intrusive ads.

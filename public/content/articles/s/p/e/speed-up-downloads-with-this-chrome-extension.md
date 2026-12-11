@@ -88,7 +88,7 @@ While there are many Chrome extensions available that claim to offer faster down
 
 Although we don't have a specific extension for faster downloads, our [Quick Screenshot Lite](/extension/quick-screenshot-lite) can help you capture screenshots of your downloads or any web page instantly, which might come in handy when you need to document or share your download progress.
 
-Additionally, for a better browsing experience, consider our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) to [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes, reducing eye strain during late-night downloads.
+Additionally, for a better browsing experience, consider our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) to [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes, reducing eye strain during late-night downloads.
 
 ## Comparison of Features
 

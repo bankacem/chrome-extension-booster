@@ -60,7 +60,7 @@ Now that we've explored the reasons behind Chrome's high memory usage, let's dis
 
 ### 1. Use the [ProTab Suspender](/extension/protab-suspender) Extension
 
-The [ProTab Suspender](/extension/protab-suspender) extension is designed to [automatically](/blog/pop-up-blocker-for-chrome-partial) suspend inactive tabs, freeing up memory and reducing Chrome's overall memory usage. By suspending inactive tabs, you can significantly decrease memory consumption and improve your browsing experience.
+The [ProTab Suspender](/extension/protab-suspender) extension is designed to [automatically](/blog/best-free-popup-blocker-for-chrome-2026) suspend inactive tabs, freeing up memory and reducing Chrome's overall memory usage. By suspending inactive tabs, you can significantly decrease memory consumption and improve your browsing experience.
 
 ### 2. Close Unnecessary Extensions and Tabs
 

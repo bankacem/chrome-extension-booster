@@ -153,7 +153,7 @@ Chrome's built-in password manager is convenient but dangerous. If your Google a
 
 ### 1Password
 
-1Password has become the enterprise standard for a reason. Its browser extension is not just a form-filler; it's a window into a zero-knowledge encrypted vault. The Watchtower feature actively scans your credentials against known dark web breaches and flags weak or reused passwords. It also handles TOTP two-factor authentication codes within the extension, copying them to your clipboard [automatically](/blog/pop-up-blocker-for-chrome-partial) during login.
+1Password has become the enterprise standard for a reason. Its browser extension is not just a form-filler; it's a window into a zero-knowledge encrypted vault. The Watchtower feature actively scans your credentials against known dark web breaches and flags weak or reused passwords. It also handles TOTP two-factor authentication codes within the extension, copying them to your clipboard [automatically](/blog/best-free-popup-blocker-for-chrome-2026) during login.
 
 **Travel Mode** is a standout pro feature: with a single toggle, it removes all sensitive vaults from your device before border crossings, then restores them when you reach your destination. For consultants, journalists, and anyone who travels through jurisdictions with device-search laws, this is essential.
 

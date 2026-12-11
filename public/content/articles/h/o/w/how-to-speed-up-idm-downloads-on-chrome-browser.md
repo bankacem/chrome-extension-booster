@@ -101,7 +101,7 @@ A: Yes, you can use multiple Chrome extensions to speed up IDM downloads. Howeve
 | Extension | Description | Features |
 | --- | --- | --- |
 | [Quick Screenshot Lite](/extension/quick-screenshot-lite) | Capture screenshots of your downloads | Capture full page or visible area screenshots, edit and annotate screenshots |
-| [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) | [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes | Reduce eye strain, improve battery life, customize switcher settings |
+| [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) | [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes | Reduce eye strain, improve battery life, customize switcher settings |
 | [Redirect Shield](/extension/redirect-shield) | Protect from malicious redirects | Block malicious redirects, protect from phishing attacks, customize shield settings |
 
 In conclusion, **speeding up IDM downloads on Chrome browser** requires a combination of techniques, including configuring IDM settings, using Chrome extensions, and optimizing browser settings. By following these tips and using the right Chrome extensions, you can significantly improve your download speeds and overall browsing experience. Remember to always use a fast and reliable internet connection and clear browser cache and cookies regularly to ensure optimal download speeds.

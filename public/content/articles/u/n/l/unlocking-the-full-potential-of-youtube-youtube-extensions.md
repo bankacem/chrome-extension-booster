@@ -63,7 +63,7 @@ Installing **YouTube Extensions** is a straightforward process. To get started, 
 With so many **YouTube Extensions** available, it can be difficult to know which ones to choose. Here are some popular YouTube Extensions that you might find useful:
 
 - [Redirect Shield](https://chromewebstore.google.com/detail/redirect-shield-stop-auto/pofolffdhjffglfphiagpbnlegjbnbhp): This extension can help protect you from malicious redirects on YouTube, keeping you safe while you watch your favorite videos.
-- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): This extension can help you [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes on YouTube, providing a more comfortable viewing experience.
+- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): This extension can help you [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes on YouTube, providing a more comfortable viewing experience.
 - [Light Popup Blocker](/extension/light-popup-blocker): This extension can help block annoying popups on YouTube, providing you with a more streamlined video-watching experience.
 
 ### Using YouTube Extensions to Enhance Productivity

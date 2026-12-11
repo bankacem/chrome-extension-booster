@@ -45,7 +45,7 @@ When selecting a **Chrome extension for website analysis**, there are several ke
 
 There are many excellent **Chrome extensions for website analysis** available, each with its own unique features and strengths. Some of the top extensions include:
 
-For example, our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension allows you to capture full-page or visible area screenshots instantly, which can be useful for analyzing website design and user experience. Additionally, our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension can help improve user experience by [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switching between dark and light modes.
+For example, our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension allows you to capture full-page or visible area screenshots instantly, which can be useful for analyzing website design and user experience. Additionally, our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension can help improve user experience by [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switching between dark and light modes.
 
 ### How to Choose the Best Chrome Extension for Website Analysis
 

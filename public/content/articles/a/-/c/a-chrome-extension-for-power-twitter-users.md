@@ -101,7 +101,7 @@ Here are some frequently asked questions about **Chrome extensions for Twitter p
 | Extension | Features | Pricing |
 | --- | --- | --- |
 | Quick Screenshot Lite | Capture and share tweets or Twitter screenshots | Free |
-| Auto Dark Mode Switcher | [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes | Free |
+| Auto Dark Mode Switcher | [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes | Free |
 | ProTab Suspender | Suspend inactive tabs to save memory and reduce distractions | Free |
 | Light Popup Blocker | Block annoying popups and intrusive ads | Free |
 
