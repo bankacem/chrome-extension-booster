@@ -27,7 +27,7 @@ author_image: /content/images/authors/james-mitchell.png
 views: 0
 read_time: 12
 created_at: '2026-09-07T12:00:00.000+00:00'
-updated_at: '2026-09-23T13:56:58.000+00:00'
+updated_at: '2026-12-11T20:26:25.453Z'
 description: "Safari extensions explained for 2026: App Store install on Mac and iOS, per-site permissions, best picks, whether Chrome extensions run on Safari, and Safari vs Chrome ecosystems."
 ---
 > 📌 **Article Type:** Product Review | **Updated:** 2026
@@ -95,6 +95,12 @@ The catalog is smaller than Chrome's and that is mostly a feature — the surviv
 | Victor / Pin Points | Productivity | Tab and link utilities that show off per-site permissions |
 
 Three selection criteria, in order: pick tools with an active update history inside the last six months (the App Store page shows it); prefer developers whose privacy label says "Data Not Collected" — our roundup of [extensions that actually respect your privacy](/blog/chrome-extensions-that-actually-respect-your-privacy) explains why that label matters on any platform; and be suspicious of any extension that requests access to "all websites" when its function is clearly single-site. The App Store's curated [Safari Extensions collection](https://apps.apple.com/us/iphone/story/id1377753262) is a decent starting shelf, but treat it as a menu, not a checklist — install for problems you actually have, the same rule from our guide to [choosing the right browser extension](/blog/finding-the-right-browser-extension-for-you).
+
+## If an extension works on one Apple device but not another
+
+First check the extension’s App Store listing for compatibility with that specific device. Installing the Mac app does not guarantee that the publisher offers an iPhone or iPad version. On iPhone, open **Settings → Apps → Safari → Extensions**, select the extension and confirm it is enabled for the Safari profile you use. Next, open the affected website and review the extension’s access from Safari’s page menu. Menu labels can vary with the operating-system version.
+
+If it still fails, update Safari and the extension, test a different website, and consult the publisher before granting broader access. Apple documents both [device settings and per-site controls](https://support.apple.com/en-ie/guide/iphone/iphab0432bf6/ios); an App Store listing or privacy label is useful context, not an independent security guarantee.
 
 ## Can You Run Chrome Extensions on Safari?
 

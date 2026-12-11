@@ -20,13 +20,13 @@ author: "James Mitchell"
 author_image: /content/images/authors/james-mitchell.png
 read_time: 8
 created_at: "2026-08-24T12:00:00+01:00"
-updated_at: '2026-09-23T14:07:53.000+00:00'
+updated_at: '2026-12-11T20:26:25.453Z'
 description: "A practical user guide to Chrome's Manifest V2 phase-out: what changes, how to check an extension, and what to do when an older extension stops working."
 faq:
   - question: "What is Manifest V3 in Chrome?"
     answer: "Manifest V3 is the current Chrome extensions platform. It changes background pages to event-driven service workers, disallows remotely hosted code, and moves many network request changes toward declarative rules."
   - question: "Are all Manifest V2 extensions already removed from Chrome?"
-    answer: "Not yet as of August 28, 2026. Google says Manifest V2 was disabled for users in Chrome 138 and that all remaining Manifest V2 extensions are scheduled for removal from the Chrome Web Store on August 31, 2026."
+    answer: "Google says all remaining Manifest V2 extensions were removed from the Chrome Web Store on August 31, 2026. Existing copies on Chrome 138 or earlier may still run but cannot be updated or reinstalled from the store."
   - question: "How can I tell whether a Chrome extension is affected?"
     answer: "Open chrome://extensions, look for a warning on the extension card, check the Chrome Web Store listing and its last update, then test the feature you rely on. These checks show your practical status without guessing from the extension name."
   - question: "Does Manifest V3 make every extension use less memory?"
@@ -40,7 +40,7 @@ faq:
 
 ## Quick answer: what should Chrome users know about Manifest V3?
 
-**Manifest V3 is now the current Chrome extensions platform, but the transition is not the same as saying every older extension disappeared on one day.** Google’s official timeline says Manifest V2 was disabled for users in Chrome 138, while all remaining Manifest V2 extensions are scheduled to be removed from the Chrome Web Store on **August 31, 2026**. [1] If an extension matters to you, check its warning status at `chrome://extensions`, review its store listing and recent update, and test the feature you actually use.
+**Manifest V3 is now the current Chrome extensions platform, but the transition is not the same as saying every older extension disappeared on one day.** Google’s official timeline says Manifest V2 was disabled for users in Chrome 138, and all remaining Manifest V2 extensions were removed from the Chrome Web Store on **August 31, 2026**. [1] If an extension matters to you, check its warning status at `chrome://extensions`, review its store listing and recent update, and test the feature you actually use.
 
 This guide is for **Chrome users**, not extension developers. It explains the practical changes, the checks that are useful now, and what to do when an extension has no supported migration path. For developer implementation details, use Chrome’s [official migration documentation](https://developer.chrome.com/docs/extensions/develop/migrate). [2]
 
@@ -57,11 +57,17 @@ Manifest V3 is a platform update rather than a product rating. Chrome’s docume
 
 ![A service worker, packaged code, and declared rules connected to a Chrome user dashboard](/content/images/chrome-manifest-v3-migration-guide-what-users-need-to-know/chrome-manifest-v3-migration-guide-what-users-need-to-know-2.webp "Manifest V3 changes users can notice")
 
-## What the official timeline means in August 2026
+## What the official timeline means now
 
 The date matters because the transition is staged. Chrome’s official timeline states that Manifest V2 was disabled everywhere for users in Chrome 138 on July 24, 2025. It also states that remaining Manifest V2 extensions are removed from the Chrome Web Store on August 31, 2026. Extensions installed on Chrome 138 or earlier may remain installed but cannot receive updates and cannot be reinstalled from the store after removal. [1]
 
 That wording is more useful than a blanket claim that “all V2 extensions are already gone.” A user may encounter different situations depending on the Chrome version, whether the extension is already installed, enterprise policy, and whether the developer has shipped a Manifest V3 version. Use the official timeline for dates and the extension’s own listing for product-specific status.
+
+## If a favorite extension disappears from the store
+
+First distinguish the **original extension** from a new product with a similar name. Check the publisher’s official site and release notes, then verify permissions and features on the replacement’s listing. If the old extension can still export data, make a backup before removing it; avoid downloading a repackaged copy from an unfamiliar site or downgrading Chrome to preserve it.
+
+For a managed browser, ask your administrator about a supported replacement rather than changing policy yourself. A replacement may use a different filter engine or store data differently, so test one important task and check whether settings can be imported. Google’s [official timeline](https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline) distinguishes removal from the store from the behavior of older installed copies.
 
 ## How to check an extension in five minutes
 
@@ -122,7 +128,7 @@ Each one does a single job well, and together they remove the small frictions th
 Keep going with these hand-picked guides from the same series of topics:
 
 - [Manifest V3 and Chrome Adblockers: What Changed & What Still Works (2026)](/blog/manifest-v3-adblock-chrome-guide)
-- [>-](/blog/why-you-need-an-antivirus-extension-for-chrome)
+- [Do You Need an Antivirus Extension for Chrome?](/blog/why-you-need-an-antivirus-extension-for-chrome)
 - [What Is a Browser Extension? The Complete 2026 Guide](/blog/what-is-a-browser-extension-2026)
 - [Handling CORS in Chrome: What This Extension Does](/blog/extension-chrome-cors)
 ## Frequently Asked Questions
@@ -133,7 +139,7 @@ Manifest V3 is the current Chrome extensions platform. It changes background pag
 
 ### Q: Are all Manifest V2 extensions already removed from Chrome?
 
-Not yet as of August 28, 2026. Google says Manifest V2 was disabled for users in Chrome 138 and that all remaining Manifest V2 extensions are scheduled for removal from the Chrome Web Store on August 31, 2026.
+Google says all remaining Manifest V2 extensions were removed from the Chrome Web Store on August 31, 2026. Existing copies on Chrome 138 or earlier may still run but cannot be updated or reinstalled from the store.
 
 ### Q: How can I tell whether a Chrome extension is affected?
 

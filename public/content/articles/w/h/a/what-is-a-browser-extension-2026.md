@@ -27,7 +27,7 @@ author_image: /content/images/authors/james-mitchell.png
 views: 0
 read_time: 12
 created_at: '2026-09-07T09:00:00.000+00:00'
-updated_at: '2026-09-14T12:00:00.000+00:00'
+updated_at: '2026-12-11T20:26:25.453Z'
 description: "What is a browser extension? How extensions work, what permissions really mean, extension vs add-on vs plugin, and how to judge safety — the complete 2026 explainer."
 ---
 > 📌 **Article Type:** Comprehensive Guide | **Updated:** 2026
@@ -90,6 +90,12 @@ People use these words interchangeably, and in casual conversation that is fine.
 | Plugin | Native compiled code (Flash, Java, Silverlight) embedded in pages | NPAPI era | Dead — browsers removed plugin support 2015–2021 |
 
 The historical arc matters because it explains why extensions are safe*r* than what came before. Plugins were compiled binaries with near-total machine access, which is precisely why Flash exploits were the internet's favorite attack vector for a decade. Extensions replaced them with sandboxed, permission-gated, reviewable JavaScript — a real security improvement, though not an absolute one. When a modern article says "browser plugin," it almost always means extension; when a security advisory says "plugin," it is usually talking about the graveyard.
+
+## Choose the smallest tool that solves your problem
+
+Start with the browser’s built-in feature: bookmarks for a small reading list, the screenshot shortcut for an occasional capture, or the browser’s existing password controls if they meet your needs. An extension becomes more useful when it solves a repeated task those tools do not handle well. Install one candidate at a time, test it on a non-sensitive page, and remove it if the benefit is unclear.
+
+Before installing, compare the publisher, requested site access and privacy disclosure with the actual job. Access to all sites can be justified for some tools but gives them a broad capability; it is not proof of malicious behavior or a promise of safety. Google’s [extension permissions documentation](https://developer.chrome.com/docs/extensions/develop/concepts/activeTab) describes how temporary `activeTab` access differs from standing access to websites. Store review and popularity are useful signals, not guarantees.
 
 ## Installing and Managing Extensions Without the Mess
 
