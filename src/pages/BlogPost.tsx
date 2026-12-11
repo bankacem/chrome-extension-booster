@@ -211,22 +211,26 @@ const BlogPost = () => {
         matched = allArticles.find(a => a.slug === normalizedSlug || a.id === slug) || null;
       }
 
-      if (matched) {
-        const hreflangLanguages: ("en" | SupportedLocale)[] = ["en"];
-        const localizedAvailability = await Promise.all((['fr', 'es', 'pt', 'ar'] as const).map(async (locale) => {
-          try {
-            const response = await fetch(getLocalizedIndexPath(locale));
-            if (!response.ok) return null;
-            const localizedArticles = await response.json() as Partial<Article>[];
-            return localizedArticles.some((entry) => entry.slug === matched?.slug) ? locale : null;
-          } catch {
-            return null;
-          }
-        }));
-        for (const locale of localizedAvailability) {
-          if (locale) hreflangLanguages.push(locale);
+      // A translation can remain published after its English original was
+      // merged. Only advertise language versions that actually exist.
+      const hreflangLanguages: ("en" | SupportedLocale)[] = matched ? ["en"] : [];
+      const alternateSlug = matched?.slug || slug;
+      const localizedAvailability = await Promise.all((['fr', 'es', 'pt', 'ar'] as const).map(async (locale) => {
+        try {
+          const response = await fetch(getLocalizedIndexPath(locale));
+          if (!response.ok) return null;
+          const localizedArticles = await response.json() as Partial<Article>[];
+          return localizedArticles.some((entry) => entry.slug === alternateSlug) ? locale : null;
+        } catch {
+          return null;
         }
-        setAvailableHreflangLanguages([...new Set(hreflangLanguages)]);
+      }));
+      for (const locale of localizedAvailability) {
+        if (locale) hreflangLanguages.push(locale);
+      }
+      setAvailableHreflangLanguages([...new Set(hreflangLanguages)]);
+
+      if (matched) {
         if (!lang) setArticle(matched);
         const routePrefix = lang ? `/${lang}` : "";
         if (matched.slug !== slug) { window.history.replaceState(null, '', `${routePrefix}/blog/${matched.slug}`); }
