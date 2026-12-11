@@ -52,7 +52,17 @@ jobs:
         run: npm ci --legacy-peer-deps
 
       - name: Install Playwright browser
-        run: npx playwright install --with-deps chromium
+        run: |
+          set -o pipefail
+          if ! npx playwright install --with-deps chromium 2>&1 | tee /tmp/playwright-install.log; then
+            # Surface the failure even when a job's downloadable logs are unavailable.
+            while IFS= read -r line; do
+              line="${line//'%'/'%25'}"
+              line="${line//$'\r'/'%0D'}"
+              echo "::error::Playwright installation: $line"
+            done < <(tail -n 12 /tmp/playwright-install.log)
+            exit 1
+          fi
 
       - name: Lint
         run: npm run lint
