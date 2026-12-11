@@ -25,7 +25,7 @@ keywords:
 author: "Miccart Phen"
 published_at: 2026-08-23
 read_time: 7
-updated_at: '2026-09-23T13:56:58.000+00:00'
+updated_at: '2026-12-11T20:26:25.453Z'
 ---
 
 <img src="/content/images/chrome-extension-permissions-guide/featured.webp" alt="chrome-extension-permissions-guide" width="1200" height="630" loading="lazy" class="featured-image">
@@ -96,6 +96,12 @@ Typical workflow:
 - Choose On click for occasional tools, or On specific sites for domain‑bound tools.
 
 If a feature fails after tightening access, the extension may request the needed permission at runtime. You can grant it case by case.
+
+## Example: review a screenshot extension’s access
+
+Suppose you only need to capture the page when you click a button. Start by checking whether the extension explains why it needs automatic access to every site or can work with narrower access. Broader access may support a real feature, but a vague explanation is a reason to ask the publisher before granting it. Then open `chrome://extensions`, select **Details**, and use the available site-access options to limit access where possible; feature availability and labels can vary.
+
+For the technical distinction, Chrome says [`activeTab` access](https://developer.chrome.com/docs/extensions/develop/concepts/activeTab) is triggered by an explicit action, can continue during same-origin navigation, and is revoked on navigation to another origin or when the tab closes. It does not grant access to restricted pages such as `chrome://` pages. A missing install warning is not proof that an extension is harmless.
 
 ## A 60‑second pre‑install checklist
 

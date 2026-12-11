@@ -3073,7 +3073,7 @@
       "chrome extensions on safari"
     ],
     "canonicalPath": "/blog/safari-extensions-guide-2026",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "a1b2c3d4-prod-0006",
@@ -3112,9 +3112,9 @@
     "id": "0cb04045-de7a-502f-80b9-d6eed0603e74",
     "title": "Kiwi Browser Download & Install Guide (2026): Safe Sources, Setup, Extensions",
     "slug": "kiwi-browser-download-install-guide-2026",
-    "description": "Where to safely download Kiwi Browser in 2026 (GitHub only), step-by-step install, importing Chrome data, installing extensions, safety after archival, and the best alternatives.",
+    "description": "Kiwi Browser's official release source, installation risks, extension compatibility, data migration and maintained alternatives explained.",
     "meta_description": "Learn how to install the archived Kiwi Browser, use Chrome extensions on Android, assess security risks and consider current alternatives.",
-    "excerpt": "Kiwi Browser was archived in January 2025 and pulled from the Play Store, so the only safe download today is the official GitHub releases page. Step-by-step install, first-run setup, loading Chrome extensions, safety reality check, and the best 2026 alternatives.",
+    "excerpt": "Kiwi Browser was archived in January 2025. Learn about its official release source, security risks, extension compatibility, data migration and alternatives.",
     "published_at": "2026-09-07T11:00:00.000+00:00",
     "category": "Android & Mobile",
     "author": "James Mitchell",
@@ -3137,7 +3137,7 @@
       "kiwi browser alternatives 2026"
     ],
     "canonicalPath": "/blog/kiwi-browser-download-install-guide-2026",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "611c784c-3804-5724-b49d-a2d157b99e0c",
@@ -3168,7 +3168,7 @@
       "chrome remote desktop not connecting"
     ],
     "canonicalPath": "/blog/chrome-remote-desktop-extension-guide-2026",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "e36acc88-c973-5c71-9704-e27ffc5f030a",
@@ -3199,7 +3199,7 @@
       "are browser extensions safe"
     ],
     "canonicalPath": "/blog/what-is-a-browser-extension-2026",
-    "updated_at": "2026-09-14T12:00:00.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "fd3809bc-234c-5cdc-9b87-e7274a7e3dbf",
@@ -4999,7 +4999,7 @@
       "what is manifest v3"
     ],
     "canonicalPath": "/blog/chrome-manifest-v3-migration-guide-what-users-need-to-know",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "a1b2c3d4-remote-0003",
@@ -5030,7 +5030,7 @@
       "wfh chrome extensions"
     ],
     "canonicalPath": "/blog/best-chrome-extensions-for-remote-workers-2026",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "a1b2c3d4-sec-0002",
@@ -5182,7 +5182,7 @@
       "site access controls"
     ],
     "canonicalPath": "/blog/chrome-extension-permissions-guide",
-    "updated_at": "2026-09-23T13:56:58.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "77f85717-3324-4a51-ba1f-8a465bb80781",
@@ -5232,7 +5232,7 @@
       "chrome logger"
     ],
     "canonicalPath": "/blog/chrome-logger-debugging-guide",
-    "updated_at": "2026-09-23T13:54:38.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "63150bb5-4d8d-430a-8bf8-c3474e3f36f1",
@@ -5317,7 +5317,7 @@
       "chrome plugins java"
     ],
     "canonicalPath": "/blog/java-plugins-chrome-compatibility-guide",
-    "updated_at": "2026-09-23T14:07:53.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "02930aac-a163-4200-b830-fbe78682bb4e",
@@ -6118,7 +6118,7 @@
       "Windscribe extension vs VPN app"
     ],
     "canonicalPath": "/blog/vpn-article10-windscribe-review",
-    "updated_at": "2026-09-14T12:00:00.000+00:00"
+    "updated_at": "2026-12-11T20:26:25.453Z"
   },
   {
     "id": "vpn-article1-best-free-vpn-no-signup",
