@@ -19,6 +19,7 @@ import { getPartitionedPath, getLocalizedPartitionedPath, getLocalizedIndexPath,
 import { detectExtensionFromContent } from "@/lib/autoExtensionLinker";
 import { getExtensionBySlug, Extension } from "@/lib/extensionsData";
 import { getEditorialProfile } from "@/lib/editorialProfiles";
+import { selectRelatedArticles } from "@/lib/relatedArticles";
 import ReactMarkdown from "react-markdown";
 import { removeOpeningFeaturedImage } from "@/utils/articleImages";
 import rehypeRaw from "rehype-raw";
@@ -234,8 +235,7 @@ const BlogPost = () => {
         if (!lang) setArticle(matched);
         const routePrefix = lang ? `/${lang}` : "";
         if (matched.slug !== slug) { window.history.replaceState(null, '', `${routePrefix}/blog/${matched.slug}`); }
-        const related = allArticles.filter(a => a.category === matched?.category && a.id !== matched?.id).slice(0, 3);
-        setRelatedArticles(related);
+
       }
 
       const fetchSlug = matched ? matched.slug : slug;
@@ -313,6 +313,7 @@ const BlogPost = () => {
         slug: (matched?.slug || fetchSlug || slug || "").toString().trim().split(/\s+/)[0],
         content: processedContent,
       } as Article;
+      setRelatedArticles(!lang && matched ? selectRelatedArticles(matched, allArticles, content) : []);
       setArticle(fullArticle);
 
       const extSlug = (frontmatter as Record<string, unknown>).related_extension_slug as string | undefined;
@@ -546,6 +547,21 @@ const BlogPost = () => {
             </ReactMarkdown>
           </div>
         </article>
+        {relatedArticles.length > 0 && (
+          <section aria-labelledby="related-reading-heading" className="container mx-auto mt-12 max-w-4xl border-t border-border px-4 pt-8">
+            <h2 id="related-reading-heading" className="text-2xl font-bold tracking-tight">Related reading</h2>
+            <p className="mt-2 text-muted-foreground">Explore more guides on this topic.</p>
+            <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {relatedArticles.map((item) => (
+                <li key={item.slug}>
+                  <Link to={`/blog/${item.slug}`} className="block h-full rounded-xl border border-border bg-card p-5 font-medium transition-colors hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                    {item.title} <span aria-hidden="true">→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </main>
       <Footer />
     </div>

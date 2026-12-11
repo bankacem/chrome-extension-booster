@@ -91,6 +91,9 @@ jobs:
           VERCEL: "1"
         run: npm run build
 
+      - name: Related article regression tests
+        run: npx tsx --test tests/related-articles.test.ts
+
       - name: Performance budgets
         run: npm run test:performance
 
