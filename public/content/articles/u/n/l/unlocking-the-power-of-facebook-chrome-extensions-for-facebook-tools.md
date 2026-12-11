@@ -52,7 +52,7 @@ So, why should you use a **Chrome extension for Facebook tools**? Here are some 
 Now that we've explored the benefits of using a **Chrome extension for Facebook tools**, let's take a look at some of the top extensions available:
 
 - [Quick Screenshot Lite](/extension/quick-screenshot-lite): A lightweight extension that allows you to capture screenshots of your Facebook pages and posts.
-- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): An extension that [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes, reducing eye strain and improving your Facebook experience.
+- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): An extension that [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes, reducing eye strain and improving your Facebook experience.
 - [Redirect Shield](/extension/redirect-shield): A security extension that protects you from malicious redirects and phishing attacks on Facebook.
 
 ## Key Features to Look for in a Chrome Extension for Facebook Tools

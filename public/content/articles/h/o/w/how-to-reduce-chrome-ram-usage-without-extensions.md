@@ -74,7 +74,7 @@ Resetting Chrome settings to their default values can help reduce memory usage b
 
 ## Alternative Solutions: Using Chrome Extensions to Reduce RAM Usage
 
-While this article focuses on **how to reduce Chrome RAM usage without extensions**, it's worth mentioning that some Chrome extensions can help optimize memory usage. For example, our [ProTab Suspender](/extension/protab-suspender) extension can [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs to reduce memory usage. Additionally, our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension can help you capture screenshots without consuming excessive memory.
+While this article focuses on **how to reduce Chrome RAM usage without extensions**, it's worth mentioning that some Chrome extensions can help optimize memory usage. For example, our [ProTab Suspender](/extension/protab-suspender) extension can [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs to reduce memory usage. Additionally, our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension can help you capture screenshots without consuming excessive memory.
 
 ## Conclusion
 

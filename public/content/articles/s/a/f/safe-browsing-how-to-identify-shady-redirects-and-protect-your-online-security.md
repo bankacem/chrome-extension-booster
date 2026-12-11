@@ -79,7 +79,7 @@ One effective way to protect yourself from **shady redirects** is by using the [
 
 With the [Redirect Shield](/extension/redirect-shield) extension, you can:
 
-- Block unwanted redirects: [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") block redirects to known malicious websites.
+- Block unwanted redirects: [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") block redirects to known malicious websites.
 - Protect yourself from phishing: Prevent phishing attempts by blocking redirects to fake websites.
 - Enhance your browsing experience: Enjoy a faster and more secure browsing experience with fewer interruptions.
 

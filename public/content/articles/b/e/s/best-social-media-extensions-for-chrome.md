@@ -85,7 +85,7 @@ Maximizing your productivity is essential for any social media strategy. With th
 - RescueTime: A time management tool that provides you with insights into your productivity and time spent on tasks.
 - StayFocusd: A productivity extension that helps you stay focused and avoid distractions.
 
-In addition to these tools, you can also use our [ProTab Suspender](/extension/protab-suspender) extension to [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs, freeing up memory and reducing distractions.
+In addition to these tools, you can also use our [ProTab Suspender](/extension/protab-suspender) extension to [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs, freeing up memory and reducing distractions.
 
 ## Comparison Table: Best Social Media Chrome Extensions
 

@@ -43,7 +43,7 @@ LinkedIn Chrome extensions are small software programs that can be installed in 
 
 So, what are the best LinkedIn Chrome extensions? Here are some of our top picks:
 
-- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): This extension [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes, reducing eye strain and improving your overall browsing experience.
+- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): This extension [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes, reducing eye strain and improving your overall browsing experience.
 - [Quick Screenshot Lite](/extension/quick-screenshot-lite): This extension allows you to capture full-page or visible area screenshots instantly, making it easy to share information and collaborate with others.
 - [Redirect Shield](/extension/redirect-shield): This extension stops automatic redirects and protects you from malicious chains, keeping your browsing experience safe and secure.
 - [ProTab Suspender](/extension/protab-suspender): This extension automatically suspends inactive tabs to save memory, reducing the strain on your computer and improving performance.

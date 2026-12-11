@@ -61,7 +61,7 @@ Another important aspect of clean browsing is protecting yourself from malicious
 
 ### Cookie Banner Blocker
 
-Cookie banners can be a nuisance, especially if you're trying to maintain a clean browsing experience. Our [Cookie Banner Blocker](/extension/cookie-banner-blocker) extension can help you [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") dismiss cookie consent banners, giving you a more streamlined browsing experience. With this extension, you can focus on the content that matters, without unnecessary interruptions.
+Cookie banners can be a nuisance, especially if you're trying to maintain a clean browsing experience. Our [Cookie Banner Blocker](/extension/cookie-banner-blocker) extension can help you [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") dismiss cookie consent banners, giving you a more streamlined browsing experience. With this extension, you can focus on the content that matters, without unnecessary interruptions.
 
 ## Additional Tips for a Clean Browsing Experience
 

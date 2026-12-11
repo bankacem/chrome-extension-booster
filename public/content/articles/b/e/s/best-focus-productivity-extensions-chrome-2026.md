@@ -109,7 +109,7 @@ One more warning that applies to all four: there are copycat extensions with sim
 
 If the four above do not fit, the two alternatives I would look at first are Freedom and Cold Turkey. Freedom is the cross-device pick: its Chrome extension has only about 50,000 users and a 3.3-star rating, because on Mac and Windows it is just a companion to the desktop app, but the service claims more than 3 million users overall and it is the only tool here that blocks apps, websites and the whole internet across Mac, Windows, iOS, Android and Chrome from one session, with a Locked Mode. Pricing is confirmed on its own page: a free tier for sessions up to 2 hours, Premium at $3.33 a month billed yearly or $8.99 monthly, and a Forever plan at $99.50. Cold Turkey is the hardest-to-bypass pick: a desktop app for Windows and macOS with a Chrome extension companion, about 200,000 Chrome users, and a Pro plan around $39 as a one-time purchase. Its blocks are notoriously difficult to circumvent once active, unlike any pure extension.
 
-My guide to the [best Chrome extensions for productivity](/blog/best-chrome-extensions-for-productivity) covers the wider set of tools that make a workday run — useful if you want to build out the rest of your setup beyond the blocker.
+My guide to the [best Chrome extensions for productivity](/blog/supercharge-your-workflow-the-ultimate-productivity-chrome-extensions-guide) covers the wider set of tools that make a workday run — useful if you want to build out the rest of your setup beyond the blocker.
 
 ## Companion Extensions That Complete Your Setup
 

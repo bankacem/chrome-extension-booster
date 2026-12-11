@@ -38,7 +38,7 @@ Keeping your Google Chrome browser up to date is essential to ensure you have th
 
 ## Tip 2: Disable Unnecessary Extensions
 
-Extensions can slow down your browser, especially if you have too many installed. To **speed up Google Chrome 2026**, disable any extensions you don't use regularly. You can do this by typing "chrome://extensions/" in the address bar and toggling off the extensions you don't need. Consider using our [ProTab Suspender](/extension/protab-suspender) extension to [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs and free up system resources.
+Extensions can slow down your browser, especially if you have too many installed. To **speed up Google Chrome 2026**, disable any extensions you don't use regularly. You can do this by typing "chrome://extensions/" in the address bar and toggling off the extensions you don't need. Consider using our [ProTab Suspender](/extension/protab-suspender) extension to [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs and free up system resources.
 
 ## Tip 3: Use a Faster DNS Service
 

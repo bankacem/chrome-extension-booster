@@ -63,7 +63,7 @@ Using the **best screen recorder for developers** can have numerous benefits, in
 
 In addition to traditional screen recorders, there are several Chrome extensions that can enhance your productivity and screen recording experience. Some notable extensions include:
 
-- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes, reducing eye strain and improving focus.
+- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes, reducing eye strain and improving focus.
 - [Redirect Shield](/extension/redirect-shield): Stops automatic redirects and protects you from malicious chains, ensuring a [safe browsing](/blog/why-your-browser-keeps-redirecting-and-how-to-fix-it-cybersecurity-safe-browsing-privacy-anti-adware-9 "Why your browser keeps redirecting and how to fix it: Cybersecurity, Safe Browsing, Privacy, Anti-Adware") experience.
 - [ProTab Suspender](/extension/protab-suspender): Automatically suspends inactive tabs, saving memory and reducing clutter.
 

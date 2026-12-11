@@ -97,7 +97,7 @@ In uBlock Origin, click the extension icon while on the site and press the large
 
 Review the trusted list occasionally — `chrome://extensions` → each extension's details shows its site permissions. Trusted sites accumulate quietly, and a whitelist entry granted for a one-time download in March has a way of still being there in September.
 
-If pop-ups are one symptom of a broader mess — redirects, notification spam, junk toolbars — the [Chrome popup blocker master guide](/blog/chrome-popup-blocker-master-guide) maps the full cleanup, and our updated [best free popup blocker for Chrome 2026](/blog/best-free-popup-blocker-for-chrome-2026) rankings cover the current extension field.
+If pop-ups are one symptom of a broader mess — redirects, notification spam, junk toolbars — the [Chrome popup blocker master guide](/blog/best-free-popup-blocker-for-chrome-2026) maps the full cleanup, and our updated [best free popup blocker for Chrome 2026](/blog/best-free-popup-blocker-for-chrome-2026) rankings cover the current extension field.
 
 ## Comparison Table
 

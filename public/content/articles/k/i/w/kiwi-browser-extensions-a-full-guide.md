@@ -76,7 +76,7 @@ Once you've installed an extension, you can manage it from the extensions menu. 
 With so many Kiwi Browser extensions available, it can be difficult to know which ones to choose. Here are some of the best extensions available:
 
 - [Quick Screenshot Lite](/extension/quick-screenshot-lite): A simple extension for capturing screenshots of web pages
-- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): An extension that [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between light and dark modes
+- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): An extension that [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between light and dark modes
 - [Redirect Shield](/extension/redirect-shield): An extension that blocks automatic redirects and protects against malicious chains
 - [ProTab Suspender](/extension/protab-suspender): An extension that automatically suspends inactive tabs to save memory
 - [Light Popup Blocker](/extension/light-popup-blocker): An extension that blocks annoying popups and intrusive ads

@@ -80,7 +80,7 @@ There are many YouTube audio downloader Chrome extensions available, each with i
 
 ## Related Extensions
 
-If you're looking for other extensions to enhance your browsing experience, be sure to check out our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension, which allows you to capture full page or visible area screenshots instantly. You can also try our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension, which [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes. For more information on how to use these extensions, be sure to check out our blog posts on [enabling night mode on LinkedIn](/blog/enable-night-mode-on-linkedin-for-eye-protection-1) and [using screenshot tools in Chrome](/blog/screenshot-tool-chrome-2025-8).
+If you're looking for other extensions to enhance your browsing experience, be sure to check out our [Quick Screenshot Lite](/extension/quick-screenshot-lite) extension, which allows you to capture full page or visible area screenshots instantly. You can also try our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension, which [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes. For more information on how to use these extensions, be sure to check out our blog posts on [enabling night mode on LinkedIn](/blog/enable-night-mode-on-linkedin-for-eye-protection-1) and [using screenshot tools in Chrome](/blog/screenshot-tool-chrome-2025-8).
 
 ## Table of Contents
 

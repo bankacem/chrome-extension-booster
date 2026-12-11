@@ -23,7 +23,7 @@ description: "Are you tired of annoying pop-ups and intrusive ads disrupting you
 ---
 <img src="/content/images/chrome-pop-up-blocker/featured.webp" alt="chrome-pop-up-blocker" width="1200" height="630" loading="lazy" class="featured-image">
 
-Are you tired of intrusive pop-ups disrupting your browsing experience? A reliable chrome [pop up blocker can transform](/blog/pop-up-blocker-for-chrome-partial) your time online by eliminating distractions and enhancing security. [In this comprehensive guide](/blog/why-light-popup-blocker-is-better-than-heavy-adblockers-6), I'll walk through how the most popular blockers differ [with various blockers to help](/blog/cookie-consent-blocker-chrome) you find the best fit for your needs. Whether you're concerned about privacy, performance, or simply want a cleaner browsing experience, you'll get practical advice based on how these tools actually work.
+Are you tired of intrusive pop-ups disrupting your browsing experience? A reliable chrome [pop up blocker can transform](/blog/best-free-popup-blocker-for-chrome-2026) your time online by eliminating distractions and enhancing security. [In this comprehensive guide](/blog/why-light-popup-blocker-is-better-than-heavy-adblockers-6), I'll walk through how the most popular blockers differ [with various blockers to help](/blog/cookie-consent-blocker-chrome) you find the best fit for your needs. Whether you're concerned about privacy, performance, or simply want a cleaner browsing experience, you'll get practical advice based on how these tools actually work.
 
 ## Table of Contents
 - [What is a Chrome Pop Up Blocker and How It Works](#what-is-chrome-popup-blocker)
@@ -184,7 +184,7 @@ After installation, take these steps to optimize your blocker:
 3. **Create Whitelist**: Add frequently visited sites where pop-ups are necessary (like banking or web apps).
 4. **Test the Blocker**: Visit several known ad-heavy sites to verify the blocker works as expected.
 
-For detailed guidance on specific extensions, our guide on [a free pop-up blocker extension for Chrome](/blog/pop-up-blocker-for-chrome-partial) provides step-by-step instructions tailored to different solutions.
+For detailed guidance on specific extensions, our guide on [a free pop-up blocker extension for Chrome](/blog/best-free-popup-blocker-for-chrome-2026) provides step-by-step instructions tailored to different solutions.
 
 ### Dealing with Cookie Consent Banners
 
@@ -263,7 +263,7 @@ Some blockers may cause problems with certain websites:
 3. **Browser Updates**: Ensure both Chrome and the extension are updated.
 4. **Alternative Solutions**: For persistent issues, try different blockers.
 
-For more detailed troubleshooting, our guide on [free pop up blocker for Chrome](/blog/pop-up-blocker-for-chrome-partial) addresses specific issues with popular solutions.
+For more detailed troubleshooting, our guide on [free pop up blocker for Chrome](/blog/best-free-popup-blocker-for-chrome-2026) addresses specific issues with popular solutions.
 
 ## Pro Tips and Key Takeaways {#pro-tips}
 

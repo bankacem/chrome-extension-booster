@@ -63,7 +63,7 @@ Extensions help because they restore the stopping points the interface removes. 
 ## Top YouTube Productivity Extensions
 So, what are the top YouTube productivity extensions available? Here are some of our favorites:
 
-- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): [Automatically](/blog/pop-up-blocker-for-chrome-partial) switches between dark and light modes to reduce eye strain and improve your viewing experience.
+- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): [Automatically](/blog/best-free-popup-blocker-for-chrome-2026) switches between dark and light modes to reduce eye strain and improve your viewing experience.
 
  - [Quick Screenshot Lite](/extension/quick-screenshot-lite): Captures full-page or visible area screenshots instantly, making it easy to save and share important information.
 

@@ -42,7 +42,7 @@ Before we dive into the extensions, it's essential to understand that **Chrome e
 
 Here are some of the top **Chrome extensions for slow computers** that can help boost your browsing performance:
 
-- [ProTab Suspender](/extension/protab-suspender): [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspends inactive tabs to save memory and reduce CPU usage.
+- [ProTab Suspender](/extension/protab-suspender): [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspends inactive tabs to save memory and reduce CPU usage.
 - [Redirect Shield](/extension/redirect-shield): Blocks automatic redirects and protects from malicious chains, helping to reduce memory usage and improve browsing speed.
 - [Light Popup Blocker](/extension/light-popup-blocker): Blocks annoying popups and intrusive ads, helping to reduce memory usage and improve browsing speed.
 - [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): Automatically switches between dark and light modes, helping to reduce eye strain and improve browsing comfort.

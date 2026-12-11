@@ -49,7 +49,7 @@ If you've ever settled in for a movie night or binge-watching session only to be
 - [Pro Tips and Key Takeaways](#pro-tips)
 - [Frequently Asked Questions](#faq)
 - [Final Verdict](#final-verdict)
-- [How Pop-up Blockers Work for Streaming Sites](/blog/pop-up-blocker-for-chrome-partial)
+- [How Pop-up Blockers Work for Streaming Sites](/blog/best-free-popup-blocker-for-chrome-2026)
 
 
 
@@ -71,7 +71,7 @@ Beyond the viewing experience itself, pop-ups on streaming sites often carry sig
 - Cryptocurrency mining scripts that hijack browser resources
 - Browser hijackers that redirect search results
 
-These security concerns are particularly acute on streaming sites, which often have less stringent content moderation than mainstream platforms. As noted in [Google's security documentation](/blog/pop-up-blocker-for-chrome-partial), malicious pop-ups are one of the most common vectors for malware distribution, with streaming sites being a particularly problematic category.
+These security concerns are particularly acute on streaming sites, which often have less stringent content moderation than mainstream platforms. As noted in [Google's security documentation](/blog/best-free-popup-blocker-for-chrome-2026), malicious pop-ups are one of the most common vectors for malware distribution, with streaming sites being a particularly problematic category.
 
 ## How Pop-up Blockers Work for Streaming Sites {#how-blockers-work}
 

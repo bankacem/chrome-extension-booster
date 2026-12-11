@@ -178,7 +178,7 @@ Grade every option on all five rows before committing — a tool that fails even
 
 These guides from our library cover adjacent ground — pick the one that matches your next step:
 
-- [Free Pop Up Blocker for Google Chrome: What Works in 2026](/blog/pop-up-blocker-for-chrome-partial)
+- [Free Pop Up Blocker for Google Chrome: What Works in 2026](/blog/best-free-popup-blocker-for-chrome-2026)
 - [>-](/blog/chrome-extensions-on-android-2026-guide)
 - [Chrome Extensions on Android: Complete Guide for 2026](/blog/chrome-extensions-android-guide)
 ## FAQ

@@ -152,7 +152,7 @@ Every extension you install is a potential data access point. Privacy extensions
 
 ### uBlock Origin
 
-uBlock Origin remains the most efficient ad and content blocker available. It uses filter lists — EasyList, EasyPrivacy, and dozens of specialized lists — to block ads, trackers, malware domains, and annoyances before they load. It's dramatically lighter on resources than competitors like Adblock Plus. For standard Chrome users on Manifest V3, [uBlock Origin Lite](/blog/pop-up-blocker-for-chrome-partial) uses the declarativeNetRequest API and delivers strong blocking performance within the new permission model. For Chromium-based browsers that still support Manifest V2, the full uBlock Origin remains the gold standard.
+uBlock Origin remains the most efficient ad and content blocker available. It uses filter lists — EasyList, EasyPrivacy, and dozens of specialized lists — to block ads, trackers, malware domains, and annoyances before they load. It's dramatically lighter on resources than competitors like Adblock Plus. For standard Chrome users on Manifest V3, [uBlock Origin Lite](/blog/best-free-popup-blocker-for-chrome-2026) uses the declarativeNetRequest API and delivers strong blocking performance within the new permission model. For Chromium-based browsers that still support Manifest V2, the full uBlock Origin remains the gold standard.
 
 ### Privacy Badger
 

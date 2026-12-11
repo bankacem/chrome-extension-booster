@@ -78,7 +78,7 @@ By following these tips and precautions, you can minimize the risks associated w
 
 ## Related Extensions
 
-If you're looking for ways to enhance your browsing experience, you might want to check out some of our related extensions, such as [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher), which [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes, or [Redirect Shield](/extension/redirect-shield), which stops automatic redirects and protects you from malicious chains.
+If you're looking for ways to enhance your browsing experience, you might want to check out some of our related extensions, such as [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher), which [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switches between dark and light modes, or [Redirect Shield](/extension/redirect-shield), which stops automatic redirects and protects you from malicious chains.
 
 ## FAQ
 

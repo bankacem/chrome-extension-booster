@@ -33,7 +33,7 @@ There are actually two different problems hiding behind "disable Chrome notifica
 
 ## Blocking the Permission Prompt vs. Disabling Active Notifications
 
-If a site is currently asking you "Allow notifications?" and you just want that popup gone, [that's a permission-prompt problem covered separately](/blog/pop-up-blocker-for-chrome-partial) — Chrome's site settings let you block prompts globally or per-site before you ever say yes.
+If a site is currently asking you "Allow notifications?" and you just want that popup gone, [that's a permission-prompt problem covered separately](/blog/best-free-popup-blocker-for-chrome-2026) — Chrome's site settings let you block prompts globally or per-site before you ever say yes.
 
 If sites are already sending you notifications and you want to turn them off, that's a different, more common scenario covered in this guide: reviewing what you've already approved and disabling it, rather than preventing future prompts.
 

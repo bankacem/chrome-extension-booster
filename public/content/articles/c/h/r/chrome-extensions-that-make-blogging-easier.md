@@ -43,7 +43,7 @@ Chrome extensions for bloggers are designed to cater to the specific needs of bl
 
 Productivity is crucial for bloggers, as it enables them to manage their time effectively, prioritize tasks, and meet deadlines. There are several Chrome extensions for bloggers that can help boost productivity, including:
 
-- [ProTab Suspender](/extension/protab-suspender): This extension helps to save memory by [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspending inactive tabs, reducing the load on your computer and minimizing distractions.
+- [ProTab Suspender](/extension/protab-suspender): This extension helps to save memory by [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspending inactive tabs, reducing the load on your computer and minimizing distractions.
 - [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): This extension allows you to automatically switch between dark and light modes, reducing eye strain and improving your overall browsing experience.
 - [Quick Screenshot Lite](/extension/quick-screenshot-lite): This extension enables you to capture full-page or visible area screenshots instantly, making it easier to share content, create tutorials, or document your progress.
 

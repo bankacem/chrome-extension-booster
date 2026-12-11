@@ -63,7 +63,7 @@ Media saver extensions often come with a range of features that make it easy to 
 
 In addition to these features, some media saver extensions also offer advanced features, such as:
 
-- Media detection: [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") detects media files on a webpage and allows users to download them
+- Media detection: [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") detects media files on a webpage and allows users to download them
 - Link detection: automatically detects links to media files on a webpage and allows users to download them
 - Download scheduling: allows users to schedule downloads for later
 

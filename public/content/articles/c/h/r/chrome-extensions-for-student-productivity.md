@@ -45,7 +45,7 @@ One of the most popular Chrome extensions for students is the [Quick Screenshot 
 
 Here are some of the top Chrome extensions for students' productivity:
 
-- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes to reduce eye strain and improve focus.
+- [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher): [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes to reduce eye strain and improve focus.
 - [Redirect Shield](/extension/redirect-shield): Block automatic redirects and protect yourself from malicious chains, ensuring a [safe browsing](/blog/why-your-browser-keeps-redirecting-and-how-to-fix-it-cybersecurity-safe-browsing-privacy-anti-adware-9 "Why your browser keeps redirecting and how to fix it: Cybersecurity, Safe Browsing, Privacy, Anti-Adware") experience.
 - [ProTab Suspender](/extension/protab-suspender): Suspend inactive tabs to save memory and reduce clutter, helping you stay focused on your work.
 - [Light Popup Blocker](/extension/light-popup-blocker): Block annoying popups and intrusive ads, minimizing distractions and promoting a more productive browsing experience.

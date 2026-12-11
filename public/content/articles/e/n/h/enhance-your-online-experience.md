@@ -45,7 +45,7 @@ Chrome extensions are small software programs that can be installed directly int
 
 Productivity is a crucial aspect of browsing, and **Chrome extensions to improve browsing experience** can help users stay focused and efficient. Some of the top productivity extensions include:
 
-- [ProTab Suspender](/extension/protab-suspender): [Automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspends inactive tabs to save memory and reduce clutter.
+- [ProTab Suspender](/extension/protab-suspender): [Automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspends inactive tabs to save memory and reduce clutter.
 - [Formula Builder Pro](/extension/formula-builder-pro): Enables users to build and calculate complex formulas directly in their browser.
 - [Offline Reader Pro](/extension/offline-reader-pro): Allows users to save web pages for offline reading, perfect for research or studying.
 

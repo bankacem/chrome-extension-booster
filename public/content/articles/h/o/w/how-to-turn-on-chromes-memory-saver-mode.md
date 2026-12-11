@@ -28,7 +28,7 @@ description: "Are you tired of Chrome consuming excessive memory, slowing down y
 
 Forty open tabs will bring most laptops to their knees. **Chrome's Memory Saver mode** fixes that the boring, effective way: it puts tabs you haven't looked at in a while to sleep, freeing their RAM until you click back. This guide shows how to turn it on, which sites to exempt, and which extensions pair well with it.
 
-Here's the mechanics: an inactive tab gets suspended, its memory released, and when you return it reloads from cache in about a second. The payoff is biggest for tab hoarders — our [performance guide](/blog/unlocking-peak-performance-browser-optimization-extensions "Unlocking Peak Performance: The Ultimate Guide to Browser Optimization Extensions") has the numbers — and it also stops background tabs from [auto-playing video](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") you never asked for.
+Here's the mechanics: an inactive tab gets suspended, its memory released, and when you return it reloads from cache in about a second. The payoff is biggest for tab hoarders — our [performance guide](/blog/unlocking-peak-performance-browser-optimization-extensions "Unlocking Peak Performance: The Ultimate Guide to Browser Optimization Extensions") has the numbers — and it also stops background tabs from [auto-playing video](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") you never asked for.
 
 ## What is Chrome Memory Saver Mode?
 

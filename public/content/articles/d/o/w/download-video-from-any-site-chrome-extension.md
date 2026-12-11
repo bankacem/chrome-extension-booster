@@ -74,7 +74,7 @@ When using a **download video from any site Chrome extension**, keep the followi
 - Use a reputable and trustworthy extension to avoid malware or viruses.
 - Keep your browser and extension up-to-date to ensure compatibility and security.
 
-Additionally, consider using our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension to [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes, reducing eye strain and improving your browsing experience.
+Additionally, consider using our [Auto Dark Mode Switcher](/extension/auto-dark-mode-switcher) extension to [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") switch between dark and light modes, reducing eye strain and improving your browsing experience.
 
 ## Comparison Table
 

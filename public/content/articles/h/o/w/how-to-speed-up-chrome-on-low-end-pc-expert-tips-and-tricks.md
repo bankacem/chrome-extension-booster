@@ -64,7 +64,7 @@ Extensions can significantly impact Chrome's performance, especially on low-end 
 - Use lightweight extensions instead of resource-intensive ones
 - Disable extensions that are not in use to reduce CPU usage
 
-Our [ProTab Suspender](/extension/protab-suspender) extension can help you [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs to save memory and improve Chrome's performance.
+Our [ProTab Suspender](/extension/protab-suspender) extension can help you [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspend inactive tabs to save memory and improve Chrome's performance.
 
 ## System Optimizations for a Speedier Chrome
 

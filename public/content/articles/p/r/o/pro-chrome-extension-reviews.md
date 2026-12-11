@@ -164,7 +164,7 @@ Remote work runs on Loom. But have you hit the dreaded 5-minute limit mid-explan
 - Free tier's 25-video cap fills up fast
 - No native editing beyond trimming
 
-**Verdict:** Justified if you record more than 5 videos per week or need [automated](/blog/pop-up-blocker-for-chrome-partial) transcription. Occasional users can work around the free limits.
+**Verdict:** Justified if you record more than 5 videos per week or need [automated](/blog/best-free-popup-blocker-for-chrome-2026) transcription. Occasional users can work around the free limits.
 
 ### Grammarly Premium: Beyond Spellcheck
 

@@ -109,7 +109,7 @@ The third thing is the Microsoft gap. There is no official Microsoft To Do exten
 
 If the four above do not fit, the two alternatives I would look at first are Notion Web Clipper and ClickUp. Notion Web Clipper has more than a million Chrome users and turns any page into a Notion page, which makes it the best capture tool if your task system lives in Notion — but Notion is a workspace, not a to-do list, and it is overkill if you just want to remember to buy milk. ClickUp is a full project-management platform with a Chrome extension that adds tasks from any page, and its free tier is generous, but it is built for teams and its interface is heavier than any tool here. Both are worth a look if your needs are bigger than a personal list.
 
-My guide to the [best Chrome extensions for productivity](/blog/best-chrome-extensions-for-productivity) covers the wider set of tools that make a workday run — useful if you want to build out the rest of your setup beyond the task list.
+My guide to the [best Chrome extensions for productivity](/blog/supercharge-your-workflow-the-ultimate-productivity-chrome-extensions-guide) covers the wider set of tools that make a workday run — useful if you want to build out the rest of your setup beyond the task list.
 
 ## Companion Extensions That Complete Your Setup
 

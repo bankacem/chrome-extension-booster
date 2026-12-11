@@ -65,7 +65,7 @@ So, what are the **best Chrome tools for productivity**? Here are some of our to
 
 One of the biggest productivity killers is having too many tabs and windows open at once. This can lead to clutter, distractions, and a significant decrease in performance. That's why it's essential to have the right tools to manage your tabs and windows.
 
-Our [ProTab Suspender](/extension/protab-suspender) extension is designed to help you manage your tabs and windows more efficiently. By [automatically](/blog/pop-up-blocker-for-chrome-partial "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspending inactive tabs, you can free up memory and reduce clutter, making it easier to focus on the tasks at hand.
+Our [ProTab Suspender](/extension/protab-suspender) extension is designed to help you manage your tabs and windows more efficiently. By [automatically](/blog/best-free-popup-blocker-for-chrome-2026 "Stop Video Popups from Playing Automatically: A Comprehensive Guide") suspending inactive tabs, you can free up memory and reduce clutter, making it easier to focus on the tasks at hand.
 
 ### Staying Focused and Organized
 

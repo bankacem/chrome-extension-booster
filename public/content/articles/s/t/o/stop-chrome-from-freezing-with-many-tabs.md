@@ -62,7 +62,7 @@ Now that you understand the reasons behind **Chrome freezing with many tabs**, l
 In addition to the above tips, you can also optimize your Chrome settings to **stop Chrome from freezing with many tabs**. Some of the key settings to adjust include:
 
 - Enabling hardware acceleration to improve performance.
-- Disabling unnecessary features, such as animations and [notifications](/blog/pop-up-blocker-for-chrome-partial "Block Newsletter Popups and ").
+- Disabling unnecessary features, such as animations and [notifications](/blog/best-free-popup-blocker-for-chrome-2026 "Block Newsletter Popups and ").
 - Adjusting the cache size to optimize memory usage.
 
 ## Optimizing Chrome Performance
