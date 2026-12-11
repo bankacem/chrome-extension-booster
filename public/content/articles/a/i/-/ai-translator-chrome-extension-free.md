@@ -10,7 +10,7 @@ title: >-
   AI Translator Chrome Extension Free: The Complete 2026 Guide to Breaking
   Language Barriers
 author: "James Mitchell"
-meta_description: "AI Translator Chrome Extension Free: The Complete 2026 Guide to Breaking Language Barriers — AI Translator Chrome Extension Free: The Complete 2026 Guide to..."
+meta_description: "Compare free AI translation extensions for Chrome and learn how to translate web pages, review results and protect private text."
 description: >-
   AI Translator Chrome Extension Free: The Complete 2026 Guide to Breaking
   Language Barriers

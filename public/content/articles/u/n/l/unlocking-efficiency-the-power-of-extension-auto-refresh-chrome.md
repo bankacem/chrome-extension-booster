@@ -9,7 +9,7 @@ category: "Productivity & Tools"
 tags: []
 keywords:
   - extension auto refresh chrome
-meta_description: "Unlocking Efficiency: The Power of Extension Auto Refresh Chrome — Are you tired of manually refreshing your browser tabs to stay updated with the latest inf..."
+meta_description: "Learn how Chrome auto-refresh extensions update tabs, how to configure refresh intervals and what to consider before installing."
 status: published
 published_at: '2026-05-05T06:15:00.418+00:00'
 scheduled_at: '2026-05-05T06:15:00+00:00'
