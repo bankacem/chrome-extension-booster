@@ -40,6 +40,7 @@ interface IndexArticle {
   id: string;
   slug: string;
   title: string;
+  seo_title?: string;
   meta_description?: string;
   excerpt?: string;
   description?: string;
@@ -333,14 +334,14 @@ async function main() {
     // can carry a stale copy from initial import (see BlogPost.tsx for the
     // same precedence fix on the client-render path).
     const fullTitle: string = String(a.title || frontmatter.title || slug).replace(/\s+/g, " ").trim();
-    const seoTitle: string = String(frontmatter.seo_title || fullTitle).replace(/\s+/g, " ").trim();
+    const seoTitle: string = String(a.seo_title || frontmatter.seo_title || fullTitle).replace(/\s+/g, " ").trim();
     const description: string = String(
-      frontmatter.meta_description || a.meta_description || frontmatter.excerpt || a.excerpt || a.description || ""
+      a.meta_description || frontmatter.meta_description || a.excerpt || frontmatter.excerpt || a.description || ""
     ).replace(/\s+/g, " ").trim();
-    const ogImage = absoluteImage(frontmatter.featured_image || a.featured_image);
-    const publishedTime = frontmatter.published_at || a.published_at;
-    const modifiedTime = frontmatter.updated_at || a.updated_at || publishedTime;
-    const editorialProfile = getEditorialProfile(String(frontmatter.author || a.author || ""));
+    const ogImage = absoluteImage(a.featured_image || frontmatter.featured_image);
+    const publishedTime = a.published_at || frontmatter.published_at;
+    const modifiedTime = a.updated_at || frontmatter.updated_at || publishedTime;
+    const editorialProfile = getEditorialProfile(String(a.author || frontmatter.author || ""));
 
     const canonicalPath = typeof a.canonicalPath === "string" && a.canonicalPath.startsWith("/blog/")
       ? a.canonicalPath

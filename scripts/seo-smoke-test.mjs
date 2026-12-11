@@ -90,7 +90,14 @@ for (const lang of ["fr", "es", "pt", "ar"]) {
     const html = htmlFor(url);
     assert(/<h1\b/i.test(html), `${url} has no prerendered H1`);
     seoAssertions(html, url);
-    assert(/hreflang="en"/i.test(html) && new RegExp(`hreflang="${lang}"`, "i").test(html), `${url} is missing reciprocal hreflang`);
+    assert(new RegExp(`hreflang="${lang}"`, "i").test(html), `${url} is missing its self hreflang`);
+    const hasEnglish = articles.some((entry) => (entry.slug || entry.id) === slug);
+    assert(/hreflang="en"/i.test(html) === hasEnglish, `${url} must only link to an existing English article`);
+    for (const otherLang of ["fr", "es", "pt", "ar"]) {
+      const otherIndex = JSON.parse(read(`public/content/i18n/${otherLang}/articles-index.json`));
+      const exists = otherIndex.some((entry) => (entry.slug || entry.id) === slug);
+      assert(new RegExp(`hreflang="${otherLang}"`, "i").test(html) === exists, `${url} has incorrect ${otherLang} hreflang`);
+    }
   }
 }
 
