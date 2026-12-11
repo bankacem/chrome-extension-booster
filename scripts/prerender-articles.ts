@@ -24,6 +24,7 @@ import path from "path";
 import yaml from "js-yaml";
 import { marked } from "marked";
 import { getEditorialProfile } from "../src/lib/editorialProfiles";
+import { selectRelatedArticles } from "../src/lib/relatedArticles";
 
 const ROOT = process.cwd();
 const DIST_DIR = path.join(ROOT, "dist");
@@ -46,6 +47,7 @@ interface IndexArticle {
   description?: string;
   featured_image?: string;
   category?: string;
+  tags?: string[];
   author?: string;
   published_at?: string;
   updated_at?: string;
@@ -400,7 +402,9 @@ async function main() {
     const dateLabel = publishedTime ? new Date(publishedTime).toISOString().slice(0, 10) : "";
     const updatedLabel = modifiedTime && modifiedTime !== publishedTime ? new Date(modifiedTime).toISOString().slice(0, 10) : "";
     const authorImage = absoluteImage(editorialProfile.image);
-    const articleHtml = `<article><header><h1>${escapeHtml(fullTitle)}</h1>${content.includes("/extension/") ? `<p>ExtensionTo publishes some of the extensions mentioned in this article.</p>` : ""}<p><img src="${escapeHtml(authorImage)}" alt="${escapeHtml(editorialProfile.name)} author portrait" width="48" height="48" /> Written by <a href="${escapeHtml(editorialProfile.url)}">${escapeHtml(editorialProfile.name)}</a> · ${escapeHtml(editorialProfile.role)}${dateLabel ? ` · Published ${escapeHtml(dateLabel)}` : ""}${updatedLabel ? ` · Updated ${escapeHtml(updatedLabel)}` : ""}</p><p>Compiled from public information and product documentation — see our <a href="/editorial-policy">editorial standards</a>.</p></header>${bodyHtml}</article>`;
+    const related = selectRelatedArticles(a, articles, content);
+    const relatedHtml = related.length ? `<section aria-labelledby="related-reading-heading"><h2 id="related-reading-heading">Related reading</h2><p>Explore more guides on this topic.</p><ul>${related.map(item => `<li><a href="/blog/${escapeHtml(item.slug)}">${escapeHtml(item.title)}</a></li>`).join("")}</ul></section>` : "";
+    const articleHtml = `<article><header><h1>${escapeHtml(fullTitle)}</h1>${content.includes("/extension/") ? `<p>ExtensionTo publishes some of the extensions mentioned in this article.</p>` : ""}<p><img src="${escapeHtml(authorImage)}" alt="${escapeHtml(editorialProfile.name)} author portrait" width="48" height="48" /> Written by <a href="${escapeHtml(editorialProfile.url)}">${escapeHtml(editorialProfile.name)}</a> · ${escapeHtml(editorialProfile.role)}${dateLabel ? ` · Published ${escapeHtml(dateLabel)}` : ""}${updatedLabel ? ` · Updated ${escapeHtml(updatedLabel)}` : ""}</p><p>Compiled from public information and product documentation — see our <a href="/editorial-policy">editorial standards</a>.</p></header>${bodyHtml}</article>${relatedHtml}`;
 
     let html = template
       .replace(/<title[\s\S]*?<\/title>/i, "")
