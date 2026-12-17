@@ -73,7 +73,7 @@ Chrome’s phrasing varies, and a single warning can reflect multiple underlying
 
 ## Optional permissions and activeTab: what to prefer
 
-- Optional permissions: Developers can defer some capabilities until a feature actually needs them. With optional_permissions and optional_host_permissions, Chrome prompts at runtime. If you decline, the extension should continue with reduced functionality.
+- Optional permissions: Developers can defer some capabilities until a feature actually needs them. Developers may request optional_permissions and optional_host_permissions at runtime; whether Chrome shows a warning depends on the requested access. If you decline, the feature may be unavailable and behavior depends on the extension.
 
 - activeTab: Grants temporary access to the currently active tab after you take an explicit action (e.g., clicking the toolbar icon). This avoids always‑on, all‑sites host access by scoping rights to the page you’re interacting with, for a short time.
 
@@ -127,16 +127,6 @@ Tightening site access can cause missing buttons, no page changes, or features t
 - Updates can add permissions: If an update needs more access, Chrome prompts again. Reevaluate—don’t accept on autopilot.
 - Optional permissions depend on developer design: Not all extensions offer on‑demand access. In those cases, rely on Chrome’s Site access or pick a different tool.
 
-## Companion Extensions That Complete Your Setup
-
-A good extension setup is rarely one extension working alone. These are the four lightweight companions from our own catalog that pair naturally with the workflow described in this guide:
-
-- [ProTab Suspender](/extension/protab-suspender) — puts idle tabs to sleep to free memory, keeping long browsing sessions smooth on any machine.
-- [Quick Screenshot Lite](/extension/quick-screenshot-lite) — captures clean screenshots in two clicks so you can save or share exactly what you are looking at without juggling menus.
-- [Cookie Banner Blocker](/extension/cookie-banner-blocker) — auto-dismisses consent walls so unfamiliar sites open straight to their content.
-- [Light Popup Blocker](/extension/light-popup-blocker) — keeps pop-ups and interstitials out of the way, which protects both your focus and your click accuracy.
-
-Each one does a single job well, and together they remove the small frictions that add up across a browsing day.
 ## FAQ
 
 ### What does “Read and change your data on all websites” really mean?

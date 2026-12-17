@@ -37,7 +37,7 @@ Supporting a range of programming languages, including **PHP**, **Python**, **Ru
 
 Chrome Logger operates through a header-driven logging system. The process consists of three primary components:
 
-1. **Middleware Libraries**: For each programming language, Chrome Logger provides a library (e.g., ChromePHP for PHP, chromelogger for Python, or rack-chrome-logger for Ruby). Developers must integrate the relevant library within their server-side application.
+1. **Middleware Libraries**: Libraries implementing the protocol exist for several languages. They may be old or maintained by third parties; verify compatibility and documentation before use.
 2. **HTTP Headers**: Instead of writing logs directly to a log file or terminal, these middleware libraries encode the logs into custom HTTP headers (e.g., `X-ChromeLogger-Data`) which are included in server responses.
 3. **Chrome Extension**: The browser extension then parses these headers and displays the decoded log information in Chrome's Developer Tools console.
 
@@ -59,50 +59,16 @@ Integrating Chrome Logger into your server-side application involves two key ste
 To set up the middleware, download and integrate the library compatible with your backend programming language.
 
 #### PHP
-Install the [ChromePHP library](https://github.com/ccampbell/chromelogger):
 
-```bash
-composer require ccampbell/chromephp
-```
-Add it to your code:
-
-```php
-include 'ChromePhp.php';
-ChromePhp::log('Hello from PHP!');
-ChromePhp::warn('This is a warning!');
-```
+The original [ChromePHP repository](https://github.com/ccampbell/chromephp) documents including `ChromePhp.php` and calling `ChromePhp::log`. The code is old; verify compatibility with your PHP version in an isolated development environment.
 
 #### Python
-Install the [chromelogger package](https://github.com/ccampbell/chromelogger):
 
-```bash
-pip install chromelogger
-```
-
-Add it to your code:
-
-```python
-import logging
-from chromelogger import ChromeLogger
-
-logger = ChromeLogger()
-logger.info('Hello from Python!')
-```
+The original [Python library](https://github.com/ccampbell/chromelogger-python) documents `pip install chromelogger` and `import chromelogger as console`. Frameworks must attach the generated header to the response; follow the repository’s framework-specific instructions. Its maintainer warns that it is not thread-safe and is intended for development, not production. Current framework compatibility has not been verified here.
 
 #### Ruby
-Install the [rack-chrome-logger gem](https://github.com/ccampbell/rack-chrome-logger):
 
-```bash
-gem install rack-chrome-logger
-```
-
-In your application configuration:
-
-```ruby
-require 'rack/chrome-logger'
-use Rack::ChromeLogger
-Rails.logger.info "Hello from Ruby!"
-```
+The [chrome_logger Rack middleware repository](https://github.com/cookrn/chrome_logger) documents installation and configuration. Check compatibility; do not assume a similarly named package has the same API. Use it in a controlled development environment.
 
 ### Step 3: Test the Logger
 
@@ -151,22 +117,12 @@ These solutions can complement or replace Chrome Logger depending on your applic
 If you encounter issues with Chrome Logger, consider these troubleshooting steps:
 
 - **Logs Not Showing in Developer Tools**: Ensure the middleware is correctly installed and configured for your backend language. Double-check the logger's integration in your code.
-- **CORS Errors**: Verify that your web server allows sending custom headers, such as `Access-Control-Allow-Headers: X-ChromeLogger-Data`.
+- **Header missing**: Inspect the actual response and framework integration. Cross-origin JavaScript access to response headers depends on the server’s CORS exposure policy; do not add permissive CORS headers without understanding the security implications.
 - **Logs Not Updating**: Clear your browser cache and reconnect to your server. Also, ensure the Chrome Logger extension is enabled.
 - **Performance Issues**: Avoid logging excessive data, as this might slow down your application or overwhelm the browser console.
 
 ---
 
-## Companion Extensions That Complete Your Setup
-
-A pattern keeps repeating: the best results come from pairing one focused tool with a few quiet helpers. These four from our catalog complete the setup described above:
-
-- [Redirect Shield](/extension/redirect-shield) — stops sneaky redirect chains before they load, saving you from junk pages and fake buttons.
-- [Light Popup Blocker](/extension/light-popup-blocker) — keeps pop-ups and interstitials out of the way, which protects both your focus and your click accuracy.
-- [Cookie Banner Blocker](/extension/cookie-banner-blocker) — auto-dismisses consent walls so unfamiliar sites open straight to their content.
-- [SecuraKey Pro](/extension/securakey-pro) — manages strong, unique passwords per site so the accounts behind your daily browsing stay protected.
-
-All four are lightweight and free to try.
 ## FAQs About Chrome Logger
 
 ### **Is Chrome Logger safe to use?**

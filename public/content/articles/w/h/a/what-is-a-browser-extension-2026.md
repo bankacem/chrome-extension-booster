@@ -38,11 +38,11 @@ A browser extension is a small software program that installs inside a web brows
 
 ![Diagram of browser extension anatomy showing manifest, permissions and scripts](/content/images/what-is-a-browser-extension-2026/what-is-a-browser-extension-2026-overview.webp)
 
-Think of your browser as a house and an extension as a room addition built by a third party. The addition is not part of the original structure, but once built, it shares the same walls, plumbing, and electricity — it can read the hallway, answer the doorbell, and rearrange the furniture in rooms you let it enter. Concretely, an extension is a folder of code that the browser loads at startup and keeps running in the background for as long as the browser is open. It can add buttons to the toolbar, inject formatting into specific websites, rewrite HTTP headers, store data, and open its own pages — all through interfaces the browser deliberately exposes to it.
+An extension is an add-on that can change browser behavior using permitted APIs. It may add controls, run scripts on authorized pages, store data or interact with an installed native application. Background behavior varies by browser and extension.
 
-The word "deliberately" carries most of the weight in that sentence. Browsers do not hand extensions unrestricted power; they expose a documented set of APIs — for tabs, storage, cookies, network requests, downloads — and an extension receives access to an API only if its manifest asks for it and you approve the install. Chrome calls this model Manifest V3, and since 2024–2025 it is the only extension format Chrome accepts, with Firefox and Edge following compatible variants. The practical effect is that modern extensions run with less background freedom than their predecessors: background pages that never slept were replaced by event-driven service workers, and remotely hosted code was banned outright. Mozilla's and Chrome's developer documentation both describe this shift in detail — [Google's extensions overview](https://developer.chrome.com/docs/extensions/overview) is the canonical starting point if you want the engineering view.
+Browsers provide APIs for capabilities such as tabs, storage and downloads. Extensions declare required and optional permissions, and prompts vary by capability. Manifest V3 is Chrome’s current platform; other browsers differ. See [Chrome’s extension overview](https://developer.chrome.com/docs/extensions/overview).
 
-Two numbers give you a sense of scale. The Chrome Web Store lists well over 100,000 extensions, and Google reported billions of installs across the catalog. The overwhelming majority are legitimate single-purpose tools; a small, persistent minority are data harvesters or ad injectors, which is why the safety section of this guide matters more than the definition.
+Store listings and permission prompts do not prove an extension is safe. Review the publisher, access, privacy information and updates before installing.
 
 ## What Extensions Can Actually Do
 
@@ -61,15 +61,15 @@ Definitions are easier to remember when they are anchored to examples, so here i
 | Shopping & finance | Price tracking, coupon discovery, cashback | Price-history charts, coupon finders |
 | AI helpers | Summarization, writing assistance, formula generation | Page summarizers, spreadsheet formula AIs |
 
-Notice what is absent from that table: anything the browser itself cannot sandbox. An extension can read the pages you give it access to and use the APIs you approve, but it cannot reach into your operating system, read files outside the downloads folder you permit, or keylog your desktop apps. That boundary — browser sandbox on the inside, browser APIs as the only doors — is the core security architecture. When you evaluate any tool, the question is never "can this category of software be dangerous?" but "does this specific manifest request more doors than its job requires?"
+Extensions have browser-enforced boundaries, but permissions and integrations matter. Chrome supports [native messaging](https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging) between an extension and a separately installed native application. Do not assume an extension can never affect data outside a web page; review companion software too.
 
 ## How an Extension Works Under the Hood
 
-Every extension, no matter how polished its icon, is the same four pieces. Understanding them takes five minutes and pays off every time a permission dialog or a misbehaving add-on confuses you.
+Chrome extensions can contain the components below. Not every extension includes all of them, and architecture differs across browsers.
 
 **The manifest.** A JSON file named `manifest.json` is the extension's identity card: its name, version, which APIs it requests, which sites it may run on, and which icons it uses. The browser reads the manifest before anything else and refuses to load an extension whose manifest is malformed or asks for APIs that do not exist. When you see a permission warning at install time ("Read and change all your data on all websites"), you are reading a translation of this file — not marketing copy, a mechanical expansion of the declared permissions.
 
-**The service worker (background logic).** Manifest V3 replaced the always-on background page with a service worker: a script that wakes when an event happens — a tab opens, a download starts, a keyboard shortcut fires — does its work, and goes back to sleep. This is why a well-built extension costs almost nothing at idle. It is also why a poorly built one can still be heavy: if the worker wakes on every navigation and does expensive work each time, you feel it in battery and RAM. Our guide to the [best memory saver extensions for Chrome](/blog/best-memory-saver-extension-for-chrome-4) includes exactly this distinction when ranking suspenders and tab managers.
+**The service worker (background logic).** In Chrome Manifest V3, a service worker can respond to events and stop when idle. Actual resource use depends on the extension and workload; lower usage is not guaranteed.
 
 **Content scripts.** These are fragments of JavaScript that the extension injects into web pages to read or modify them. The dark-mode extension you use is a content script restyling elements; the coupon finder is a content script scanning the cart page. Content scripts are isolated from the page's own JavaScript — they share the DOM but not the variables — which limits, though does not eliminate, what a malicious page can do to them and vice versa.
 
@@ -101,7 +101,7 @@ Before installing, compare the publisher, requested site access and privacy disc
 
 The mechanics differ slightly by browser, but the shape is identical: open the official store, search, review the permission list, click install, and the icon appears in the toolbar. Chrome users have the [Chrome Web Store](https://chromewebstore.google.com); Safari users install from Apple's App Store under a stricter review process; Firefox users use Add-ons.mozilla.org. The store you use matters more than most people realize — sideloaded extensions (installed outside an official store, via developer mode and drag-and-drop) bypass the store's automated malware scanning, and in Chrome they are now the exception rather than a routine practice for exactly that reason. Google's own [Web Store help documentation](https://support.google.com/chrome_webstore/answer/2664769) spells out the install and management flow.
 
-Management is where most people slack, and it costs them. An extension installed in 2023 and forgotten in 2026 is still waking on every page it matches, still holding the permissions you granted, and still auto-updating to whatever its developer ships. Twice a year, open your extension page and do a five-minute audit: remove anything you do not remember choosing, disable anything you use less than monthly, and re-read the permission lists of what remains. Our guide to [organizing, disabling, and cleaning up Chrome extensions](/blog/how-to-manage-chrome-extensions-organize-disable-clean-up) turns that audit into a fifteen-minute routine, including how to spot the extensions that never sleep.
+Management is where most people slack, and it costs them. An extension you forget may retain granted permissions and receive updates; its actual activity depends on its design and settings. Twice a year, open your extension page and do a five-minute audit: remove anything you do not remember choosing, disable anything you use less than monthly, and re-read the permission lists of what remains. Our guide to [organizing, disabling, and cleaning up Chrome extensions](/blog/how-to-manage-chrome-extensions-organize-disable-clean-up) turns that audit into a fifteen-minute routine, including how to spot the extensions that never sleep.
 
 ## Are Browser Extensions Safe? Reading the Permission Contract
 
@@ -122,16 +122,6 @@ The extension concept has spread to every major browser, but the implementations
 
 Mobile is the frontier that is finally opening. Apple has supported Safari extensions on iOS since iOS 15, and Firefox on Android supports a curated catalog of thousands of extensions. Chrome on Android still does not support desktop-style extensions natively — the workaround universe (Kiwi Browser, Yandex, Lemur, and friends) is covered in our [2026 guide to running Chrome extensions on Android](/blog/chrome-extensions-on-android-2026-guide). If your extension habit is central to how you browse, the platform decision is as consequential as the extension choice: pick the browser whose extension model matches your patience for friction.
 
-## Companion Extensions That Complete Your Setup
-
-A pattern keeps repeating: the best results come from pairing one focused tool with a few quiet helpers. These four from our catalog complete the setup described above:
-
-- [ProTab Suspender](/extension/protab-suspender) — puts idle tabs to sleep to free memory, keeping long browsing sessions smooth on any machine.
-- [Quick Screenshot Lite](/extension/quick-screenshot-lite) — captures clean screenshots in two clicks so you can save or share exactly what you are looking at without juggling menus.
-- [Cookie Banner Blocker](/extension/cookie-banner-blocker) — auto-dismisses consent walls so unfamiliar sites open straight to their content.
-- [Light Popup Blocker](/extension/light-popup-blocker) — keeps pop-ups and interstitials out of the way, which protects both your focus and your click accuracy.
-
-All four are lightweight and free to try.
 ## Frequently Asked Questions
 
 ### What is a browser extension in simple terms?
@@ -144,7 +134,7 @@ Extensions are sandboxed web-technology packages running inside the browser with
 
 ### Do extensions slow down my browser?
 
-Only if they do real work. A well-built Manifest V3 extension idles near zero because its service worker sleeps between events. Poorly built ones wake on every navigation, hold memory in every tab, or inject scripts into every page — those cost real RAM and battery. The Task Manager (Shift + Esc in Chrome) shows each extension's true cost.
+Extensions can use memory, CPU and network resources; impact varies. Inspect Chrome’s Task Manager and compare behavior after disabling an extension if you suspect a problem.
 
 ### Can extensions see my passwords?
 
@@ -152,7 +142,7 @@ They can see anything typed into a page they can read, including password fields
 
 ### Are Chrome extensions safe to install?
 
-Statistically, yes — the store's automated scanning and user reviews keep outright malware rare, and Manifest V3 removed the riskiest legacy behaviors. The residual risk is overreach and abandoned software. Install from the official store, read the permission list, prefer established tools, and audit your list twice a year.
+Official stores provide review and update mechanisms, but no extension is automatically safe. Check the publisher, permissions, privacy disclosure and maintenance.
 
 ### Can I use the same extensions on my phone?
 

@@ -40,7 +40,7 @@ faq:
 
 ## Quick answer: what should Chrome users know about Manifest V3?
 
-**Manifest V3 is now the current Chrome extensions platform, but the transition is not the same as saying every older extension disappeared on one day.** Google’s official timeline says Manifest V2 was disabled for users in Chrome 138, and all remaining Manifest V2 extensions were removed from the Chrome Web Store on **August 31, 2026**. [1] If an extension matters to you, check its warning status at `chrome://extensions`, review its store listing and recent update, and test the feature you actually use.
+**Manifest V3 is now the current Chrome extensions platform, but the transition is not the same as saying every older extension disappeared on one day.** Google’s official timeline says Manifest V2 was disabled for users by Chrome 138, with an enterprise-policy exception, and all remaining Manifest V2 extensions were removed from the Chrome Web Store on **August 31, 2026**. [1] If an extension matters to you, check its warning status at `chrome://extensions`, review its store listing and recent update, and test the feature you actually use.
 
 This guide is for **Chrome users**, not extension developers. It explains the practical changes, the checks that are useful now, and what to do when an extension has no supported migration path. For developer implementation details, use Chrome’s [official migration documentation](https://developer.chrome.com/docs/extensions/develop/migrate). [2]
 
@@ -59,7 +59,7 @@ Manifest V3 is a platform update rather than a product rating. Chrome’s docume
 
 ## What the official timeline means now
 
-The date matters because the transition is staged. Chrome’s official timeline states that Manifest V2 was disabled everywhere for users in Chrome 138 on July 24, 2025. It also states that remaining Manifest V2 extensions are removed from the Chrome Web Store on August 31, 2026. Extensions installed on Chrome 138 or earlier may remain installed but cannot receive updates and cannot be reinstalled from the store after removal. [1]
+The date matters because the transition is staged. Chrome’s official timeline states that Manifest V2 was disabled everywhere for users in Chrome 138 on July 24, 2025. It also states that remaining Manifest V2 extensions are removed from the Chrome Web Store on August 31, 2026. Google says existing installations on Chrome 138 or earlier can continue running in legacy conditions, but version and enterprise policy matter. They cannot receive updates or be reinstalled from the store after removal; Chrome 139 removed the enterprise exception. [1]
 
 That wording is more useful than a blanket claim that “all V2 extensions are already gone.” A user may encounter different situations depending on the Chrome version, whether the extension is already installed, enterprise policy, and whether the developer has shipped a Manifest V3 version. Use the official timeline for dates and the extension’s own listing for product-specific status.
 
@@ -113,16 +113,6 @@ Manifest V3 does not mean that every extension is automatically secure, every ex
 
 For a permissions-focused review, see our [Chrome extension permissions guide](/blog/chrome-extension-permissions-guide). These narrower pages should answer their own intent rather than being folded into this migration overview.
 
-## Companion Extensions That Complete Your Setup
-
-A good extension setup is rarely one extension working alone. These are the four lightweight companions from our own catalog that pair naturally with the workflow described in this guide:
-
-- [ProTab Suspender](/extension/protab-suspender) — puts idle tabs to sleep to free memory, keeping long browsing sessions smooth on any machine.
-- [Quick Screenshot Lite](/extension/quick-screenshot-lite) — captures clean screenshots in two clicks so you can save or share exactly what you are looking at without juggling menus.
-- [Cookie Banner Blocker](/extension/cookie-banner-blocker) — auto-dismisses consent walls so unfamiliar sites open straight to their content.
-- [Light Popup Blocker](/extension/light-popup-blocker) — keeps pop-ups and interstitials out of the way, which protects both your focus and your click accuracy.
-
-Each one does a single job well, and together they remove the small frictions that add up across a browsing day.
 ## Related Guides {#related-guides}
 
 Keep going with these hand-picked guides from the same series of topics:
