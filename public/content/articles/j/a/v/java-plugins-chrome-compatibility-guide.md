@@ -49,20 +49,15 @@ NPAPI was initially developed in the 1990s to allow browsers to run external plu
 
 ## What Still Works: Java Web Start and Other Options
 
-While applets are no longer an option, Java developers and end-users still have multiple ways to run Java applications safely:
+While applets cannot run in modern Chrome, some Java applications may have supported alternatives. Each option needs its own security and compatibility review:
 
 ### 1. **Java Web Start**
 
 Java Web Start launches compatible JNLP applications outside the browser rather than embedding an applet in the page. It is not a universal way to run an applet, and a modern Java installation should not be assumed to include a JNLP launcher. Ask the application vendor which maintained launcher and Java runtime it supports, then verify the publisher and the application’s required permissions before running it.
 
-### 2. **Switch to a Browser with Java Applet Support**
+### 2. **Discuss legacy environments with your administrator**
 
-If Java applets are essential for your work, you may need to use a legacy browser that still supports NPAPI plugins, such as:
-
-- **Internet Explorer 11:** This browser remains compatible with Java applets, though it is no longer actively developed and is unsupported by Microsoft for most users as of June 15, 2022. Organizations that require it can use Internet Explorer Mode in Microsoft Edge.
-- **Pale Moon:** A community-driven browser that supports NPAPI plugins, making it a suitable option for running Java applets.
-
-**Caution:** Using outdated browsers or tools to enable applet functionality carries serious security risks. Ensure proper isolation, such as using virtual machines or sandboxes, especially for sensitive applications.
+Do not downgrade Chrome or install an unsupported browser as a general workaround. If an organization must temporarily run an embedded applet, ask its administrator and application vendor to evaluate a supported legacy configuration, access restrictions and a retirement plan. Isolation can reduce risk but does not make old software safe.
 
 ### 3. **Rewriting or Migrating Legacy Applets**
 
@@ -102,7 +97,7 @@ This is expected behavior, as Chrome doesn’t support Java applets. Ensure the 
 ### Java Web Start Applications Not Launching
 
 1. Verify that JRE or OpenJDK is installed and up to date.
-2. Ensure that the `.jnlp` file type is associated with the Java Web Start launcher.
+2. Ask the vendor which maintained JNLP launcher is supported, install it from a trusted source, and check the file association. A JRE does not necessarily include one.
 3. Some security settings or policies might block the `.jnlp` files—check firewall or IT administrator restrictions.
 
 ### Permission Warnings from Chrome Extensions
@@ -111,16 +106,6 @@ Extensions used for testing or debugging Java applications often require access 
 
 ---
 
-## Companion Extensions That Complete Your Setup
-
-If this guide solved one problem for you, the right companion extensions can solve the rest. Four picks from our catalog that fit this workflow:
-
-- [ProTab Suspender](/extension/protab-suspender) — puts idle tabs to sleep to free memory, keeping long browsing sessions smooth on any machine.
-- [Quick Screenshot Lite](/extension/quick-screenshot-lite) — captures clean screenshots in two clicks so you can save or share exactly what you are looking at without juggling menus.
-- [Cookie Banner Blocker](/extension/cookie-banner-blocker) — auto-dismisses consent walls so unfamiliar sites open straight to their content.
-- [Light Popup Blocker](/extension/light-popup-blocker) — keeps pop-ups and interstitials out of the way, which protects both your focus and your click accuracy.
-
-Install only what matches a real need in your day.
 ## Related Guides {#related-guides}
 
 Readers who used this guide also found these walkthroughs useful:
@@ -134,7 +119,7 @@ Readers who used this guide also found these walkthroughs useful:
 No, Chrome no longer supports NPAPI-based plugins, which are required for Java applets. It is not possible to run Java directly within modern Chrome browsers.
 
 **Q: What is the alternative to Java applets in Chrome?**
-The recommended alternative is Java Web Start, which allows Java applications to run outside the browser, independent of plugin support.
+A compatible JNLP application may launch outside the browser with a supported launcher; that does not convert an embedded applet. Ask the vendor about supported migration options.
 
 **Q: Are there any safe workarounds to enable Java applets in Chrome?**
 All Chrome-approved methods for NPAPI support have been removed as of 2015. Using unsupported workarounds may compromise browser security and is not recommended.
@@ -143,7 +128,7 @@ All Chrome-approved methods for NPAPI support have been removed as of 2015. Usin
 While older versions may still support NPAPI, downgrading Chrome is strongly discouraged due to the significant security vulnerabilities in unsupported versions.
 
 **Q: How can I migrate a legacy Java applet?**
-Legacy Java applets can often be rewritten using modern technologies such as Java Web Start, HTML5, JavaScript, or by shifting the logic to server-side platforms.
+Depending on the application, migration may involve a modern web interface, supported desktop software or server-side processing. A JNLP launcher applies only to a compatible application.
 
 ---
 

@@ -1,0 +1,21 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const article = slug => readFileSync(`public/content/articles/${slug[0]}/${slug[1]}/${slug[2]}/${slug}.md`, 'utf8');
+test('reviewed articles avoid known misleading instructions', () => {
+  const kiwi = article('kiwi-browser-download-install-guide-2026');
+  assert.match(kiwi, /no longer receive engine updates/i);
+  assert.doesNotMatch(kiwi, /officially archived|130–200 MB|Generic APK \(no suffix\)/i);
+  const remote = article('chrome-remote-desktop-extension-guide-2026');
+  assert.match(remote, /single.use/i);
+  assert.doesNotMatch(remote, /twelve.minute|12.minute|Google.s privacy documentation is explicit/i);
+  const extension = article('what-is-a-browser-extension-2026');
+  assert.match(extension, /native.messaging/i);
+  assert.doesNotMatch(extension, /cannot reach into your operating system/i);
+  const logger = article('chrome-logger-debugging-guide');
+  assert.match(logger, /github\.com\/ccampbell\/chromelogger-python/);
+  assert.doesNotMatch(logger, /from chromelogger import ChromeLogger|rack-chrome-logger gem/);
+  const safari = article('safari-extensions-guide-2026');
+  assert.match(safari, /Share Across Devices/);
+  assert.doesNotMatch(safari, /Chrome never made you do|Chrome.s all-or-nothing|stronger platform/i);
+});

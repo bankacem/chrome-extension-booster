@@ -94,8 +94,8 @@ jobs:
       - name: Related article regression tests
         run: npx tsx --test tests/related-articles.test.ts
 
-      - name: Article anchor regression tests
-        run: node --test tests/auto-refresh-anchors.test.mjs
+      - name: Article regression tests
+        run: node --test tests/auto-refresh-anchors.test.mjs tests/article-review-regressions.test.mjs
 
       - name: Performance budgets
         run: npm run test:performance
